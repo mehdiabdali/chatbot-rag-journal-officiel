@@ -53,7 +53,7 @@ collection cible.
 
 ### 1. Builder l'image (si pas déjà fait)
 
-Depuis `Backend/service-5-recherche` :
+Depuis `service5` :
 
 ```bash
 docker build -t service5-migration .
