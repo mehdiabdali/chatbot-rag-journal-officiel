@@ -1,0 +1,418 @@
+/* Styles du widget chatbot (bulle flottante + panneau de chat).
+   Page hôte : voir index.html — son propre style y reste, séparé.
+
+   Toutes les couleurs sont centralisées en variables CSS ci-dessous : le
+   widget est fait pour être posé sur un site tiers dont on ne connaît pas
+   forcément les couleurs à l'avance — tout changer depuis ce seul bloc
+   plutôt que de chasser des couleurs codées en dur dans tout le fichier.
+
+   S'adapte automatiquement au thème clair/sombre du navigateur/OS du
+   visiteur (prefers-color-scheme) — comme le fait déjà l'app Angular. */
+
+:root {
+  /* Couleur de marque du widget (bulle, en-tête, bulles utilisateur,
+     liens de sources, focus). À adapter aux couleurs du site hôte une
+     fois connues : c'est le seul bloc à modifier pour reskinner le
+     widget. */
+  --widget-primaire: #1a56db;
+  --widget-primaire-hover: #1543ad;
+  --widget-primaire-clair: #f2f6ff;
+  --widget-sur-primaire: #ffffff; /* texte/icônes posés sur --widget-primaire */
+
+  --widget-fond: #ffffff;
+  --widget-fond-discret: #fafafa;
+  --widget-fond-message-bot: #f0f1f3;
+
+  --widget-texte: #222222;
+  --widget-texte-discret: #555555;
+  --widget-texte-tres-discret: #888888;
+
+  --widget-bordure: #e5e5e5;
+  --widget-bordure-forte: #dddddd;
+
+  --widget-desactive: #a9bce8;
+
+  --widget-erreur: #d92d20;
+
+  --widget-ombre-bulle: rgba(0, 0, 0, 0.25);
+  --widget-ombre-panneau: rgba(0, 0, 0, 0.3);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --widget-primaire: #4c8dff;
+    --widget-primaire-hover: #6ba1ff;
+    --widget-primaire-clair: #1b2a44;
+    --widget-sur-primaire: #ffffff;
+
+    --widget-fond: #1e2128;
+    --widget-fond-discret: #262a33;
+    --widget-fond-message-bot: #2a2e37;
+
+    --widget-texte: #e8e8ea;
+    --widget-texte-discret: #b6b9c2;
+    --widget-texte-tres-discret: #8a8d97;
+
+    --widget-bordure: #383c46;
+    --widget-bordure-forte: #454954;
+
+    --widget-desactive: #38456b;
+
+    --widget-erreur: #f97066;
+
+    --widget-ombre-bulle: rgba(0, 0, 0, 0.5);
+    --widget-ombre-panneau: rgba(0, 0, 0, 0.55);
+  }
+}
+
+/* Bulle flottante en bas à droite : point d'entrée du widget, comme sur
+   un vrai site tiers (Intercom, Crisp, etc.). */
+#bulle-chatbot {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--widget-primaire);
+  color: var(--widget-sur-primaire);
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 14px var(--widget-ombre-bulle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+.icone-bulle {
+  width: 28px;
+  height: 28px;
+}
+#bulle-chatbot:hover {
+  background: var(--widget-primaire-hover);
+}
+
+/* Fenêtre de chat, cachée par défaut, ouverte au clic sur la bulle. */
+#panneau-chatbot {
+  position: fixed;
+  right: 24px;
+  bottom: 92px;
+  width: 360px;
+  max-width: calc(100vw - 48px);
+  height: 540px;
+  max-height: calc(100vh - 140px);
+  background: var(--widget-fond);
+  border-radius: 12px;
+  box-shadow: 0 8px 30px var(--widget-ombre-panneau);
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 9999;
+}
+#panneau-chatbot.ouvert {
+  display: flex;
+}
+.chatbot-entete {
+  background: var(--widget-primaire);
+  color: var(--widget-sur-primaire);
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 14px;
+}
+.chatbot-entete-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.chatbot-entete button {
+  background: none;
+  border: none;
+  color: var(--widget-sur-primaire);
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+}
+.chatbot-entete-actions button {
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#fermer-chatbot {
+  font-size: 18px;
+}
+.icone-nouvelle-discussion {
+  width: 16px;
+  height: 16px;
+}
+
+/* Panneau de filtres, repliable au-dessus de la zone de saisie. */
+.chatbot-filtres-bascule {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  border-top: 1px solid var(--widget-bordure);
+  background: var(--widget-fond-discret);
+  color: var(--widget-texte-discret);
+  font-size: 12px;
+  padding: 6px 12px;
+  text-align: left;
+  cursor: pointer;
+}
+.badge-filtres {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: var(--widget-primaire);
+  color: var(--widget-sur-primaire);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1;
+}
+.badge-filtres[hidden] {
+  display: none;
+}
+.chatbot-filtres {
+  display: none;
+  gap: 6px;
+  padding: 8px 12px;
+  background: var(--widget-fond-discret);
+  border-top: 1px solid var(--widget-bordure);
+}
+.chatbot-filtres.ouvert {
+  display: grid;
+}
+/* Conteneur d'un filtre : champ + bouton "✕" positionné à l'intérieur, à
+   droite (affiché uniquement quand le champ n'est pas vide, voir
+   widget.js). Plus intuitif que de devoir re-sélectionner l'option vide
+   dans un menu déroulant pour retirer un filtre. */
+.champ-filtre-conteneur {
+  position: relative;
+  display: flex;
+}
+.chatbot-filtres input,
+.chatbot-filtres select {
+  width: 100%;
+  border: 1px solid var(--widget-bordure-forte);
+  border-radius: 6px;
+  padding: 6px 22px 6px 8px; /* marge à droite pour laisser la place au ✕ */
+  font-size: 12px;
+  font-family: inherit;
+  outline: none;
+  background: var(--widget-fond);
+  color: var(--widget-texte);
+}
+.chatbot-filtres input:focus,
+.chatbot-filtres select:focus {
+  border-color: var(--widget-primaire);
+}
+/* Numéro de JO tapé à la main mais absent de la liste suggérée : ce
+   filtre ne correspondrait à aucun document et serait ignoré (voir
+   widget.js, validerChampFiltre). On le signale tout de suite plutôt que
+   de laisser l'utilisateur découvrir "aucun résultat" après coup. */
+.filtre-champ-groupe {
+  display: flex;
+  flex-direction: column;
+  min-width: 0; /* évite qu'un input trop large ne casse la colonne de la grille */
+}
+.chatbot-filtres input.champ-invalide {
+  border-color: var(--widget-erreur);
+}
+.message-erreur-filtre {
+  color: var(--widget-erreur);
+  font-size: 11px;
+  margin-top: 3px;
+}
+.message-erreur-filtre[hidden] {
+  display: none;
+}
+.effacer-filtre {
+  position: absolute;
+  right: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  color: var(--widget-texte-tres-discret);
+  font-size: 12px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 4px 6px;
+}
+.effacer-filtre:hover {
+  color: var(--widget-primaire);
+}
+.effacer-filtre[hidden] {
+  display: none;
+}
+
+.chatbot-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+}
+.chatbot-message {
+  max-width: 85%;
+  padding: 8px 12px;
+  border-radius: 10px;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+.chatbot-message.utilisateur {
+  align-self: flex-end;
+  background: var(--widget-primaire);
+  color: var(--widget-sur-primaire);
+  border-bottom-right-radius: 2px;
+}
+.chatbot-message.bot {
+  align-self: flex-start;
+  background: var(--widget-fond-message-bot);
+  color: var(--widget-texte);
+  border-bottom-left-radius: 2px;
+}
+.chatbot-message.bot h1,
+.chatbot-message.bot h2,
+.chatbot-message.bot h3,
+.chatbot-message.bot h4,
+.chatbot-message.bot h5,
+.chatbot-message.bot h6 {
+  font-size: 13.5px;
+  margin: 6px 0 4px;
+}
+.chatbot-message.bot p {
+  margin: 4px 0;
+}
+.chatbot-message.bot ul {
+  margin: 4px 0;
+  padding-left: 18px;
+}
+.chatbot-message.bot li {
+  margin: 2px 0;
+}
+.chatbot-message.bot .chatbot-message-contenu > *:first-child {
+  margin-top: 0;
+}
+.chatbot-message.bot .chatbot-message-contenu > *:last-child {
+  margin-bottom: 0;
+}
+
+/* Barre sous le texte du message, contenant le bouton "copier" — alignée
+   à droite pour un message utilisateur (bulle bleue), à gauche pour une
+   réponse du bot, pour rester du même côté que la bulle elle-même. */
+.chatbot-message-barre {
+  display: flex;
+  margin-top: 4px;
+}
+.chatbot-message.utilisateur .chatbot-message-barre {
+  justify-content: flex-end;
+}
+.chatbot-message.bot .chatbot-message-barre {
+  justify-content: flex-start;
+}
+.chatbot-copier {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 2px;
+  color: inherit;
+  opacity: 0.55;
+}
+.chatbot-copier:hover,
+.chatbot-copier.copie {
+  opacity: 1;
+}
+.icone-copier {
+  width: 13px;
+  height: 13px;
+}
+.chatbot-message.chargement {
+  align-self: flex-start;
+  background: var(--widget-fond-message-bot);
+  color: var(--widget-texte-tres-discret);
+  font-style: italic;
+}
+
+/* Cartes de sources, affichées sous une réponse du bot. */
+.chatbot-sources {
+  align-self: flex-start;
+  max-width: 85%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.chatbot-source-carte {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: var(--widget-fond);
+  border: 1px solid var(--widget-bordure-forte);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-family: inherit;
+  color: var(--widget-primaire);
+  cursor: pointer;
+  text-decoration: none;
+}
+.chatbot-source-carte:hover {
+  border-color: var(--widget-primaire);
+  background: var(--widget-primaire-clair);
+}
+.chatbot-source-carte .page {
+  color: var(--widget-texte-tres-discret);
+}
+
+.chatbot-saisie {
+  display: flex;
+  border-top: 1px solid var(--widget-bordure);
+  padding: 8px;
+  gap: 6px;
+}
+.chatbot-saisie input {
+  flex: 1;
+  border: 1px solid var(--widget-bordure-forte);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 13px;
+  outline: none;
+  background: var(--widget-fond);
+  color: var(--widget-texte);
+}
+.chatbot-saisie input:focus {
+  border-color: var(--widget-primaire);
+}
+.chatbot-saisie button {
+  background: var(--widget-primaire);
+  color: var(--widget-sur-primaire);
+  border: none;
+  border-radius: 8px;
+  padding: 0 14px;
+  cursor: pointer;
+  font-size: 13px;
+}
+.chatbot-saisie button:disabled {
+  background: var(--widget-desactive);
+  cursor: default;
+}
+/* Le bouton "Envoyer" se change en bouton "Arrêter" pendant qu'une requête
+   est en cours (voir widget.js, basculerBoutonEnvoyer) : couleur d'erreur
+   pour bien le distinguer visuellement de son état normal. */
+.chatbot-saisie button.arret {
+  background: var(--widget-erreur);
+}

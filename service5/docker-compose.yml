@@ -1,0 +1,33 @@
+﻿services:
+  service-5-recherche:
+    build: .
+    container_name: jo_service_5_recherche
+    ports:
+      - "8005:8005"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - QDRANT_HOST=host.docker.internal
+      - QDRANT_PORT=6333
+      - COLLECTION_QDRANT=jo_segments_hybride
+      - ACTIVER_RECHERCHE_HYBRIDE=true
+      - MODELE_EMBEDDING=dangvantuan/sentence-camembert-base
+      - SCORE_MINIMUM=0.20
+      # 40/40 depuis le 2026-07-29 (20/30 avant) : voir config.py — un pool
+      # de 20 coupait à la fusion RRF des bons chunks trouvés par le sparse
+      # aux rangs 12-17, avant que le reranker puisse les repêcher.
+      - NOMBRE_CANDIDATS=40
+      - NOMBRE_MAX_RESULTATS=5
+      - ACTIVER_RERANKING=true
+      - MODELE_RERANKER=cross-encoder/mmarco-mMiniLMv2-L12-H384-v1
+      - NOMBRE_CANDIDATS_RERANK=40
+      - POIDS_RERANKER=0.6
+      - SEUIL_RERANKER=0.3
+    volumes:
+      # Cache HuggingFace persistant : couvre à la fois le modèle
+      # d'embedding (SentenceTransformer) et le modèle de reranking
+      # (CrossEncoder), qui partagent le même dossier de cache. Évite de
+      # retélécharger les deux à chaque rebuild du conteneur.
+      - hf_cache:/root/.cache/huggingface
+
+volumes:
+  hf_cache:

@@ -1,0 +1,20 @@
+﻿#Le fichier docker-compose.yml permet de lancer le Service 2 dans un conteneur nommé jo_service_2_segmentation.
+# Il construit l’image localement et 
+#expose l’API sur le port 8002.
+
+#commande 
+#docker compose up --build
+
+#voir les logs 
+#docker logs jo_service_2_segmentation
+
+#voir si le service repond 
+#Invoke-RestMethod http://localhost:8002/health
+services:
+  service-2-segmentation:
+    build: .
+    container_name: jo_service_2_segmentation
+    ports:
+      - "8002:8002"
+    environment:
+      - PYTHONUNBUFFERED=1

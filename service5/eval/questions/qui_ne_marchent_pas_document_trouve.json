@@ -1,0 +1,275 @@
+[
+  {
+    "id": "jz0006",
+    "question": "Selon les statuts de la Banque de Commerce et de Développement de l'Afrique de l'Est et Australe annexés à la loi n° 2025-08, quelle précaution la Banque prend-elle lorsqu'elle garantit un prêt accordé par d'autres investisseurs ou garantit la vente de titres ?",
+    "expected_chunk_id": "texte_normatif_1196_chunk_26",
+    "expected_document_id": "texte_normatif_1196",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0009",
+    "question": "Selon l'article 89 du décret n° 2022-2295 portant Code des marchés publics, dans quel délai le recours gracieux préalable doit-il être exercé à compter de la publication de l'avis d'attribution provisoire du marché ?",
+    "expected_chunk_id": "texte_normatif_2655_chunk_106",
+    "expected_document_id": "texte_normatif_2655",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0017",
+    "question": "Selon le modèle de contrat de concession de transport de gaz par gazoducs approuvé par l'arrêté ministériel n° 029348, comment sont qualifiés les biens mobiliers et immobiliers acquis par le Concessionnaire qui ne sont ni des Biens de Retour ni des Biens de Remise ?",
+    "expected_chunk_id": "texte_normatif_816_chunk_17",
+    "expected_document_id": "texte_normatif_816",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0065",
+    "question": "Selon l'arrêté ministériel n° 001091 du 11 janvier 2022, quelle société est autorisée à ouvrir et exploiter une carrière privée permanente de basalte et de calcaire dans la forêt classée de Bandia ?",
+    "expected_chunk_id": "texte_normatif_3490_chunk_1",
+    "expected_document_id": "texte_normatif_3490",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0076",
+    "question": "Selon l'arrêté ministériel n° 002703 du 14 février 2022, quelle société bénéficie du deuxième renouvellement et du transfert de l'autorisation d'exploitation d'une carrière de calcaire dans la forêt classée de Bandia ?",
+    "expected_chunk_id": "texte_normatif_4024_chunk_1",
+    "expected_document_id": "texte_normatif_4024",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0086",
+    "question": "Selon l'article 30 du décret n° 2023-990 portant organisation du Comité national de suivi du contenu local dans le secteur des hydrocarbures, à qui le Plan de succession d'un contractant étranger doit-il être soumis pour approbation ?",
+    "expected_chunk_id": "texte_normatif_2817_chunk_30",
+    "expected_document_id": "texte_normatif_2817",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0105",
+    "question": "Selon l'article 12 de l'arrêté ministériel n° 10565 portant premier renouvellement d'une autorisation d'exploitation minière semi-mécanisée, après quel délai sans démarrage des travaux, sans motif valable, l'autorisation peut-elle être retirée ?",
+    "expected_chunk_id": "texte_normatif_4522_chunk_12",
+    "expected_document_id": "texte_normatif_4522",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0108",
+    "question": "Selon l'article 25 de la Convention du Conseil de l'Europe sur la contrefaçon de produits médicaux, ratifiée par la loi n° 2020-21, que surveille le Comité des Parties ?",
+    "expected_chunk_id": "texte_normatif_4921_chunk_29",
+    "expected_document_id": "texte_normatif_4921",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0127",
+    "question": "Selon l'article 17 du décret n° 2023-832 fixant les règles d'organisation et de fonctionnement de l'Autorité de Régulation de la commande publique (ARCOP), combien de chambres compose le Comité de Règlement des Différends ?",
+    "expected_chunk_id": "texte_normatif_2848_chunk_19",
+    "expected_document_id": "texte_normatif_2848",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0130",
+    "question": "Selon l'article 4 du décret n° 2023-973 portant création de l'Agence nationale de l'Etat Civil (ANEC), dans quel délai le Conseil de Surveillance délibère-t-il sur les états financiers de l'Agent comptable après la clôture de l'exercice ?",
+    "expected_chunk_id": "texte_normatif_2768_chunk_11",
+    "expected_document_id": "texte_normatif_2768",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0131",
+    "question": "Selon l'article 72 du décret n° 2022-2295 portant Code des marchés publics, dans quel délai les lettres d'invitation à remettre une offre doivent-elles être adressées aux candidats en cas d'appel d'offres international ?",
+    "expected_chunk_id": "texte_normatif_2655_chunk_84",
+    "expected_document_id": "texte_normatif_2655",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0134",
+    "question": "Selon l'article 13 du décret n° 2021-1213 portant création d'un Centre de Recueil et d'Enregistrement des Données et Informations Policières, quels fichiers la base de données automatisée des informations policières comprend-elle notamment ?",
+    "expected_chunk_id": "texte_normatif_4181_chunk_13",
+    "expected_document_id": "texte_normatif_4181",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0140",
+    "question": "Selon l'article 33 de la Convention de Dakar révisée ratifiée par la loi n° 2011-10, quel traitement un agent de l'ASECNA atteint d'une maladie de longue durée perçoit-il pendant la première année de son incapacité totale d'exercer ses fonctions ?",
+    "expected_chunk_id": "texte_normatif_5951_chunk_344",
+    "expected_document_id": "texte_normatif_5951",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0144",
+    "question": "Selon l'article 6 du décret n° 2018-1292 portant organisation du Ministère de la Pêche et de l'Economie maritime (MPEM), qui nomme le coordonnateur de la Cellule de Redéploiement industriel (CRI) ?",
+    "expected_chunk_id": "texte_normatif_1542_chunk_6",
+    "expected_document_id": "texte_normatif_1542",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0172",
+    "question": "Selon l'article 14 du décret n° 2017-933 portant organisation du Ministère de l'Energie et du Développement des Energies renouvelables, sous l'autorité de qui la Cellule informatique et des Technologies de l'Information est-elle placée ?",
+    "expected_chunk_id": "texte_normatif_2576_chunk_14",
+    "expected_document_id": "texte_normatif_2576",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0184",
+    "question": "Selon l'article 3 du décret n° 2012-1311 portant organisation de la Délégation générale à la Protection sociale et à la Solidarité nationale, qui la Délégation assiste-t-elle dans la définition de la politique en matière de protection sociale et de solidarité nationale ?",
+    "expected_chunk_id": "texte_normatif_5924_chunk_3",
+    "expected_document_id": "texte_normatif_5924",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0216",
+    "question": "Selon l'article 13 de l'arrêté ministériel n° 13404 relatif au contrôle anti-dopage chez les chevaux de course, dans quel délai maximal le Ministère chargé de l'Elevage remet-il les échantillons scellés au laboratoire agréé, à compter du prélèvement ?",
+    "expected_chunk_id": "texte_normatif_1169_chunk_12",
+    "expected_document_id": "texte_normatif_1169",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0218",
+    "question": "Selon l'article 29 de la loi n° 2024-08 relative à la lutte contre le blanchiment de capitaux, à quelle fréquence les institutions financières doivent-elles réévaluer le profil des clients identifiés comme Personnes Politiquement Exposées (PPE) ?",
+    "expected_chunk_id": "texte_normatif_2213_chunk_40",
+    "expected_document_id": "texte_normatif_2213",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0228",
+    "question": "Selon l'article 36 de la loi organique n° 2008-47 portant réglementation des systèmes financiers décentralisés, quelle autorisation est requise lorsque les sommes engagées par un système financier décentralisé au titre de ses accords avec des tiers excèdent une fraction des risques précisée par la Banque Centrale ?",
+    "expected_chunk_id": "texte_normatif_6651_chunk_37",
+    "expected_document_id": "texte_normatif_6651",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0252",
+    "question": "Selon l'article 135 de la loi n° 2024-08 relative à la lutte contre le blanchiment de capitaux, avec qui les autorités compétentes échangent-elles des informations en matière de BC/FT/FP et d'infractions sous-jacentes ?",
+    "expected_chunk_id": "texte_normatif_2213_chunk_148",
+    "expected_document_id": "texte_normatif_2213",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0255",
+    "question": "Selon l'article 5 du décret n° 2014-1085 accordant la reconnaissance d'utilité publique à la Fondation Thierno Wolé NDIAYE, quel est l'objet de la fondation concernant le soutien aux groupes vulnérables ?",
+    "expected_chunk_id": "texte_normatif_4393_chunk_12",
+    "expected_document_id": "texte_normatif_4393",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0270",
+    "question": "Selon l'article 9 de l'Accord sur la Promotion et la Protection des investissements ratifié par la loi n° 2009-03, à qui l'une des Parties peut-elle demander de procéder aux nominations d'arbitres manquantes si les nominations nécessaires ne sont pas effectuées dans les délais prescrits ?",
+    "expected_chunk_id": "texte_normatif_6585_chunk_11",
+    "expected_document_id": "texte_normatif_6585",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0272",
+    "question": "Selon l'article 68 de la loi n° 2025-03 portant réglementation bancaire, le secret professionnel peut-il être opposé aux Cellules Nationales de Traitement des Informations Financières (CENTIF) dans le cadre de leurs attributions en matière de lutte contre le blanchiment de capitaux ?",
+    "expected_chunk_id": "texte_normatif_1328_chunk_80",
+    "expected_document_id": "texte_normatif_1328",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0282",
+    "question": "Selon l'article 4 du décret n° 2018-1234 fixant les règles d'organisation et de fonctionnement de l'Office national de Lutte contre la Fraude et la Corruption (OFNAC), avec quelles fonctions au sein de l'OFNAC la qualité de membre de l'OFNAC est-elle incompatible ?",
+    "expected_chunk_id": "texte_normatif_1619_chunk_5",
+    "expected_document_id": "texte_normatif_1619",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0300",
+    "question": "Selon l'article 17 de l'arrêté ministériel n° 13710 déterminant les conditions d'application du régime de l'exportation temporaire pour perfectionnement passif, sur quoi les marchandises réimportées doivent-elles être taxées lors de leur réimportation ?",
+    "expected_chunk_id": "texte_normatif_4097_chunk_17",
+    "expected_document_id": "texte_normatif_4097",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0310",
+    "question": "Selon l'article 11 du décret n° 2020-2235 portant création et fixant les règles d'organisation du Campus franco-sénégalais (CFS), pour quelle durée le Directeur général du CFS est-il nommé, et son mandat est-il renouvelable ?",
+    "expected_chunk_id": "texte_normatif_5458_chunk_12",
+    "expected_document_id": "texte_normatif_5458",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0313",
+    "question": "Selon l'article 8 du décret n° 2020-1589 portant Statut des huissiers de justice, sur proposition de qui le décret constatant la cessation de fonctions d'un huissier de justice pour incapacité est-il pris ?",
+    "expected_chunk_id": "texte_normatif_5662_chunk_8",
+    "expected_document_id": "texte_normatif_5662",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0314",
+    "question": "Selon l'article 37 du décret n° 2012-371 portant Règlement d'établissement de l'Institut Sénégalais de Recherches Agricoles (ISRA), qui fixe les indemnités de mission applicables au personnel de recherche exécutant des activités scientifiques à bord de moyens navigants de l'ISRA, en dehors des eaux sous juridiction sénégalaise ?",
+    "expected_chunk_id": "texte_normatif_6083_chunk_38",
+    "expected_document_id": "texte_normatif_6083",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0330",
+    "question": "Selon l'article 16 du décret n° 2021-323 fixant les règles d'organisation et de fonctionnement du Fonds de Développement des Transports Terrestres (FDTT), qui dispose du pouvoir exclusif de signer les chèques et d'administrer les comptes bancaires du Fonds ?",
+    "expected_chunk_id": "texte_normatif_4626_chunk_16",
+    "expected_document_id": "texte_normatif_4626",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0331",
+    "question": "Selon l'article 59 de l'arrêté ministériel n° 10012 portant organisation de la Direction générale des Impôts et des Domaines, sous l'autorité de qui la Cellule de Sécurité, du Contrôle et de la Planification est-elle placée ?",
+    "expected_chunk_id": "texte_normatif_2360_chunk_59",
+    "expected_document_id": "texte_normatif_2360",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0340",
+    "question": "Selon l'article 19 du décret n° 2020-23 portant création et fixant les règles d'organisation du second Millennium Challenge Account (MCA-Sénégal II), à quelle condition MCA-Sénégal II peut-il bénéficier des prestations qui étaient exécutées au profit de l'UFC-MCA ?",
+    "expected_chunk_id": "texte_normatif_5116_chunk_19",
+    "expected_document_id": "texte_normatif_5116",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0348",
+    "question": "Selon l'article 10 de l'arrêté ministériel n° 18816 portant création et composition de l'Unité de coordination et du Comité de pilotage, de quoi le Comité technique d'orientation est-il chargé concernant le rapport d'activités, le programme technique et le budget du projet ?",
+    "expected_chunk_id": "texte_normatif_808_chunk_10",
+    "expected_document_id": "texte_normatif_808",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0352",
+    "question": "Selon l'article 12 de l'arrêté ministériel n° 201796 portant création des organes de gouvernance de la Stratégie de rationalisation des dépenses fiscales, avec quelle structure le sous-comité n° 4 « Gestion et Suivi des dépenses fiscales et des Régimes de faveur » assure-t-il le suivi des bénéficiaires d'exonération ou de régimes de faveur ?",
+    "expected_chunk_id": "texte_normatif_4402_chunk_12",
+    "expected_document_id": "texte_normatif_4402",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0363",
+    "question": "Selon l'article 8 du décret n° 2023-285 relatif aux projets d'électrification rurale décentralisée, dans quelle langue la lettre de manifestation d'intérêt (LMI) d'un porteur de projet doit-elle être rédigée ?",
+    "expected_chunk_id": "texte_normatif_2494_chunk_8",
+    "expected_document_id": "texte_normatif_2494",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0368",
+    "question": "Selon l'article 54 de l'arrêté ministériel n° 001456 fixant les modalités d'organisation de la Campagne d'exploitation forestière 2025, dans quels massifs forestiers l'opération test lancée lors de la campagne 2016-2017 a-t-elle été menée ?",
+    "expected_chunk_id": "texte_normatif_1330_chunk_54",
+    "expected_document_id": "texte_normatif_1330",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0370",
+    "question": "Selon l'article 23 du décret n° 2022-1593 portant organisation et fonctionnement de la Commission de Régulation du Secteur de l'Energie (CRSE), qui assure la présidence du Comité de Règlement des Différends (CRD) ?",
+    "expected_chunk_id": "texte_normatif_3486_chunk_23",
+    "expected_document_id": "texte_normatif_3486",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0373",
+    "question": "Selon l'article 277 de la loi n° 2015-10 portant Code de l'Aviation civile, en cas d'accident ou d'incident d'aviation, que sont tenus de faire l'équipage, le propriétaire ou l'exploitant concernant la préservation des indices et enregistrements ?",
+    "expected_chunk_id": "texte_normatif_4256_chunk_275",
+    "expected_document_id": "texte_normatif_4256",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0389",
+    "question": "Selon l'article 58 du décret n° 2016-1804 portant application de la loi n° 2015-18 portant Code de la Pêche maritime, dans quelles couleurs les marques d'identification des navires de pêche doivent-elles être apposées ?",
+    "expected_chunk_id": "texte_normatif_3149_chunk_61",
+    "expected_document_id": "texte_normatif_3149",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0392",
+    "question": "Selon l'article 14 du décret n° 2014-565 portant organisation du Ministère de l'Enseignement supérieur et de la Recherche, quel rôle la Direction générale de l'Enseignement supérieur (DGES) joue-t-elle sous l'autorité du Ministre ?",
+    "expected_chunk_id": "texte_normatif_4801_chunk_14",
+    "expected_document_id": "texte_normatif_4801",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  }
+]

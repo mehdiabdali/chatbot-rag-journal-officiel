@@ -1,0 +1,72 @@
+[
+  {
+    "id": "jz0053",
+    "question": "Selon la convention minière pour l'or et les substances connexes du 11 mai passée en application de la loi n° 2016-32, dans quel ordre le cash-flow disponible à la fin de l'exercice financier est-il distribué ?",
+    "expected_chunk_id": "texte_normatif_387_chunk_114",
+    "expected_document_id": "texte_normatif_387",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. ECHEC TOTAL detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : ni le document ni le chunk exact ne sont trouves dans le top 10 (rang_chunk=None, rang_document=None)."
+  },
+  {
+    "id": "jz0159",
+    "question": "Selon la convention minière pour or passée en application de la loi n° 2016-32 (document 3792), pour quelle durée maximale le titulaire du permis de recherche peut-il solliciter une période de rétention lorsque le caractère non commercial d'un gisement est reconnu par l'Etat ?",
+    "expected_chunk_id": "texte_normatif_3792_chunk_34",
+    "expected_document_id": "texte_normatif_3792",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. ECHEC TOTAL detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : ni le document ni le chunk exact ne sont trouves dans le top 10 (rang_chunk=None, rang_document=None)."
+  },
+  {
+    "id": "jz0258",
+    "question": "Selon l'article 42 de la convention minière pour phosphates passée avec la société MAIGA HOLDING en application de la loi n° 2016-32, à quelle immunité l'Etat renonce-t-il expressément en cas de procédure engagée par la société relative à la Convention ?",
+    "expected_chunk_id": "texte_normatif_3617_chunk_161",
+    "expected_document_id": "texte_normatif_3617",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. ECHEC TOTAL detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : ni le document ni le chunk exact ne sont trouves dans le top 10 (rang_chunk=None, rang_document=None)."
+  },
+  {
+    "id": "jz0332",
+    "question": "Selon l'article 41 de la convention minière pour l'or passée en application de la loi n° 2016-32 (document 4934), à défaut de règlement amiable dans les trois mois, selon quel règlement les différends découlant de la Convention sont-ils tranchés définitivement, et où est situé le lieu de l'arbitrage ?",
+    "expected_chunk_id": "texte_normatif_4934_chunk_190",
+    "expected_document_id": "texte_normatif_4934",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. ECHEC TOTAL detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : ni le document ni le chunk exact ne sont trouves dans le top 10 (rang_chunk=None, rang_document=None)."
+  },
+  {
+    "id": "jz0378",
+    "question": "Selon la convention minière pour l'or passée en application de la loi n° 2016-32 (document 1402), où les créances entre les Parties et la société d'exploitation font-elles l'objet d'une inscription ?",
+    "expected_chunk_id": "texte_normatif_1402_chunk_523",
+    "expected_document_id": "texte_normatif_1402",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. ECHEC TOTAL detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : ni le document ni le chunk exact ne sont trouves dans le top 10 (rang_chunk=None, rang_document=None)."
+  },
+  {
+    "id": "jz0383",
+    "question": "Selon la convention minière pour or passée avec la Société SAMAGOLD en application de la loi n° 2016-32, à combien de pourcent au maximum l'Etat peut-il se réserver une participation onéreuse supplémentaire au capital social de la société d'exploitation, en sus des 10% d'actions gratuites ?",
+    "expected_chunk_id": "texte_normatif_5543_chunk_96",
+    "expected_document_id": "texte_normatif_5543",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. ECHEC TOTAL detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : ni le document ni le chunk exact ne sont trouves dans le top 10 (rang_chunk=None, rang_document=None)."
+  },
+  {
+    "id": "jz0183",
+    "question": "Selon la convention minière du 16 janvier 2020 pour l'or passée avec la société STRATEX-EMC SA en application de la loi n° 2016-32, quel est l'objet de la Convention ?",
+    "expected_chunk_id": "texte_normatif_5104_chunk_1",
+    "expected_document_id": "texte_normatif_5104",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0227",
+    "question": "Selon la convention minière pour l'or passée avec la Société KEDOUGOU BUSINESS AND MINING SERVICE (KBMS) en application de la loi n° 2016-32, comment la société doit-elle calculer son résultat fiscal pour ses opérations minières sur le territoire sénégalais ?",
+    "expected_chunk_id": "texte_normatif_1402_chunk_140",
+    "expected_document_id": "texte_normatif_1402",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0276",
+    "question": "Selon la convention minière du 23 mars 2005 pour exploitation d'or, d'argent et de substances connexes passée avec la Société AFRIGEM, quel est l'objet de la Convention ?",
+    "expected_chunk_id": "texte_normatif_393_chunk_1",
+    "expected_document_id": "texte_normatif_393",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  },
+  {
+    "id": "jz0333",
+    "question": "Selon la convention minière pour l'or et les substances connexes du 11 mai passée en application de la loi n° 2016-32 (document 387), à quelle condition la société AGEM Sénégal Exploration SUARL est-elle autorisée à effectuer des analyses d'échantillons en dehors du Sénégal ?",
+    "expected_chunk_id": "texte_normatif_387_chunk_62",
+    "expected_document_id": "texte_normatif_387",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. Detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : le bon document est trouve (rang_document=1) mais le chunk exact attendu n apparait pas dans le top 10 des resultats - probable probleme de departage entre chunks du meme document."
+  }
+]

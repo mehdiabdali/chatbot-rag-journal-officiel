@@ -1,0 +1,14 @@
+# Framework utilisé pour créer l'API HTTP du Service 2.
+fastapi
+
+# Serveur ASGI utilisé pour lancer l'application FastAPI.
+# L'option [standard] installe aussi les dépendances utiles pour le développement.
+uvicorn[standard]
+
+# Bibliothèque utilisée pour définir et valider les schémas d'entrée/sortie.
+pydantic
+
+# Framework de tests unitaires.
+pytest
+# Client HTTP utilisé dans les tests pour appeler les routes de l'API.
+httpx

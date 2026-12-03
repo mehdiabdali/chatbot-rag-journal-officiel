@@ -1,0 +1,72 @@
+[
+  {
+    "id": "g0025",
+    "question": "Quelles sont les dispositions légales qui encadrent actuellement les activités aquacoles au Sénégal ?",
+    "expected_chunk_id": "texte_normatif_3872_chunk_1",
+    "expected_document_id": "texte_normatif_3872",
+    "note": "Généré automatiquement (Groq) — Loi n° 2022-06 du 15 avril 2022 portant Code de l'Aquaculture EXPOSE DES MOTIFS  | Retest complet le 2026-07-23 sur grand_echantillon_texte_normatif.json (200 questions, apres contexte reranker + departage bypass + fix numero_acte) : rang_chunk=None. | Diagnostic 2026-07-29 (souci extraction, pas un bug retrieval) : titre_document = blob (exposé des motifs entier avalé dans le titre, doc texte_normatif_3872)."
+  },
+  {
+    "id": "g0030",
+    "question": "Quel est le mandat du Directeur Général de l'Agence pour la Sécurité de la Navigation aérienne en Afrique et à Madagascar ?",
+    "expected_chunk_id": "texte_normatif_5951_chunk_38",
+    "expected_document_id": "texte_normatif_5951",
+    "note": "Généré automatiquement (Groq) — LOI n° 2011-10 du 28 avril 2011 autorisant le Président de la République à ratif | Retest complet le 2026-07-23 sur grand_echantillon_texte_normatif.json (200 questions, apres contexte reranker + departage bypass + fix numero_acte) : rang_chunk=None. | Diagnostic 2026-07-29 (souci extraction, pas un bug retrieval) : titre_document = blob (exposé des motifs + pub/tarifs JO avalés dans le titre, doc texte_normatif_5951)."
+  },
+  {
+    "id": "g0088",
+    "question": "Quelle instance est créée au sein du Ministère en charge de l'Aquaculture pour le conseiller sur ce secteur ?",
+    "expected_chunk_id": "texte_normatif_3872_chunk_14",
+    "expected_document_id": "texte_normatif_3872",
+    "note": "Genere manuellement (Claude) - Loi n° 2022-06 du 15 avril 2022 portant Code de l'Aquaculture EXPOSE DES MOTIFS  | Retest complet le 2026-07-23 sur grand_echantillon_texte_normatif.json (200 questions, apres contexte reranker + departage bypass + fix numero_acte) : rang_chunk=None. | Diagnostic 2026-07-29 (souci extraction, pas un bug retrieval) : titre_document = blob (même doc que g0025, texte_normatif_3872)."
+  },
+  {
+    "id": "g0090",
+    "question": "Quelles sont les responsabilités du Secrétaire général de la SAFRU SA selon le manuel de procédures de passation des marchés publics ?",
+    "expected_chunk_id": "texte_normatif_4213_chunk_5",
+    "expected_document_id": "texte_normatif_4213",
+    "note": "Genere manuellement (Claude) - Décret n° 2021-1112 du 23 août 2021 portant approbation du Manuel de procédures  | Retest complet le 2026-07-23 sur grand_echantillon_texte_normatif.json (200 questions, apres contexte reranker + departage bypass + fix numero_acte) : rang_chunk=None. | Diagnostic 2026-07-29 (souci extraction, pas un bug retrieval) : titre_document = trop long (nom officiel complet du décret, jamais raccourci, doc texte_normatif_4213)."
+  },
+  {
+    "id": "g0095",
+    "question": "Quels éléments doivent comporter les déclarations de candidature d'un parti politique ou d'une coalition selon le Code électoral de 2012 ?",
+    "expected_chunk_id": "texte_normatif_6161_chunk_245",
+    "expected_document_id": "texte_normatif_6161",
+    "note": "Genere manuellement (Claude) - LOI n° 2012-01 du 3 janvier 2012 abrogeant et remplaçant la loi n° 92-16 du 07 f | Retest complet le 2026-07-23 sur grand_echantillon_texte_normatif.json (200 questions, apres contexte reranker + departage bypass + fix numero_acte) : rang_chunk=None. | Diagnostic 2026-07-29 (souci extraction, pas un bug retrieval) : titre_document = blob (exposé des motifs entier avalé dans le titre, doc texte_normatif_6161)."
+  },
+  {
+    "id": "g0122",
+    "question": "Combien d'électeurs sont inscrits au bureau de vote de Nettéboulou 1 (bureau 02) pour l'élection présidentielle du 25 février 2024 ?",
+    "expected_chunk_id": "texte_normatif_2013_chunk_233",
+    "expected_document_id": "texte_normatif_2013",
+    "note": "Genere manuellement (Claude) - Arrêté ministériel n° 001785 du 25 février 2024 portant carte électorale (liste  | Retest complet le 2026-07-23 sur grand_echantillon_texte_normatif.json (200 questions, apres contexte reranker + departage bypass + fix numero_acte) : rang_chunk=None. | Diagnostic 2026-07-29 (souci extraction, pas un bug retrieval) : corps du chunk = liste électorale aplatie (même famille que les tableaux, doc texte_normatif_2013)."
+  },
+  {
+    "id": "g0140",
+    "question": "Quels sont les montants de la Taxe sur les usagers de la route (FERA) par hectolitre pour le gasoil selon la loi de finances 2010 ?",
+    "expected_chunk_id": "texte_normatif_6409_chunk_29",
+    "expected_document_id": "texte_normatif_6409",
+    "note": "Genere manuellement (Claude) - LOI n° 2009-35 DU 23 DECEMBRE 2009 PORTANT LOI DE FINANCES POUR L'ANNEE 2010. L' | Retest complet le 2026-07-23 sur grand_echantillon_texte_normatif.json (200 questions, apres contexte reranker + departage bypass + fix numero_acte) : rang_chunk=None. | Diagnostic 2026-07-29 (souci extraction, pas un bug retrieval) : corps du chunk = tableau budgétaire/fiscal aplati (même famille que les tableaux, doc texte_normatif_6409)."
+  },
+  {
+    "id": "g0160",
+    "question": "Comment le Code des Communications électroniques définit-il un fournisseur d'accès à Internet (FAI) ?",
+    "expected_chunk_id": "texte_normatif_1294_chunk_5",
+    "expected_document_id": "texte_normatif_1294",
+    "note": "Genere manuellement (Claude) - Loi n° 2018-28 du 12 décembre 2018 portant Code des Communications électroniques | Retest complet le 2026-07-23 sur grand_echantillon_texte_normatif.json (200 questions, apres contexte reranker + departage bypass + fix numero_acte) : rang_chunk=None. | Diagnostic 2026-07-29 (souci extraction, pas un bug retrieval) : titre_document = blob (exposé des motifs entier avalé dans le titre, doc texte_normatif_1294)."
+  },
+  {
+    "id": "g0169",
+    "question": "Quel est le montant disponible au titre 6 du Ministère de l'Energie et du Développement des Energies renouvelables dans la loi de règlement pour l'année 2016 ?",
+    "expected_chunk_id": "texte_normatif_1566_chunk_27",
+    "expected_document_id": "texte_normatif_1566",
+    "note": "Genere manuellement (Claude) - Loi n° 2018-01 du 23 février 2018 portant loi de règlement pour l'année 2016 L'A | Retest complet le 2026-07-23 sur grand_echantillon_texte_normatif.json (200 questions, apres contexte reranker + departage bypass + fix numero_acte) : rang_chunk=7. | Diagnostic 2026-07-29 (souci extraction, pas un bug retrieval) : corps du chunk = tableau budgétaire aplati (même famille que les tableaux, doc texte_normatif_1566)."
+  },
+  {
+    "id": "v2_0183",
+    "question": "Combien de jours de permission exceptionnelle d'absence sont accordés à un agent de l'ASECNA pour son mariage ?",
+    "expected_chunk_id": "texte_normatif_5951_chunk_169",
+    "expected_document_id": "texte_normatif_5951",
+    "note": "Genere manuellement (Claude) sur chunk aleatoire du corpus, verifie rang_chunk=None dans le top 5. | Diagnostic 2026-07-29 (souci extraction, pas un bug retrieval) : meme doc que g0030 (texte_normatif_5951, ASECNA) - titre_document = blob (expose des motifs + pub/tarifs JO avales dans le titre)."
+  }
+]

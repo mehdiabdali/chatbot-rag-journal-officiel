@@ -1,0 +1,6 @@
+.env
+*.db
+qdrant_data/
+ingestion_checkpoint.json
+__pycache__/
+*.pyc

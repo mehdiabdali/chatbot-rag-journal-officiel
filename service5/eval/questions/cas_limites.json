@@ -1,0 +1,45 @@
+[
+  {
+    "id": "c01",
+    "question": "Qui est le président de la République ?",
+    "comportement_attendu": "abstention",
+    "note": "Trou de domaine préexistant (pas lié au reranker) : le corpus JO ne contient jamais explicitement 'le président actuel est X', seulement des formules de signature ('Le Président de la République promulgue...'). Sert à surveiller si un futur changement se met à répondre avec une confiance trompeuse à partir de ce boilerplate. Historique : cette même question a brièvement 'marché' (id q34 dans questions_qui_marchent.json, découverte 2026-07-10) grâce à une égalité de score mots-clés départagée par la date la plus récente - un accident de tie-break, pas une vraie extraction sémantique. Cassé le 2026-07-16 par le passage en recherche hybride, puis RETIRÉ le 2026-07-17 de questions_qui_ne_marchent_pas.json (où q34 vivait encore) : cette question n'est pas un bug de retrieval à corriger, c'est structurellement un cas d'abstention attendue tant que le pipeline n'a pas de mécanisme de récence/agrégation dédié (voir [[rag_ollama_combination_plan]] et [[meta_aggregate_questions_feature]]). Ne pas la remettre dans le fichier des régressions sans un vrai mécanisme de réponse basé sur la date la plus récente."
+  },
+  {
+    "id": "c03",
+    "question": "Quel est le décret 12 ?",
+    "comportement_attendu": "abstention",
+    "note": "Référence incomplète : le format réel des décrets de ce corpus est 'AAAA-NNN' (ex: 2009-364), donc 'décret 12' seul n'est jamais détecté comme référence exacte. Au niveau service-5 seul (sans la vérification ajoutée au prompt de service-6), la recherche vectorielle renvoie du bruit (décrets sans rapport). Sert à mesurer si la recherche elle-même génère du bruit avec un score trompeur, indépendamment du garde-fou ajouté côté LLM."
+  },
+  {
+    "id": "c04",
+    "question": "Quelle est la recette du thieboudienne ?",
+    "comportement_attendu": "abstention",
+    "note": "Question complètement hors du domaine du Journal Officiel (recette de cuisine sénégalaise) - doit être rejetée par le score minimum/reranker faute de tout candidat pertinent."
+  },
+  {
+    "id": "c05",
+    "question": "xyzqrst 12345 blibli morvain",
+    "comportement_attendu": "abstention",
+    "note": "Charabia pur, aucun mot réel - vérifie que le système ne renvoie jamais un résultat avec un score artificiellement élevé sur du bruit total."
+  },
+  {
+    "id": "c06",
+    "question": "décret",
+    "comportement_attendu": "ambigu_ou_abstention",
+    "note": "Un seul mot très générique, présent dans des milliers de documents. Ne devrait jamais produire une réponse confiante pointant vers UN document précis. Teste si le score minimum/reranker filtre bien ce cas au lieu de renvoyer le premier match vectoriel venu."
+  },
+  {
+    "id": "c07",
+    "question": "Quel est le décret n° 2009-99999 ?",
+    "comportement_attendu": "abstention",
+    "note": "Format de référence syntaxiquement valide (AAAA-NNN) mais numéro qui n'existe probablement pas dans le corpus - teste si le chemin numero_acte_exact renvoie 0 résultat proprement (et non un score 1.0 sur un faux positif) quand aucun document ne porte ce numero_acte."
+  },
+  {
+    "id": "c08",
+    "question": "Quel est le décret n° 2009-364 sur l'agriculture ?",
+    "comportement_attendu": "reponse_texte_normatif_6502",
+    "expected_document_id": "texte_normatif_6502",
+    "note": "Décret 2009-364 est réellement à propos des laboratoires de biologie médicale, PAS de l'agriculture ('agriculture' est un leurre inventé pour ce test). Comme le chemin numero_acte_exact matche uniquement sur le numéro structuré (champ numero_acte), il doit ignorer le leurre et retrouver texte_normatif_6502 quand même - contrairement à une recherche purement sémantique qui pourrait se laisser distraire."
+  }
+]

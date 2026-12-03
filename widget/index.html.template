@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page de test - widget chatbot</title>
+<style>
+  /* Style de la page hôte uniquement : celui du widget est dans widget.css,
+     séparé pour bien montrer que le widget est autonome. */
+  body {
+    margin: 0;
+    font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background: #f4f5f7;
+    color: #222;
+  }
+  .contenu-page {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 0 24px;
+  }
+  .contenu-page h1 {
+    font-size: 22px;
+  }
+  .contenu-page p {
+    color: #555;
+    line-height: 1.5;
+  }
+</style>
+<link rel="stylesheet" href="widget.css">
+</head>
+<body>
+
+  <!-- Contenu de la page hôte : n'importe quel site tiers, sans rapport
+       avec le chatbot. Le widget doit fonctionner indépendamment de ça. -->
+  <div class="contenu-page">
+    <h1>Page de test — intégration du widget chatbot</h1>
+    <p>
+      Page pour tester le widget
+    </p>
+  </div>
+
+  <!-- ===================== Widget chatbot ===================== -->
+  <!-- Intégration : c'est là toute l'intégration nécessaire côté site hôte.
+       widget.js construit lui-même son HTML (bulle + panneau) et l'insère
+       dans la page au chargement — voir MARKUP_WIDGET dans widget.js.
+       data-api-base pointe vers la gateway (voir Backend/gateway/main.py).
+       Valeur substituée au démarrage du conteneur (voir Dockerfile,
+       docker-entrypoint.d de l'image nginx:alpine) à partir de la variable
+       d'env WIDGET_API_BASE, elle-même définie dans le .env du déploiement
+       (rag-jo-orchestration/.env) — pas de rebuild d'image nécessaire pour
+       changer d'environnement. -->
+  <script src="widget.js" data-api-base="${WIDGET_API_BASE}"></script>
+
+</body>
+</html>

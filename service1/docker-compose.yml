@@ -1,0 +1,14 @@
+﻿
+# Ce fichier permet de lancer le Service 1 avec Docker Compose.
+#commande pour le lancer 
+#docker compose up --build
+services:
+  service-1-consolidation:
+    build: .
+    container_name: jo_service_1_consolidation
+    ports:
+      - "8001:8001"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - DATABASE_URL=sqlite:///jo_demo.db
+      - TAILLE_LOT_SQL=500

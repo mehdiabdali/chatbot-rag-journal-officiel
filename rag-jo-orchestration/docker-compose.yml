@@ -1,0 +1,358 @@
+# =====================================================================
+#  Docker Compose général — RAG Journal Officiel (déploiement autonome)
+# =====================================================================
+#
+#  Contient TOUT : Qdrant + les 6 services + orchestrateur d'ingestion
+#  + gateway + widget. Tous les services tournent en continu.
+#
+#  ---- Déploiement ----
+#
+#  1) Démarrer le système :
+#       docker compose up -d --build
+#
+#  2) Déclencher une ingestion (remplit Qdrant depuis Postgres, ne
+#     retraite que les documents nouveaux depuis le dernier passage grâce
+#     au checkpoint) :
+#       - automatiquement : le backend du site du Journal Officiel appelle
+#         POST /api/ingest sur la gateway (port 8000) à chaque nouvelle
+#         publication ;
+#       - manuellement si besoin : POST http://localhost:8000/api/ingest,
+#         ou GET /api/ingest/status pour suivre l'avancement.
+#
+#     (le volume Qdrant est persistant : les données restent après un
+#      redémarrage, donc l'ingestion ne se refait pas à chaque up)
+#
+#  3) Le système répond aux questions via le widget (port 4200)
+#     ou la gateway (port 8000).
+#
+# =====================================================================
+
+services:
+
+  # ---------------- Base vectorielle (interne au déploiement) --------
+  # Qdrant stocke les embeddings (vecteurs) de chaque segment de document
+  # ainsi que leurs métadonnées (payload). C'est dans cette base que le
+  # Service 4 écrit pendant l'ingestion, et que le Service 5 va chercher
+  # les segments pertinents pour répondre à une question. Le healthcheck
+  # se contente d'ouvrir une connexion TCP sur le port 6333, ce qui suffit
+  # à vérifier que le serveur Qdrant a bien démarré.
+  qdrant:
+    # Version figée (au lieu de :latest) : c'est la version déjà en place
+    # (résolue et testée le 2026-07-16), pour ne pas changer de comportement
+    # au prochain "docker compose pull"/rebuild sans qu'on l'ait décidé.
+    image: qdrant/qdrant:v1.18.2
+    container_name: jo_qdrant
+    restart: unless-stopped
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c '</dev/tcp/localhost/6333' || exit 1"]
+      interval: 60s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+
+  # ================= SERVICES D'INGESTION (permanents) ===============
+  # Ils tournent en continu pour pouvoir répondre à tout moment à une
+  # ingestion déclenchée via POST /api/ingest (voir orchestrateur-ingestion
+  # plus bas), par exemple appelée par le backend du site du Journal Officiel
+  # à chaque nouvelle publication.
+
+  # Service 1 : lit les documents (textes normatifs et annonces) depuis la
+  # base PostgreSQL source du Journal Officiel, et les renvoie par petits
+  # lots à l'orchestrateur. DATABASE_URL pointe vers cette base PostgreSQL,
+  # qui n'est pas définie dans ce docker-compose (elle tourne en dehors du
+  # déploiement, d'où le extra_hosts pour joindre l'hôte depuis le conteneur).
+  service-1-consolidation:
+    build: ../service-1
+    container_name: jo_service_1_consolidation
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1
+      - DATABASE_URL=${DATABASE_URL}
+      - TAILLE_LOT_SQL=50
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8001/docs')"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 15s
+
+  # Service 2 : découpe chaque document reçu du Service 1 en segments plus
+  # courts et cohérents (par article de préférence), afin que le Service 3
+  # produise des embeddings de bonne qualité et que le Service 5 puisse
+  # retrouver des passages précis plutôt que des documents entiers.
+  service-2-segmentation:
+    build: ../service-2
+    container_name: jo_service_2_segmentation
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8002/docs')"]
+      interval: 60s
+      timeout: 3s
+      retries: 10
+      start_period: 15s
+
+  # Service 3 : transforme le texte de chaque segment en vecteur numérique
+  # (embedding) grâce à un modèle de langage français (sentence-camembert).
+  # Ce modèle doit être exactement le même que celui utilisé par le
+  # Service 5 au moment de la recherche, sinon les vecteurs ne seraient pas
+  # comparables entre eux.
+  service-3-vectorisation:
+    build: ../service-3-vectorisation
+    container_name: jo_service_3_vectorisation
+    restart: unless-stopped
+    # Limite mémoire : ce service charge un modèle d'embedding (+ sparse BM25
+    # quand ACTIVER_RECHERCHE_HYBRIDE=true) en RAM. Valeur de départ prudente
+    # à ajuster une fois sur le vrai serveur (voir CLAUDE.md : le tuning
+    # OMP/MKL_NUM_THREADS est déjà noté comme à recalculer là-bas, pareil ici).
+    mem_limit: 3g
+    environment:
+      - PYTHONUNBUFFERED=1
+      - MODELE_EMBEDDING=dangvantuan/sentence-camembert-base
+      # TAILLE_LOT_EMBEDDING=128 et OMP/MKL_NUM_THREADS=8 ont été essayés
+      # (2026-07-14) pour accélérer la ré-ingestion complète : mesuré sans
+      # gain net une fois le débit stabilisé (~58-60 documents/minute avec
+      # ou sans), donc revenu à la valeur d'origine. Le bug de branchement
+      # de TAILLE_LOT_EMBEDDING (ignoré, batch_size figé à 32 dans le code)
+      # reste corrigé côté service-3-vectorisation.
+      - TAILLE_LOT_EMBEDDING=64
+      # Recherche hybride (dense+sparse BM25, voir Service 5) : calcule
+      # aussi un vecteur sparse par segment quand actif. Doit rester
+      # synchronisé avec le même flag côté service-4-indexation et
+      # service-5-recherche.
+      - ACTIVER_RECHERCHE_HYBRIDE=true
+    volumes:
+      # Même modèle que le Service 5 : cache HuggingFace partagé (volume
+      # nommé commun), pour ne pas le re-télécharger à chaque rebuild.
+      - hf_cache:/root/.cache/huggingface
+    # Ce service charge un modèle d'embedding au démarrage : ça peut
+    # prendre 30-90s (plus si téléchargement HF la première fois).
+    # start_period laisse ce temps sans compter d'échecs de healthcheck.
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8003/docs')"]
+      interval: 60s
+      timeout: 3s
+      retries: 30
+      start_period: 90s
+
+  # Service 4 : reçoit les segments vectorisés par le Service 3 et les
+  # enregistre dans la collection Qdrant, avec toutes les métadonnées
+  # nécessaires pour que le Service 5 puisse filtrer les résultats et que
+  # le front puisse citer ses sources. Il dépend de Qdrant en condition
+  # service_healthy, pour ne jamais tenter d'écrire avant que la base
+  # vectorielle soit vraiment prête à recevoir des requêtes.
+  service-4-indexation:
+    build: ../service-4-indexation
+    container_name: jo_service_4_indexation
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1
+      - QDRANT_HOST=qdrant
+      - QDRANT_PORT=6333
+      # jo_segments_hybride : voir service5_hybrid_search_bm25_sparse.
+      # jo_segments (l'ancienne collection) n'est plus alimentée à partir
+      # de maintenant — gardée pour rollback tant qu'elle n'est pas
+      # supprimée.
+      - COLLECTION_QDRANT=jo_segments_hybride
+      - ACTIVER_RECHERCHE_HYBRIDE=true
+      - TAILLE_LOT_UPSERT=256
+    depends_on:
+      qdrant:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8004/docs')"]
+      interval: 60s
+      timeout: 3s
+      retries: 10
+      start_period: 15s
+
+  # Orchestrateur : service HTTP permanent qui expose POST /api/ingest (voir
+  # service_http.py). C'est cette route que le backend du site du Journal
+  # Officiel appelle à chaque nouvelle publication ; la gateway la relaie
+  # (voir plus bas). Ne fait aucun travail métier lui-même, il enchaîne les
+  # appels aux services 1->4. Le fichier de checkpoint (data/) est persistant
+  # via le volume orchestrateur_data, pour ne jamais retraiter les documents
+  # déjà ingérés lors d'un appel suivant.
+  orchestrateur-ingestion:
+    build: ../orchestrateur-ingestion
+    container_name: jo_orchestrateur
+    restart: unless-stopped
+    volumes:
+      - orchestrateur_data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+      - URL_SERVICE_1=http://service-1-consolidation:8001
+      - URL_SERVICE_2=http://service-2-segmentation:8002
+      - URL_SERVICE_3=http://service-3-vectorisation:8003
+      - URL_SERVICE_4=http://service-4-indexation:8004
+      # Timeout HTTP long car la vectorisation CPU d'un gros lot peut
+      # prendre plusieurs minutes.
+      - TIMEOUT_HTTP=1800
+    depends_on:
+      service-1-consolidation:
+        condition: service_healthy
+      service-2-segmentation:
+        condition: service_healthy
+      service-3-vectorisation:
+        condition: service_healthy
+      service-4-indexation:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8010/health')"]
+      interval: 15s
+      timeout: 3s
+      retries: 10
+      start_period: 15s
+
+  # ================= SERVICES PERMANENTS (répondent) =================
+
+  # Service 5 : reçoit la question de l'utilisateur, la transforme en
+  # vecteur avec le même modèle que le Service 3, puis interroge Qdrant
+  # pour trouver les segments les plus proches sémantiquement. SCORE_MINIMUM
+  # écarte les résultats trop peu pertinents, NOMBRE_CANDIDATS fixe combien
+  # de résultats sont examinés avant filtrage, et NOMBRE_MAX_RESULTATS fixe
+  # combien sont finalement renvoyés à la gateway. Le start_period de 90s
+  # laisse le temps au modèle d'embedding de se charger en mémoire au
+  # démarrage du conteneur, avant que le healthcheck ne commence à compter
+  # des échecs.
+  service-5-recherche:
+    build: ../service-5-recherche
+    container_name: jo_service_5_recherche
+    restart: unless-stopped
+    # Limite mémoire : deux modèles en RAM (embedding + reranker
+    # cross-encoder). Valeur de départ prudente, à ajuster sur le vrai
+    # serveur (mêmes réserves que pour service-3-vectorisation ci-dessus).
+    mem_limit: 4g
+    environment:
+      - PYTHONUNBUFFERED=1
+      - QDRANT_HOST=qdrant
+      - QDRANT_PORT=6333
+      # jo_segments_hybride : voir service5_hybrid_search_bm25_sparse.
+      # jo_segments (l'ancienne collection) reste en base pour rollback,
+      # plus interrogée une fois ce flag actif.
+      - COLLECTION_QDRANT=jo_segments_hybride
+      - ACTIVER_RECHERCHE_HYBRIDE=true
+      - MODELE_EMBEDDING=dangvantuan/sentence-camembert-base
+      - SCORE_MINIMUM=0.20
+      - NOMBRE_CANDIDATS=20
+      - NOMBRE_MAX_RESULTATS=5
+      - ACTIVER_RERANKING=true
+      - MODELE_RERANKER=cross-encoder/mmarco-mMiniLMv2-L12-H384-v1
+      - NOMBRE_CANDIDATS_RERANK=30
+      - POIDS_RERANKER=0.6
+      - SEUIL_RERANKER=0.3
+    volumes:
+      # Cache HuggingFace persistant : couvre le modèle d'embedding et le
+      # modèle de reranking (CrossEncoder), qui partagent le même dossier
+      # de cache. Évite de retélécharger les deux à chaque up --build.
+      - hf_cache:/root/.cache/huggingface
+    depends_on:
+      qdrant:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8005/docs')"]
+      interval: 15s
+      timeout: 3s
+      retries: 30
+      # 150s (au lieu de 90s) : deux modèles chargent maintenant en
+      # mémoire au démarrage (embedding + reranker cross-encoder).
+      start_period: 150s
+
+  # Service 6 : reçoit la question et les segments trouvés par le Service 5,
+  # construit le contexte à envoyer au modèle de langage Groq (LLM_MODELE),
+  # et rédige la réponse finale affichée dans le chatbot. Si aucune clé
+  # GROQ_API_KEY n'est fournie, ou si Groq échoue (quota dépassé, etc.), il
+  # bascule sur une réponse locale de secours plutôt que de renvoyer une
+  # erreur à l'utilisateur.
+  service-6-reponse:
+    build: ../service-6-reponse
+    container_name: jo_service_6_reponse
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1
+      - LLM_MODELE=llama-3.3-70b-versatile
+      - URL_SERVICE_RECHERCHE=http://service-5-recherche:8005
+      - SCORE_MINIMUM=0.20
+      - GROQ_API_KEY=${GROQ_API_KEY}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8006/docs')"]
+      interval: 15s
+      timeout: 3s
+      retries: 10
+      start_period: 15s
+
+
+  # Gateway : seul point d'entrée exposé au front. Elle enchaîne les appels
+  # au Service 5 puis au Service 6 pour produire une réponse, et sert aussi
+  # les fichiers PDF stockés dans MinIO (les variables MINIO_* servent à
+  # s'y connecter) pour que le front puisse afficher le document source
+  # d'une réponse. Elle attend que les deux services dont elle dépend soient
+  # healthy avant de démarrer réellement.
+  gateway:
+    build: ../gateway
+    container_name: jo_gateway
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - URL_SERVICE_RECHERCHE=http://service-5-recherche:8005
+      - URL_SERVICE_REPONSE=http://service-6-reponse:8006
+      - URL_ORCHESTRATEUR=http://orchestrateur-ingestion:8010
+      - MINIO_ENDPOINT=${MINIO_ENDPOINT}
+      - MINIO_ACCESS_KEY=${MINIO_ACCESS_KEY}
+      - MINIO_SECRET_KEY=${MINIO_SECRET_KEY}
+      - MINIO_SECURE=${MINIO_SECURE}
+      - MINIO_BUCKET=${MINIO_BUCKET}
+    depends_on:
+      service-5-recherche:
+        condition: service_healthy
+      service-6-reponse:
+        condition: service_healthy
+      # Ajouté : la gateway relaie POST /api/ingest vers l'orchestrateur
+      # (URL_ORCHESTRATEUR ci-dessus) ; sans cette dépendance, un appel
+      # d'ingestion juste après le démarrage du stack pouvait échouer le
+      # temps que ce service devienne healthy.
+      orchestrateur-ingestion:
+        condition: service_healthy
+
+  # Widget : page de démo (widget/index.html) qui charge le chatbot
+  # autonome (widget.js + widget.css), servie telle quelle par nginx sur le
+  # port 80 du conteneur (exposé en 4200 côté hôte). Contrairement au
+  # frontend Angular, le widget appelle la gateway directement en absolu
+  # (URL_GATEWAY_BASE dans widget.js) plutôt que via un proxy nginx same-origin.
+  widget:
+    build: ../../widget
+    container_name: jo_widget
+    restart: unless-stopped
+    ports:
+      - "4200:80"
+    environment:
+      # Corrige un bug : cette variable existait déjà dans .env (avec le
+      # commentaire "à changer en prod") mais n'était jamais lue nulle part —
+      # la page de démo (widget/index.html.template) gardait localhost:8000
+      # en dur une fois déployée. Voir widget/Dockerfile pour le mécanisme
+      # de substitution au démarrage du conteneur.
+      - WIDGET_API_BASE=${WIDGET_API_BASE}
+    depends_on:
+      - gateway
+
+# Volumes nommés : leurs données survivent à un docker compose down et à un
+# redémarrage du conteneur, contrairement au système de fichiers du
+# conteneur lui-même qui est réinitialisé à chaque recréation.
+volumes:
+  # Contenu de la base vectorielle Qdrant (vecteurs + métadonnées indexés).
+  qdrant_data:
+  # Fichier de checkpoint de l'orchestrateur d'ingestion (data/ingestion_checkpoint.json),
+  # pour reprendre une ingestion interrompue sans tout relire depuis le début.
+  orchestrateur_data:
+  # Cache HuggingFace (modèle d'embedding sentence-camembert, + reranking
+  # pour le service 5), partagé entre les services 3 et 5 (même modèle
+  # d'embedding) et entre rebuilds, pour éviter un retéléchargement.
+  hf_cache:

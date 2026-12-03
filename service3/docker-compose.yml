@@ -1,0 +1,10 @@
+﻿services:
+  service-3-vectorisation:
+    build: .
+    container_name: jo_service_3_vectorisation
+    ports:
+      - "8003:8003"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - MODELE_EMBEDDING=dangvantuan/sentence-camembert-base
+      - TAILLE_LOT_EMBEDDING=64

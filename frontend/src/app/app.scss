@@ -1,0 +1,734 @@
+// Couleurs : en CSS custom properties (et non en variables SCSS figées à la
+// compilation) pour pouvoir basculer clair/sombre au runtime via la classe
+// .mode-sombre posée sur l'hôte du composant (voir modeSombre dans app.ts).
+// Toutes les couleurs du fichier passent par var(--nom) au lieu d'être
+// écrites en dur, comme ça il suffit de changer les valeurs ici pour que
+// tout le composant change de thème d'un coup.
+:host {
+  --couleur-principale: black;             // couleur "encre" : texte, bordures, fonds de bouton
+  --couleur-principale-survol: #212121;    // même chose mais au survol (:hover)
+  --ombre: rgba(0, 0, 0, 0.05);            // ombres portées (sidebar, visionneuse PDF...)
+  --texte-bulle: white;                    // couleur de texte quand le fond est couleur-principale
+  --texte-secondaire: #777;                // texte discret (ex. bouton "Copier")
+  --background: white;                     // fond principal des zones (chat, header...)
+  --background-survol: rgb(218, 218, 218); // fond des bulles utilisateur et éléments survolés
+  --background-message: var(--background-survol);
+  --overlay-badge: rgba(255, 255, 255, 0.15); // petit voile semi-transparent (badge de page sur les sources)
+}
+
+// Mêmes variables, valeurs inversées pour le mode sombre. Comme tout le
+// reste du fichier utilise var(--...) et jamais les couleurs directement,
+// ce seul bloc suffit à retourner tout le thème.
+:host(.mode-sombre) {
+  --couleur-principale: white;
+  --couleur-principale-survol: #bdbcbc;
+  --ombre: rgba(0, 0, 0, 0.5);
+  --texte-bulle: black;
+  --texte-secondaire: #999;
+  --background: #1a1a1a;
+  --background-survol: #2c2c2c;
+  --background-message: var(--background-survol);
+  --overlay-badge: rgba(0, 0, 0, 0.15);
+}
+
+
+// Message d'accueil affiché tant qu'aucune question n'a été posée
+.message.bienvenue {
+  background-color: var(--background);
+    align-self: flex-end !important; 
+    margin: 0 auto !important;
+    text-align: center; 
+    border-radius: 30px; 
+    width: 80%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 500;
+    font-size: xx-large;
+    color: var(--couleur-principale);
+  max-width: 700px;
+}
+
+
+//style des messages du chatbot et de l'utilisateur
+
+// Conteneur scrollable qui empile tous les messages de la conversation
+.messages {
+  flex: 1;
+  width: 100%;
+  overflow-y: auto;
+  padding: 80px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.message {
+  margin-bottom: 1rem;
+  padding: 10px 15px;
+  border-radius: 8px;
+  max-width: 80%;
+  font-weight: 500;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: large;
+  color: var(--couleur-principale);
+}
+
+// Bulle du chatbot : alignée à gauche
+.message.bot {
+  background-color: var(--background);
+  align-self: flex-start;
+  border-bottom-left-radius: 0;
+}
+
+// Bulle de l'utilisateur : alignée à droite
+.message.user {
+  background-color: var(--background-message);
+  align-self: flex-end;
+  border-bottom-right-radius: 0;
+  margin-left: auto;
+}
+
+// Logo de chargement (trois points)
+.chargement {
+  display: flex;
+  gap: 6px;
+  padding: 6px 0;
+  align-items: center;
+
+  span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--couleur-principale);
+    animation: rebond 1.2s infinite ease-in-out;
+
+    &:nth-child(2) { animation-delay: 0.2s; }
+    &:nth-child(3) { animation-delay: 0.4s; }
+  }
+}
+
+@keyframes rebond {
+  0%, 80%, 100% { transform: scale(0.6); opacity: 0.3; }
+  40% { transform: scale(1); opacity: 1; }
+}
+
+// Section plein écran qui contient tout le chatbot (sidebar + zone de chat)
+.chat-section {
+  height: 100vh;
+  background-color: var(--background);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: padding-left 0.3s ease-in-out;
+  overflow: hidden;
+  padding-left: 60px;
+  &.menu-ouvert {
+    padding-left: 300px;
+  }
+}
+
+// Ligne principale : espaceur gauche + fenêtre de chat + espaceur droit
+// (+ visionneuse PDF quand elle s'ouvre, voir .visionneuse-pdf plus bas)
+.zone-principale {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  overflow: hidden;
+}
+
+// Les deux espaceurs se réduisent (flex-grow: 0) quand la visionneuse PDF
+// s'ouvre, ce qui pousse le chat sur le côté pour laisser la place au PDF.
+.spacer-gauche,
+.spacer-droit {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  min-width: 0;
+  transition: flex-grow 0.4s ease-in-out;
+}
+
+.zone-principale.pdf-ouvert .spacer-gauche,
+.zone-principale.pdf-ouvert .spacer-droit {
+  flex-grow: 0;
+}
+
+// Colonne centrale : historique des messages + zone de saisie
+.chat-container {
+  width: 100%;
+  max-width: 650px;
+  height: 100vh;
+  background: var(--background);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  flex: 0 1 650px;
+  min-width: 0;
+}
+
+// Panneau latéral qui affiche le PDF source d'un document, ouvert via
+// ouvrirDocument() dans app.ts (clic sur un bouton "source")
+.visionneuse-pdf {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--background-survol);
+  box-shadow: -15px 0 15px var(--ombre);
+  min-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: flex-grow 0.4s ease-in-out, opacity 0.3s ease-in-out;
+
+  &.actif {
+    flex-grow: 1;
+    opacity: 1;
+    transition: flex-grow 0.4s ease-in-out, opacity 0.3s ease-in-out 0.15s;
+  }
+
+  .visionneuse-pdf-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background-color: var(--background);
+    flex-shrink: 0;
+    border-bottom: 1px solid var(--ombre);
+
+    .bouton-retour-chat {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background-color: transparent;
+      color: var(--couleur-principale);
+      border: 1px solid var(--couleur-principale);
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+      cursor: pointer;
+
+      &:hover {
+        background-color: var(--background-survol);
+      }
+
+      svg {
+        width: 16px;
+        height: 16px;
+      }
+    }
+
+    .titre-document-actif {
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      font-weight: 500;
+      font-size: 16px;
+      color: var(--couleur-principale);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+
+  .visionneuse-pdf-corps {
+    flex: 1;
+    overflow: hidden;
+    min-width: 500px;
+  }
+}
+
+//Bouton envoyer
+button {
+  padding: 12px 24px;
+  background-color: var(--couleur-principale);
+  color: var(--background);
+  border: none;
+  border-radius: 100px;
+  cursor: pointer;
+  font-size: 16px;
+
+  &:hover {
+    background-color: var(--couleur-principale-survol);
+  }
+}
+
+// Bas de page fixe qui contient la barre de saisie
+footer {
+  width: 100%;
+  background-color: var(--background);
+  padding: 15px 20px 30px 20px;
+  flex-shrink: 0;
+  display: block;
+
+  // Bouton "Filtres" + panneau qui apparaît au clic, juste au-dessus de
+  // la barre de saisie.
+  .conteneur-filtres {
+    width: 80%;
+    max-width: 700px;
+    margin: 0 auto 8px auto;
+
+    .bouton-filtres {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      color: var(--texte-secondaire);
+      padding: 4px 0;
+      font-size: 13px;
+
+      &:hover {
+        color: var(--couleur-principale);
+        background: transparent;
+      }
+
+      svg {
+        width: 14px;
+        height: 14px;
+      }
+
+      .badge-filtres {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 16px;
+        height: 16px;
+        padding: 0 4px;
+        border-radius: 999px;
+        background: var(--couleur-principale);
+        color: var(--background);
+        font-size: 10px;
+        font-weight: 600;
+        line-height: 1;
+      }
+    }
+
+    .panneau-filtres {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 8px;
+
+      .champ-filtre {
+        background: var(--background);
+        border: 1px solid var(--couleur-principale);
+        border-radius: 14px;
+        padding: 8px 14px;
+        font-size: 13px;
+        color: var(--couleur-principale);
+        font-family: sans-serif;
+
+        &::placeholder {
+          color: var(--texte-secondaire);
+        }
+      }
+    }
+  }
+
+  // La "pilule" arrondie qui entoure le textarea et le bouton d'envoi
+  .conteneur-barre-recherche {
+    display: flex;
+    align-items: flex-end;
+    min-height: 44px;
+    background-color: var(--background);
+    border: 1px solid var(--couleur-principale);
+    border-radius: 22px;
+    padding: 11px 8px 15px 18px;
+    width: 80%;
+    max-width: 700px;
+    margin: 0 auto;
+    box-sizing: border-box;
+
+    &:focus-within {
+      border-color: var(--couleur-principale);
+    }
+
+    // Le <textarea> où l'utilisateur tape sa question
+    .zone-saisie {
+      flex: 1;
+      height: 20px;
+      min-height: 20px;
+      max-height: 150px;
+      line-height: 20px;
+      background: transparent;
+      border: none;
+      outline: none;
+      resize: none;
+      padding: 0;
+      margin-right: 10px;
+      font-family: sans-serif;
+      font-size: 15px;
+      color: var(--couleur-principale);
+      overflow-y: hidden;
+    }
+
+    .element-avec-bulle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: -6px;
+    }
+
+    // Bouton rond en bout de barre : flèche "Envoyer" au repos, carré
+    // "Arrêter" pendant une réponse (voir enChargement dans app.ts/app.html)
+    .bouton-envoi {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 32px;
+      height: 32px;
+      background-color: var(--couleur-principale);
+      color: var(--background);
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      padding: 0;
+      flex-shrink: 0;
+
+      &:hover {
+        background-color: var(--couleur-principale-survol);
+      }
+
+      svg {
+        width: 16px;
+        height: 16px;
+        display: block;
+      }
+    }
+  }
+}
+
+// Menu latéral rétractable (60px fermé, 300px ouvert via barreLateraleOuverte)
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 60px;
+  height: 100vh;
+  background-color: var(--background);
+  box-shadow: 4px 0 15px var(--ombre);
+  z-index: 1000;
+  transition: width 0.3s ease-in-out;
+
+  // Quand le menu est ouvert, les libellés texte des items redeviennent visibles
+  &.open {
+    width: 300px;
+    .sidebar-menu li .texte-menu {
+      opacity: 1;
+      visibility: visible;
+      transition-delay: 0.1s;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      font-weight: 500;
+    }
+  }
+
+  // Petit bouton flèche accroché au bord du menu, pour l'ouvrir/fermer
+  .bouton-bascule-menu {
+    position: absolute;
+    top: 30px; 
+    right: -20px; 
+    width: 20px;
+    height: 30px;
+    background-color: var(--background);
+    border: 1px solid var(--background);
+    border-left: none; 
+    border-radius: 0 8px 8px 0; 
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 4px 0 5px var(--ombre); 
+    color: var(--couleur-principale);
+    padding: 0;
+
+    &:hover {
+      background-color: var(--background);
+    }
+
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+  // Espace réservé en haut du menu (sous le bouton bascule)
+  .sidebar-header {
+    display: flex;
+    align-items: center;
+    padding: 20px 25px;
+    margin-top: 30px;
+    white-space: nowrap;
+  }
+
+  // Liste des actions du menu : "Nouvelle discussion", "Mode sombre"...
+  .sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      display: flex;
+      align-items: center;
+      padding: 15px 5px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+      white-space: nowrap;
+
+      &:hover {
+        background-color: var(--background-survol);
+        color: var(--couleur-principale);
+        border-radius: 0 40px 40px 0;        
+      }
+
+      .icone-menu {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 40px; 
+        margin-right: 20px;
+        color: var(--couleur-principale);
+
+        svg {
+          width: 40px;
+          height: 40px;
+        }
+      }
+
+      .texte-menu {
+        font-size: 16px;
+        opacity: 0;
+        visibility: hidden; 
+        color: var(--couleur-principale);
+        transition: opacity 0.2s ease, visibility 0.2s ease;
+      }
+    }
+  }
+}
+
+// Petit système de tooltip réutilisable : tout élément avec cette classe
+// affiche sa .bulle-info au survol (voir "Nouvelle discussion", le logo,
+// le bouton bascule menu, le bouton envoyer...)
+.element-avec-bulle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+
+  // La bulle elle-même, cachée par défaut (opacity: 0), avec sa petite
+  // flèche pointue faite des deux pseudo-éléments ::before/::after
+  .bulle-info {
+    background-color: var(--couleur-principale);
+    color: var(--texte-bulle);
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    border: 1px solid var(--couleur-principale);
+    position: absolute;
+    left: 100%;
+    margin-left: 15px;
+    white-space: nowrap;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
+    transform: translateX(-10px);
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      margin-top: -6px; 
+      left: -6px;
+      border-style: solid;
+      border-width: 6px 6px 6px 0; 
+      border-color: transparent var(--couleur-principale) transparent transparent;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      margin-top: -6px;
+      left: -5px; 
+      border-style: solid;
+      border-width: 6px 6px 6px 0;
+      border-color: transparent var(--couleur-principale) transparent transparent;
+    }
+  }
+
+  &:hover .bulle-info {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+  }
+}
+
+// Liste des boutons "source" (documents PDF cités) sous une réponse du bot
+.sources {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  .sources-titre {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--couleur-principale);
+    margin: 0 0 4px 0;
+  }
+
+  .source-link {
+    background-color: var(--couleur-principale);
+    color: var(--texte-bulle);
+    border: none;
+    border-radius: 16px;
+    padding: 10px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: left;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    transition: background-color 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    overflow: hidden;
+
+    &:hover {
+      background-color: var(--couleur-principale-survol);
+    }
+
+    // Petit badge "p.X" affiché à droite du titre du document
+    .source-page {
+      flex-shrink: 0;
+      font-size: 12px;
+      opacity: 0.85;
+      white-space: nowrap;
+      // Léger voile pour détacher le badge de page du fond du bouton,
+      // sans dépendre d'une couleur fixe (blanc semi-transparent en clair,
+      // noir semi-transparent en sombre, voir --overlay-badge).
+      background: var(--overlay-badge);
+      border-radius: 8px;
+      padding: 2px 7px;
+    }
+  }
+}
+
+
+
+
+/* Rendu Markdown dans les réponses du bot */
+.message.bot {
+  markdown {
+    p { margin: 0 0 10px 0; }
+    p:last-child { margin-bottom: 0; }
+
+    ul, ol {
+      margin: 8px 0;
+      padding-left: 22px;
+    }
+
+    li { margin-bottom: 6px; }
+
+    strong { font-weight: 700; }
+
+    h1, h2, h3 {
+      font-size: 1.1em;
+      font-weight: 700;
+      margin: 12px 0 8px 0;
+    }
+
+    code {
+      background-color: var(--background-survol);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+  }
+}
+
+/* Bouton copier sous les réponses */
+.bouton-copier {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  // texte-secondaire (gris) plutôt qu'une couleur fixe : gris clair (#777)
+  // sur fond clair, gris plus soutenu (#999) sur fond sombre, pour garder
+  // un contraste discret mais lisible dans les deux thèmes.
+  color: var(--texte-secondaire);
+  border: none;
+  padding: 6px 0;
+  margin-top: 6px;
+  font-size: 13px;
+  cursor: pointer;
+
+  &:hover {
+    color: var(--couleur-principale);
+    background: transparent;
+  }
+
+  svg {
+    width: 15px;
+    height: 15px;
+  }
+}
+
+.sources {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  .sources-titre {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--couleur-principale);
+    margin: 0 0 4px 0;
+  }
+
+  .source-link {
+    background-color: var(--couleur-principale);
+    color: var(--texte-bulle);
+    border: none;
+    border-radius: 16px;
+    padding: 10px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: left;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    transition: background-color 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    overflow: hidden;
+
+    &:hover {
+      background-color: var(--couleur-principale-survol);
+    }
+
+    .source-page {
+      flex-shrink: 0;
+      font-size: 12px;
+      opacity: 0.85;
+      white-space: nowrap;
+      // Léger voile pour détacher le badge de page du fond du bouton,
+      // sans dépendre d'une couleur fixe (blanc semi-transparent en clair,
+      // noir semi-transparent en sombre, voir --overlay-badge).
+      background: var(--overlay-badge);
+      border-radius: 8px;
+      padding: 2px 7px;
+    }
+  }
+}
+
+/* Bouton envoi désactivé */
+.bouton-envoi:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

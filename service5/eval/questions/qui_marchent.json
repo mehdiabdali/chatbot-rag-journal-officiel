@@ -1,0 +1,2375 @@
+[
+  {
+    "id": "jz0001",
+    "question": "Selon l'arrêté ministériel n° 001748 du 22 janvier 2024 autorisant une association étrangère à exercer ses activités, dans quel but l'association mènera-t-elle ses activités sur le territoire national ?",
+    "expected_chunk_id": "texte_normatif_2014_chunk_2",
+    "expected_document_id": "texte_normatif_2014",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0002",
+    "question": "Selon le décret n° 2024-2878 relatif à l'orthographe et à la séparation des mots en Paloor, comment les marques du défini, de l'indéfini, d'altérité, du démonstratif, du possessif et du numéral sont-elles positionnées par rapport au nom, à l'exception de la classe zéro ?",
+    "expected_chunk_id": "texte_normatif_690_chunk_14",
+    "expected_document_id": "texte_normatif_690",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0003",
+    "question": "Selon le décret n° 2012-284 fixant le régime spécial applicable aux agents non fonctionnaires des collectivités locales, par quel texte le personnel des services informatiques des collectivités locales est-il régi ?",
+    "expected_chunk_id": "texte_normatif_6104_chunk_26",
+    "expected_document_id": "texte_normatif_6104",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0004",
+    "question": "Selon l'article 71 du décret n° 2022-2295 portant Code des marchés publics, dans quel délai la commission doit-elle proposer l'attribution du marché à compter de la séance d'ouverture des plis, et de combien de jours ce délai peut-il exceptionnellement être prorogé ?",
+    "expected_chunk_id": "texte_normatif_2655_chunk_82",
+    "expected_document_id": "texte_normatif_2655",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0005",
+    "question": "Selon l'article 179 de la loi n° 2023-15 portant Code de l'Environnement, à quoi est assujettie toute attribution de site ou de couloir pour l'exploitation minière artisanale ?",
+    "expected_chunk_id": "texte_normatif_2611_chunk_184",
+    "expected_document_id": "texte_normatif_2611",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0007",
+    "question": "Selon l'article 38 de la loi n° 2015-18 portant Code de la Pêche maritime, dans quels cas la licence de pêche attribuée à un navire déterminé peut-elle être transférée à un autre navire ?",
+    "expected_chunk_id": "texte_normatif_4335_chunk_38",
+    "expected_document_id": "texte_normatif_4335",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0008",
+    "question": "Selon l'arrêté ministériel n° 014061 du 03 avril 2019 autorisant le lotissement d'un terrain non immatriculé pour le compte de la Commune de Sinthiou Malem, sur la base de quels procès-verbaux le certificat de conformité est-il établi ?",
+    "expected_chunk_id": "texte_normatif_456_chunk_7",
+    "expected_document_id": "texte_normatif_456",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0010",
+    "question": "Selon la convention minière pour manganèse du périmètre de Diombalou passée avec GROUPE SOSESA, quelles mesures la société doit-elle prendre concernant les terres excavées pour contrôler les risques environnementaux ?",
+    "expected_chunk_id": "texte_normatif_3387_chunk_160",
+    "expected_document_id": "texte_normatif_3387",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0011",
+    "question": "Selon l'article 69 de la loi n° 2021-25 portant sur les prix et la protection du consommateur, par quels moyens le refus de vente peut-il être constaté ?",
+    "expected_chunk_id": "texte_normatif_4350_chunk_72",
+    "expected_document_id": "texte_normatif_4350",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0012",
+    "question": "Selon l'article 31 du décret n° 2012-970 portant statut particulier du cadre des fonctionnaires des travaux publics et des transports des collectivités locales, combien d'années de services effectifs dans le corps sont exigées pour qu'un projeteur de 2e classe soit promu projeteur de 1ère classe, 1er échelon ?",
+    "expected_chunk_id": "texte_normatif_5956_chunk_32",
+    "expected_document_id": "texte_normatif_5956",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0013",
+    "question": "Selon l'arrêté ministériel n° 004067 fixant le montant de la caution pour les élections législatives du 31 juillet 2022, quel est le format et la quantité des affiches destinées à faire connaître le programme de chaque liste de candidats ?",
+    "expected_chunk_id": "texte_normatif_4059_chunk_2",
+    "expected_document_id": "texte_normatif_4059",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0014",
+    "question": "Selon le décret n° 2013-250 portant création du Grand Prix du Président de la République pour les Sciences, en quoi consiste la récompense du Prix d'encouragement pouvant être décerné en plus du Grand Prix ?",
+    "expected_chunk_id": "texte_normatif_5823_chunk_6",
+    "expected_document_id": "texte_normatif_5823",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0015",
+    "question": "Selon le décret n° 2013-732 portant approbation du règlement intérieur du Conseil Economique, Social et Environnemental, qui préside l'élection des membres du Bureau en cas d'empêchement du Président ?",
+    "expected_chunk_id": "texte_normatif_5826_chunk_8",
+    "expected_document_id": "texte_normatif_5826",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0016",
+    "question": "Selon le décret n° 2020-2211 relatif aux attributions du Ministre du Développement industriel et des Petites et Moyennes Industries, avec quel autre ministre collabore-t-il pour la surveillance des installations industrielles classées ?",
+    "expected_chunk_id": "texte_normatif_5502_chunk_1",
+    "expected_document_id": "texte_normatif_5502",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0018",
+    "question": "Selon la convention minière pour or du périmètre de Souroukoto passée en application de la loi n° 2016-32, par qui la liste minière annexée à la Convention doit-elle être approuvée ?",
+    "expected_chunk_id": "texte_normatif_5543_chunk_118",
+    "expected_document_id": "texte_normatif_5543",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0019",
+    "question": "Selon l'article 64 de l'Accord de Bangui révisé, ratifié par la loi n° 2017-05, quelle est la durée de protection d'une interprétation ou exécution fixée sur un vidéogramme, à compter de la fin de l'année de la fixation ?",
+    "expected_chunk_id": "texte_normatif_1876_chunk_434",
+    "expected_document_id": "texte_normatif_1876",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0020",
+    "question": "Selon la convention minière du 08 août 2017 passée avec la Société Sénégalaise de Négoce Internationale (SNEPAC), quelles infrastructures l'Etat garantit-il à la société pour ses opérations ?",
+    "expected_chunk_id": "texte_normatif_428_chunk_149",
+    "expected_document_id": "texte_normatif_428",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0021",
+    "question": "Selon l'arrêté ministériel n° 7746 portant ouverture de la campagne de vérification périodique des instruments de mesure de l'année 2015, où les rajusteurs, balanciers et réparateurs agréés peuvent-ils exercer pendant la durée de la campagne ?",
+    "expected_chunk_id": "texte_normatif_4227_chunk_4",
+    "expected_document_id": "texte_normatif_4227",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0022",
+    "question": "Selon l'article 20 du décret n° 2020-1524 fixant le statut des notaires, quel titre le président sortant de la Chambre des notaires prend-il pendant la durée du mandat de son successeur ?",
+    "expected_chunk_id": "texte_normatif_4930_chunk_20",
+    "expected_document_id": "texte_normatif_4930",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0023",
+    "question": "Selon l'article 56 de l'Accord de Bangui révisé, ratifié par la loi n° 2017-05, dans quel délai le titulaire du brevet peut-il intenter un recours contre une décision d'octroi d'une licence non volontaire ?",
+    "expected_chunk_id": "texte_normatif_1876_chunk_110",
+    "expected_document_id": "texte_normatif_1876",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0024",
+    "question": "Selon l'arrêté ministériel n° 003736 du 29 février 2024 autorisant l'occupation d'un terrain du domaine public maritime à Ngaparou, à quel moment la redevance d'occupation peut-elle être révisée par l'Administration ?",
+    "expected_chunk_id": "texte_normatif_1971_chunk_6",
+    "expected_document_id": "texte_normatif_1971",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0025",
+    "question": "Selon l'arrêté ministériel n° 024665 fixant la liste des conditions minimales obligatoires et des indicateurs de performance pour 2025, quel article du décret n° 2018-1250 prévoit l'enveloppe « allocation de performance » du Fonds d'Équipement des Collectivités territoriales ?",
+    "expected_chunk_id": "texte_normatif_2351_chunk_1",
+    "expected_document_id": "texte_normatif_2351",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0026",
+    "question": "Selon le décret n° 2009-421 du 27 avril 2009, selon quels critères les logements du domaine immobilier de l'Administration pénitentiaire, autres que ceux de fonction ou de service, sont-ils attribués au personnel ?",
+    "expected_chunk_id": "texte_normatif_6499_chunk_6",
+    "expected_document_id": "texte_normatif_6499",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0027",
+    "question": "Selon l'article 62 du décret n° 2020-1589 portant Statut des huissiers de justice, à quel âge minimum une personne doit-elle être pour être recrutée en qualité de clerc assermenté ?",
+    "expected_chunk_id": "texte_normatif_5662_chunk_62",
+    "expected_document_id": "texte_normatif_5662",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0028",
+    "question": "Selon la convention minière pour phosphates du périmètre de Sadio passée avec la société MAIGA HOLDING SAS, à quoi la société est-elle tenue, en concertation avec les autorités et élus locaux, vis-à-vis des populations vivant dans la zone du périmètre de recherche ?",
+    "expected_chunk_id": "texte_normatif_3617_chunk_38",
+    "expected_document_id": "texte_normatif_3617",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0029",
+    "question": "Selon le décret n° 2015-1113 du 24 juillet 2015, à qui la Médaille d'Honneur de la Marine nationale est-elle concédée à titre exceptionnel ?",
+    "expected_chunk_id": "texte_normatif_4108_chunk_1",
+    "expected_document_id": "texte_normatif_4108",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0030",
+    "question": "Selon l'article 5 de la loi organique n° 2016-26 portant statut des magistrats de la Cour des Comptes, quel pouvoir du Premier Président de la Cour ne fait pas obstacle à l'inamovibilité des magistrats du siège ?",
+    "expected_chunk_id": "texte_normatif_3277_chunk_5",
+    "expected_document_id": "texte_normatif_3277",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0031",
+    "question": "Selon la convention minière du 11 septembre 2019 pour or passée avec la société COMPTOIR AURIFERE DE L'AFRIQUE-Sarl, à quelle convention internationale relative aux déchets toxiques la société doit-elle se conformer ?",
+    "expected_chunk_id": "texte_normatif_5103_chunk_65",
+    "expected_document_id": "texte_normatif_5103",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0032",
+    "question": "Selon le décret n° 2013-372 du 2 avril 2013, pour quelle durée le mandat des délégations spéciales dans les communes de Mboss, Fass et les communautés rurales de Panal Wolof, Dara Mboss et Ourour est-il prorogé ?",
+    "expected_chunk_id": "texte_normatif_5904_chunk_1",
+    "expected_document_id": "texte_normatif_5904",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0033",
+    "question": "Selon l'article 252 de la loi n° 65-61 portant Code de procédure pénale, modifiée par la loi n° 2016-30, à quelle condition le président peut-il ordonner le renvoi d'une affaire à une audience ultérieure ?",
+    "expected_chunk_id": "texte_normatif_3178_chunk_36",
+    "expected_document_id": "texte_normatif_3178",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0034",
+    "question": "Selon l'arrêté ministériel n° 18375 portant attribution d'une autorisation d'exploitation de petite mine de phosphates à SEPHOS SENEGAL S.A. sur le périmètre « Baïti », après combien de temps sans démarrage des travaux, à compter de la notification, l'autorisation peut-elle être retirée ?",
+    "expected_chunk_id": "texte_normatif_3025_chunk_11",
+    "expected_document_id": "texte_normatif_3025",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0035",
+    "question": "Selon l'arrêté n° 03149/MEDER/DH portant organisation du Programme national de Biogaz du Sénégal (PNB-SN-Phase 2), à quelle fréquence minimale le Comité technique et de gestion se réunit-il ?",
+    "expected_chunk_id": "texte_normatif_4408_chunk_10",
+    "expected_document_id": "texte_normatif_4408",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0036",
+    "question": "Selon l'article 413 de la loi n° 2018-24 portant loi de finances rectificative pour l'année 2018, quel est le montant de la taxe additionnelle applicable, par litre, aux alcools d'un titrage supérieur à 15° d'alcool pur ?",
+    "expected_chunk_id": "texte_normatif_1766_chunk_26",
+    "expected_document_id": "texte_normatif_1766",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0037",
+    "question": "Selon l'arrêté ministériel n° 000502 portant composition du Comité Scientifique et Technique de Biosécurité, combien de jours au moins avant la date de la réunion les membres doivent-ils recevoir le dossier de la saisine ?",
+    "expected_chunk_id": "texte_normatif_4594_chunk_7",
+    "expected_document_id": "texte_normatif_4594",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0038",
+    "question": "Selon le décret n° 2023-444 fixant les procédures de passation des titres d'exercice dans le secteur de l'électricité, quelle structure initie les procédures d'appel d'offres en matière d'électrification rurale ?",
+    "expected_chunk_id": "texte_normatif_2871_chunk_6",
+    "expected_document_id": "texte_normatif_2871",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0039",
+    "question": "Selon l'arrêté ministériel n° 00124 portant certificat de conformité environnementale des installations de l'Usine de Bouillons de PATISEN, à quelle structure les rapports périodiques de mise en œuvre de la gestion environnementale et sociale doivent-ils être fournis ?",
+    "expected_chunk_id": "texte_normatif_1938_chunk_2",
+    "expected_document_id": "texte_normatif_1938",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0040",
+    "question": "Selon l'arrêté ministériel n° 000236 du 06 janvier 2025 autorisant une association étrangère à exercer ses activités, quel est l'un des buts de cette association concernant la prise en charge des mineurs ?",
+    "expected_chunk_id": "texte_normatif_1354_chunk_2",
+    "expected_document_id": "texte_normatif_1354",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0041",
+    "question": "Selon le décret n° 2017-943 fixant la composition du Conseil d'administration de l'Etablissement Public de Santé niveau 1 Abdou Aziz SY Dabakh de Tivaouane, pour quelle durée les membres du Conseil d'administration sont-ils nommés ?",
+    "expected_chunk_id": "texte_normatif_2561_chunk_1",
+    "expected_document_id": "texte_normatif_2561",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0042",
+    "question": "Selon la convention minière du 08 août 2017 passée avec la Société Sénégalaise de Négoce Internationale (SNEPAC), par qui le programme de travaux détaillés et le budget annuel de dépenses de la société doivent-ils être approuvés ?",
+    "expected_chunk_id": "texte_normatif_428_chunk_52",
+    "expected_document_id": "texte_normatif_428",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0043",
+    "question": "Selon l'arrêté ministériel n° 023907 portant création du Comité d'homologation du LNR-BTP, quel est le montant maximum de l'indemnité de session des membres du Comité ?",
+    "expected_chunk_id": "texte_normatif_1387_chunk_5",
+    "expected_document_id": "texte_normatif_1387",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0044",
+    "question": "Selon l'arrêté ministériel n° 041621 du 19 novembre 2025, où est établi le siège social de l'association étrangère « Association Africaine pour les Energies Renouvelables, l'Ecologie et le Développement durable » (2AEREDD) ?",
+    "expected_chunk_id": "texte_normatif_127_chunk_1",
+    "expected_document_id": "texte_normatif_127",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0045",
+    "question": "Selon l'article 20 du décret n° 2022-2295 portant Code des marchés publics, dans quel cas un marché est-il conclu à prix ferme ?",
+    "expected_chunk_id": "texte_normatif_2655_chunk_27",
+    "expected_document_id": "texte_normatif_2655",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0046",
+    "question": "Selon l'article 39 de la Convention régissant la Commission bancaire de l'Union Monétaire Ouest Africaine, ratifiée par la loi n° 2025-06, quels pouvoirs le Collège de résolution peut-il exercer en prenant le contrôle d'un établissement ?",
+    "expected_chunk_id": "texte_normatif_1267_chunk_49",
+    "expected_document_id": "texte_normatif_1267",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0047",
+    "question": "Selon la convention minière pour cuivre passée en application de la loi n° 2016-32, à quelle date la période de réalisation des investissements entre-t-elle en vigueur ?",
+    "expected_chunk_id": "texte_normatif_3417_chunk_118",
+    "expected_document_id": "texte_normatif_3417",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0048",
+    "question": "Selon l'arrêté ministériel n° 004776 du 15 mars 2024 portant attribution d'une autorisation d'exploitation semi-mécanisée d'or alluvionnaire, que doit pouvoir présenter le Chef de chantier à toute réquisition des agents de l'administration minière ?",
+    "expected_chunk_id": "texte_normatif_1748_chunk_14",
+    "expected_document_id": "texte_normatif_1748",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0049",
+    "question": "Selon l'arrêté interministériel n° 041545 du 19 novembre 2025 portant création de l'Equipe-Projet pour la prise en charge des grands brûlés, qui assure la fonction de Directeur médical du projet ?",
+    "expected_chunk_id": "texte_normatif_109_chunk_5",
+    "expected_document_id": "texte_normatif_109",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0050",
+    "question": "Selon le décret n° 2009-36 portant extension de la deuxième sous-période de la période initiale de recherche du bloc de Rufisque Offshore Profond, pour quelle durée cette sous-période est-elle étendue ?",
+    "expected_chunk_id": "texte_normatif_6494_chunk_1",
+    "expected_document_id": "texte_normatif_6494",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0051",
+    "question": "Selon l'arrêté ministériel n° 023738 portant règlement par voie électronique des dépenses et recettes de l'administration, dans quel cas le retrait de l'agrément d'un prestataire est-il de droit ?",
+    "expected_chunk_id": "texte_normatif_1533_chunk_17",
+    "expected_document_id": "texte_normatif_1533",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0052",
+    "question": "Selon l'article 19 de la loi n° 2021-25 portant sur les prix et la protection du consommateur, quel est le sort des clauses abusives contenues dans les contrats conclus entre fournisseurs et consommateurs ?",
+    "expected_chunk_id": "texte_normatif_4350_chunk_22",
+    "expected_document_id": "texte_normatif_4350",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0054",
+    "question": "Selon l'article 96 de la loi organique n° 2008-47 portant réglementation des systèmes financiers décentralisés, par quel texte les conditions et modalités de fusion ou de scission d'institutions sont-elles précisées ?",
+    "expected_chunk_id": "texte_normatif_6651_chunk_96",
+    "expected_document_id": "texte_normatif_6651",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0055",
+    "question": "Selon l'arrêté interministériel n° 20903 MTTA/DTA portant organisation du Guichet Unique des Redevances, dans quel délai les montants perçus à terme, par chèque ou par virement, doivent-ils être répartis dans les sous-comptes ?",
+    "expected_chunk_id": "texte_normatif_3849_chunk_6",
+    "expected_document_id": "texte_normatif_3849",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0056",
+    "question": "Selon le décret n° 2020-1786 portant règlement de police et d'exploitation des autoroutes à péage, qui est habilité à intervenir pour faire des constats d'accidents sur le domaine public autoroutier ?",
+    "expected_chunk_id": "texte_normatif_5648_chunk_6",
+    "expected_document_id": "texte_normatif_5648",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0057",
+    "question": "Selon le décret n° 2016-1008 portant application de la loi relative à la fabrication et au conditionnement du tabac, à qui les fabricants et importateurs de tabac doivent-ils transmettre des échantillons de conditionnement avant la mise sur le marché ?",
+    "expected_chunk_id": "texte_normatif_3297_chunk_8",
+    "expected_document_id": "texte_normatif_3297",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0058",
+    "question": "Selon l'article 39 du décret n° 2016-404 portant statut du personnel des établissements publics de santé, quel pourcentage de l'indemnité de départ à la retraite un travailleur perçoit-il s'il demande une retraite anticipée avec moins de trois ans restants ?",
+    "expected_chunk_id": "texte_normatif_3390_chunk_33",
+    "expected_document_id": "texte_normatif_3390",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0059",
+    "question": "Selon la convention minière pour or et substances connexes du périmètre LAFIA passée avec la société WATIC SARL, quel pourcentage d'actions nouvelles l'Etat se réserve-t-il le droit d'acquérir à titre onéreux en cas d'augmentation du capital de la société d'exploitation ?",
+    "expected_chunk_id": "texte_normatif_392_chunk_907",
+    "expected_document_id": "texte_normatif_392",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0060",
+    "question": "Selon le décret n° 2014-1562 fixant les modalités de détermination du prix-plafond, quels sont les éléments qui composent le prix-plafond au détaillant ?",
+    "expected_chunk_id": "texte_normatif_4744_chunk_24",
+    "expected_document_id": "texte_normatif_4744",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0061",
+    "question": "Selon l'arrêté ministériel n° 015800 portant premier renouvellement du permis de recherche pour calcaire, à quoi la société CIMAF SENEGAL SA est-elle tenue pour les sites de recherche n'ayant pas abouti à la découverte d'un gisement économiquement exploitable ?",
+    "expected_chunk_id": "texte_normatif_676_chunk_9",
+    "expected_document_id": "texte_normatif_676",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0062",
+    "question": "Selon l'article 39 de la loi n° 2023-19 portant Code pastoral, autour de quels lieux une zone de sécurité est-elle prévue ?",
+    "expected_chunk_id": "texte_normatif_1439_chunk_42",
+    "expected_document_id": "texte_normatif_1439",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0063",
+    "question": "Selon l'article 133 de la loi n° 2018-03 relative à la lutte contre le blanchiment de capitaux et le financement du terrorisme, dans quel cas l'autorité judiciaire compétente ne peut-elle pas donner suite à une demande de transfert de poursuites ?",
+    "expected_chunk_id": "texte_normatif_1878_chunk_145",
+    "expected_document_id": "texte_normatif_1878",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0064",
+    "question": "Selon l'article 51 de la loi n° 2014-24 modifiant le statut du personnel du Chiffre, quelle indemnité les agents commissionnés dans l'un des corps du cadre du Chiffre perçoivent-ils en plus de la rémunération attachée à leur grade d'origine ?",
+    "expected_chunk_id": "texte_normatif_3700_chunk_7",
+    "expected_document_id": "texte_normatif_3700",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0066",
+    "question": "Selon l'article 21 de la loi n° 2009-18 relative au statut du personnel de la Police nationale, pour quelle durée maximale un fonctionnaire de police peut-il faire l'objet d'une exclusion temporaire de fonction sans traitement ?",
+    "expected_chunk_id": "texte_normatif_6550_chunk_21",
+    "expected_document_id": "texte_normatif_6550",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0067",
+    "question": "Selon la convention minière pour l'or passée avec la société IMPERATOR RESOURCE SARL, quelles données ne peuvent pas être considérées comme confidentielles malgré l'obligation générale de confidentialité prévue par la Convention ?",
+    "expected_chunk_id": "texte_normatif_1402_chunk_391",
+    "expected_document_id": "texte_normatif_1402",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0068",
+    "question": "Selon l'article 17 du décret n° 2018-1367 portant organisation du Ministère de l'Hydraulique et de l'Assainissement, quelles directions composent l'Administration centrale du Ministère ?",
+    "expected_chunk_id": "texte_normatif_1573_chunk_17",
+    "expected_document_id": "texte_normatif_1573",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0069",
+    "question": "Selon le décret n° 2018-301, pour quel type d'activités l'agrément du Bureau BTP CONSULTANCE est-il renouvelé ?",
+    "expected_chunk_id": "texte_normatif_1952_chunk_1",
+    "expected_document_id": "texte_normatif_1952",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0070",
+    "question": "Selon le décret n° 2017-2123 portant création de la Délégation générale à l'Entreprenariat rapide des Femmes et des Jeunes, qui nomme le Directeur administratif et financier de la Délégation ?",
+    "expected_chunk_id": "texte_normatif_2209_chunk_16",
+    "expected_document_id": "texte_normatif_2209",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0071",
+    "question": "Selon l'arrêté ministériel n° 15925 portant création du Fonds de Développement des Cultures urbaines, à quelle condition les comités de gestion et de lecture peuvent-ils délibérer valablement à la suite d'une seconde convocation ?",
+    "expected_chunk_id": "texte_normatif_1171_chunk_8",
+    "expected_document_id": "texte_normatif_1171",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0072",
+    "question": "Selon l'article 3 du Protocole pour éliminer le commerce illicite des produits du tabac, ratifié par la loi n° 2016-18, quel est l'objectif du Protocole ?",
+    "expected_chunk_id": "texte_normatif_3092_chunk_57",
+    "expected_document_id": "texte_normatif_3092",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0073",
+    "question": "Selon l'arrêté ministériel n° 024830 relatif aux principes directeurs des règlements intérieurs des établissements publics, que doivent garantir les règlements intérieurs concernant le respect des croyances religieuses des élèves ?",
+    "expected_chunk_id": "texte_normatif_2352_chunk_5",
+    "expected_document_id": "texte_normatif_2352",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0074",
+    "question": "Selon le décret n° 2022-1051 portant répartition des sièges de députés à élire au scrutin majoritaire départemental, combien de députés sont à élire dans les départements « Europe de l'Ouest, du Centre et du Nord » et « Europe du Sud » ?",
+    "expected_chunk_id": "texte_normatif_3897_chunk_2",
+    "expected_document_id": "texte_normatif_3897",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0075",
+    "question": "Selon l'arrêté ministériel n° 023134 portant création d'un projet d'Appui institutionnel, de quoi les membres du Comité technique sont-ils chargés au niveau des structures bénéficiaires ?",
+    "expected_chunk_id": "texte_normatif_524_chunk_9",
+    "expected_document_id": "texte_normatif_524",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0077",
+    "question": "Selon l'arrêté conjoint n° 035304 fixant le montant de la redevance de communication audiovisuelle, par quel document les montants de la redevance annuelle sont-ils fixés ?",
+    "expected_chunk_id": "texte_normatif_2205_chunk_3",
+    "expected_document_id": "texte_normatif_2205",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0078",
+    "question": "Selon la convention minière pour or et substances connexes du périmètre LAFIA passée avec la société WATIC SARL, qu'est-ce que l'accord d'actionnaires conclu entre l'Etat et la société ou sa filiale désignée fixe notamment ?",
+    "expected_chunk_id": "texte_normatif_392_chunk_1091",
+    "expected_document_id": "texte_normatif_392",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0079",
+    "question": "Selon l'arrêté ministériel n° 5075 du 27 mars 2017 portant agrément de coopératives de prestation de services, quelles coopératives sont agréées à compter de la date de signature de l'arrêté ?",
+    "expected_chunk_id": "texte_normatif_2647_chunk_1",
+    "expected_document_id": "texte_normatif_2647",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0080",
+    "question": "Selon l'article 2 du décret n° 2014-26 portant création de l'Agence nationale pour la Promotion de l'Emploi des Jeunes (ANPEJ), pour quelle durée le contrat de performance entre l'ANPEJ et les autorités de tutelle est-il institué ?",
+    "expected_chunk_id": "texte_normatif_5405_chunk_2",
+    "expected_document_id": "texte_normatif_5405",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0081",
+    "question": "Selon l'arrêté ministériel n° 25209 du 22 novembre 2018 portant création du cadre national de certification carbone, qu'est-ce que le Comité directeur est chargé de certifier ?",
+    "expected_chunk_id": "texte_normatif_966_chunk_3",
+    "expected_document_id": "texte_normatif_966",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0082",
+    "question": "Selon l'article 53 du décret n° 2019-1877 relatif aux fréquences radioélectriques, pour quelle durée maximale l'Autorité de régulation peut-elle suspendre une autorisation ?",
+    "expected_chunk_id": "texte_normatif_542_chunk_54",
+    "expected_document_id": "texte_normatif_542",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0083",
+    "question": "Selon l'article 4 du décret n° 2021-1053 portant création du Fonds de Solidarité Nationale, dans quel délai le Conseil d'Orientation doit-il approuver les états financiers de l'agent comptable après la clôture de l'exercice ?",
+    "expected_chunk_id": "texte_normatif_4380_chunk_4",
+    "expected_document_id": "texte_normatif_4380",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0084",
+    "question": "Selon l'arrêté ministériel n° 806 du 21 janvier 2021 portant autorisation d'ouverture et d'exploitation d'une carrière publique permanente à Kaffrine, quelles informations le registre tenu par les agents de la carrière doit-il indiquer ?",
+    "expected_chunk_id": "texte_normatif_4648_chunk_5",
+    "expected_document_id": "texte_normatif_4648",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0085",
+    "question": "Selon l'article 16 du décret n° 2018-1293 portant statut particulier du cadre des fonctionnaires de la Planification des Collectivités territoriales, combien de classes et d'échelons comporte la carrière des fonctionnaires du corps des économistes ?",
+    "expected_chunk_id": "texte_normatif_1543_chunk_15",
+    "expected_document_id": "texte_normatif_1543",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0087",
+    "question": "Selon l'arrêté ministériel n° 027.976 du 14 décembre 2020 portant autorisation d'exploitation de carrière privée permanente, à quel taux la société MINES ET BATIMENTS GROUP SARL doit-elle verser la redevance minière trimestrielle ?",
+    "expected_chunk_id": "texte_normatif_4455_chunk_7",
+    "expected_document_id": "texte_normatif_4455",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0088",
+    "question": "Selon l'arrêté ministériel n° 18286 du 05 mai 2021 portant attribution d'une autorisation d'exploitation semi-mécanisée d'or à la société Kédougou Business & Mining Services (KBMS) SARL, à quelle fréquence la société doit-elle fournir des rapports d'activités à l'Administration minière ?",
+    "expected_chunk_id": "texte_normatif_4326_chunk_9",
+    "expected_document_id": "texte_normatif_4326",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0089",
+    "question": "Selon l'article 2 du décret n° 2021-846 relatif aux modalités de nomination du Recteur dans les Universités publiques, combien de jours avant le terme du mandat du Recteur en fonction le comité de sélection des candidatures est-il mis en place ?",
+    "expected_chunk_id": "texte_normatif_4485_chunk_2",
+    "expected_document_id": "texte_normatif_4485",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0090",
+    "question": "Selon l'article 11 de la loi n° 2017-27 portant Code de la Presse, quel devoir le journaliste et le technicien des médias ont-ils en raison du droit du public à l'information ?",
+    "expected_chunk_id": "texte_normatif_2556_chunk_18",
+    "expected_document_id": "texte_normatif_2556",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0091",
+    "question": "Selon l'article 6 de l'arrêté interministériel n° 21085 fixant les modalités d'exportation du ciment, quelles vérifications les bureaux ou postes de sortie effectuent-ils avant d'apposer leurs visas sur les déclarations d'exportation ?",
+    "expected_chunk_id": "texte_normatif_2212_chunk_6",
+    "expected_document_id": "texte_normatif_2212",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0092",
+    "question": "Selon l'arrêté ministériel n° 6380 du 15 avril 2015 portant création du Comité de pilotage des projets phares « Zones touristiques Intégrées » et « Plan Sectoriel de Développement du Micro-Tourisme », quel ministère assure la mise en œuvre de ces projets ?",
+    "expected_chunk_id": "texte_normatif_4190_chunk_1",
+    "expected_document_id": "texte_normatif_4190",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0093",
+    "question": "Selon l'article 2 du décret n° 2023-1780 fixant les règles d'organisation et de fonctionnement du Laboratoire national de référence dans le domaine du BTP, quelles sont les missions confiées au Laboratoire en matière de régulation et de contrôle de la profession ?",
+    "expected_chunk_id": "texte_normatif_2487_chunk_3",
+    "expected_document_id": "texte_normatif_2487",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0094",
+    "question": "Selon le décret n° 2011-1999 rectificatif du décret n° 2011-435 portant promotion et nomination dans l'Ordre national du Lion, quelle correction est apportée concernant le poste occupé par Monsieur Mouhamadou Kabir Sow ?",
+    "expected_chunk_id": "texte_normatif_6136_chunk_1",
+    "expected_document_id": "texte_normatif_6136",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0095",
+    "question": "Selon la convention minière du 30 avril 2020 pour manganèse passée avec la société LYONS FIELD SUARL, à quoi la société ou la société d'exploitation doit-elle contribuer concernant les infrastructures des travailleurs et de leurs familles ?",
+    "expected_chunk_id": "texte_normatif_5475_chunk_151",
+    "expected_document_id": "texte_normatif_5475",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0096",
+    "question": "Selon l'article L.122 du Code électoral issu de la loi n° 2018-22, dans quel délai les réclamations contre la liste des candidats doivent-elles parvenir au Conseil constitutionnel ?",
+    "expected_chunk_id": "texte_normatif_1772_chunk_14",
+    "expected_document_id": "texte_normatif_1772",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0097",
+    "question": "Selon l'article 2 du décret n° 2021-688 portant scission de la Commune de Keur Massar, quelles communes voient leurs limites territoriales fixées par ce décret ?",
+    "expected_chunk_id": "texte_normatif_4530_chunk_2",
+    "expected_document_id": "texte_normatif_4530",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0098",
+    "question": "Selon l'article 38 du décret n° 2022-1593 portant organisation de la Commission de Régulation du Secteur de l'Energie (CRSE), qui approuve le manuel de procédures financières et comptables élaboré par le Secrétaire exécutif ?",
+    "expected_chunk_id": "texte_normatif_3486_chunk_38",
+    "expected_document_id": "texte_normatif_3486",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0099",
+    "question": "Selon l'arrêté ministériel n° 1332 du 29 janvier 2021 portant autorisation d'exploitation de carrière privée permanente, quel montant la société GECAMINES GRANULATS SA doit-elle payer au titre des droits fixes dès la notification de l'arrêté ?",
+    "expected_chunk_id": "texte_normatif_4649_chunk_5",
+    "expected_document_id": "texte_normatif_4649",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0100",
+    "question": "Selon l'article 55 de la loi n° 2021-44 relative à la radioprotection, la sûreté et la sécurité nucléaires, par quels arrêtés les guides de bonnes pratiques applicables aux expositions médicales sont-ils approuvés ?",
+    "expected_chunk_id": "texte_normatif_4115_chunk_66",
+    "expected_document_id": "texte_normatif_4115",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0101",
+    "question": "Selon l'arrêté ministériel n° 3274 portant création et fixant les règles d'organisation et de fonctionnement du Comité départemental de Lutte contre le Tabagisme, à quel comité les rapports d'activités annuels sont-ils transmis ?",
+    "expected_chunk_id": "texte_normatif_4197_chunk_6",
+    "expected_document_id": "texte_normatif_4197",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0102",
+    "question": "Selon l'arrêté ministériel n° 9822 du 08 juillet 2016 portant création du Programme National de Lutte contre le Paludisme, quels bureaux composent le Programme ?",
+    "expected_chunk_id": "texte_normatif_3298_chunk_3",
+    "expected_document_id": "texte_normatif_3298",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0103",
+    "question": "Selon l'article 95 de la loi n° 2024-08 relative à la lutte contre le blanchiment de capitaux, sous la tutelle de quel ministre la Cellule nationale de Traitement des Informations financières (CENTIF) est-elle placée ?",
+    "expected_chunk_id": "texte_normatif_2213_chunk_106",
+    "expected_document_id": "texte_normatif_2213",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0104",
+    "question": "Selon l'article 24 du décret n° 2020-1020 relatif à la gestion budgétaire de l'Etat, que permet la classification administrative des dépenses du budget de l'Etat ?",
+    "expected_chunk_id": "texte_normatif_5106_chunk_24",
+    "expected_document_id": "texte_normatif_5106",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0106",
+    "question": "Selon l'article 28 de la Convention ratifiée par la loi n° 2022-14, quels privilèges la Convention ne remet-elle pas en cause pour les membres des missions diplomatiques et des postes consulaires ?",
+    "expected_chunk_id": "texte_normatif_3868_chunk_34",
+    "expected_document_id": "texte_normatif_3868",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0107",
+    "question": "Selon l'article 17 du décret n° 2009-522 portant organisation et fonctionnement des Agences d'exécution, de quel code relèvent les personnels des agences ?",
+    "expected_chunk_id": "texte_normatif_6540_chunk_17",
+    "expected_document_id": "texte_normatif_6540",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0109",
+    "question": "Selon l'article 29 du décret n° 2018-1296 portant statut particulier du cadre des fonctionnaires de l'Architecture, de l'Urbanisme, de l'Aménagement, de l'Horticulture et du Paysage des collectivités territoriales, sous la direction de quels fonctionnaires les agents techniques architectes, urbanistes, aménagistes, horticoles et paysagistes sont-ils placés ?",
+    "expected_chunk_id": "texte_normatif_1546_chunk_30",
+    "expected_document_id": "texte_normatif_1546",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0110",
+    "question": "Selon l'arrêté ministériel n° 030372 du 13 septembre 2023 portant organisation et fonctionnement de la Direction générale du Travail, quelle direction est compétente en matière de lutte contre le travail des enfants ?",
+    "expected_chunk_id": "texte_normatif_2426_chunk_16",
+    "expected_document_id": "texte_normatif_2426",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0111",
+    "question": "Selon l'article 279-15 du Code pénal modifié par la loi n° 2016-29, quelle peine est encourue par celui qui pose ou fait exploser un engin explosif dans un lieu public avec l'intention de causer la mort ou des destructions massives ?",
+    "expected_chunk_id": "texte_normatif_3179_chunk_23",
+    "expected_document_id": "texte_normatif_3179",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0112",
+    "question": "Selon l'article 202 du Code de la Presse (loi n° 2017-27), quelle peine est encourue en cas de manquement aux dispositions de l'article 72 alinéa 2 du Code ?",
+    "expected_chunk_id": "texte_normatif_2556_chunk_209",
+    "expected_document_id": "texte_normatif_2556",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0113",
+    "question": "Selon l'article 5 de la Convention de Dakar révisée ratifiée par la loi n° 2011-10, de combien de jours calendaires l'agent expatrié de l'ASECNA bénéficie-t-il pour son congé annuel ?",
+    "expected_chunk_id": "texte_normatif_5951_chunk_224",
+    "expected_document_id": "texte_normatif_5951",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0114",
+    "question": "Selon l'article 116 de la loi n° 2023-15 portant Code de l'Environnement, quels éléments la réglementation du transport des matières dangereuses doit-elle prendre en compte ?",
+    "expected_chunk_id": "texte_normatif_2611_chunk_121",
+    "expected_document_id": "texte_normatif_2611",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0115",
+    "question": "Selon le décret n° 2016-314 portant concession de la médaille d'Honneur de la Marine nationale au titre de l'année 2016, à quel grade appartient Momar DIAGNE, premier récipiendaire cité par le décret ?",
+    "expected_chunk_id": "texte_normatif_3501_chunk_1",
+    "expected_document_id": "texte_normatif_3501",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0116",
+    "question": "Selon l'article 17 du décret n° 2013-684 portant création de l'Agence nationale pour les Energies Renouvelables (ANER), qui nomme l'Agent comptable de l'Agence ?",
+    "expected_chunk_id": "texte_normatif_5863_chunk_17",
+    "expected_document_id": "texte_normatif_5863",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0117",
+    "question": "Selon l'article 9 de l'arrêté ministériel n° 043951 portant création de l'Entente intercommunale dénommée « ENTENTE KKBG », dans quel délai le Préfet du Département de Goudiry doit-il convoquer la réunion d'installation de l'organe délibérant ?",
+    "expected_chunk_id": "texte_normatif_150_chunk_9",
+    "expected_document_id": "texte_normatif_150",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0118",
+    "question": "Selon l'article 6 du décret n° 2014-47 abrogeant et remplaçant le décret n° 2003-827 du 10 octobre 2003, qui fixe et approuve le montant des indemnités de présence des membres lors des réunions de bureau et assemblées générales d'une chambre consulaire ?",
+    "expected_chunk_id": "texte_normatif_5441_chunk_6",
+    "expected_document_id": "texte_normatif_5441",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0119",
+    "question": "Selon l'article 88 du décret n° 2021-1443 portant application de la loi n° 2021-23 relative aux contrats de partenariat, dans quel délai l'organe chargé du contrôle a priori rend-il son avis à compter de la réception d'un dossier complet ?",
+    "expected_chunk_id": "texte_normatif_4211_chunk_88",
+    "expected_document_id": "texte_normatif_4211",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0120",
+    "question": "Selon l'article 33 du décret n° 2018-35 portant statuts-types des comités de Développement sanitaire (CDS), à quelle fréquence le Secrétaire exécutif présente-t-il un rapport administratif et financier sur le fonctionnement du Secrétariat exécutif ?",
+    "expected_chunk_id": "texte_normatif_1651_chunk_32",
+    "expected_document_id": "texte_normatif_1651",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0121",
+    "question": "Selon l'article 14 de la loi n° 2020-06 portant Code gazier, à quoi l'attribution d'une licence ou d'une concession pour les activités intermédiaires et aval gazier comportant la réalisation d'infrastructures gazières est-elle subordonnée ?",
+    "expected_chunk_id": "texte_normatif_5427_chunk_17",
+    "expected_document_id": "texte_normatif_5427",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0122",
+    "question": "Selon l'article 60 du décret n° 2010-1188 modifiant le Code des Marchés publics, quel mode de passation des marchés les autorités contractantes doivent-elles utiliser par principe ?",
+    "expected_chunk_id": "texte_normatif_6278_chunk_30",
+    "expected_document_id": "texte_normatif_6278",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0123",
+    "question": "Selon l'article 22 de l'Accord ratifié par la loi n° 2016-21, dans quel délai les consultations entre Parties se tiennent-elles suivant la transmission de la notification d'intention de soumettre une plainte à l'arbitrage, sauf accord contraire des Parties ?",
+    "expected_chunk_id": "texte_normatif_3246_chunk_73",
+    "expected_document_id": "texte_normatif_3246",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0124",
+    "question": "Selon l'article 15 des statuts de la Société nationale « Les Chemins de Fer du Sénégal » approuvés par le décret n° 2020-1482, dans quel délai le procès-verbal signé du Conseil d'administration doit-il être transmis aux Ministres de tutelle et au Contrôleur financier après la réunion ?",
+    "expected_chunk_id": "texte_normatif_4932_chunk_23",
+    "expected_document_id": "texte_normatif_4932",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0125",
+    "question": "Selon l'article 3 de l'arrêté ministériel n° 8849 portant gestion du projet BID-UEMOA d'hydraulique et d'assainissement en milieu rural, à quelle fréquence le Comité technique se réunit-il ?",
+    "expected_chunk_id": "texte_normatif_1783_chunk_3",
+    "expected_document_id": "texte_normatif_1783",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0126",
+    "question": "Selon l'article 15 du décret n° 2022-2284 portant changement de dénomination de l'Institut des Sciences de la Terre, sur avis de quel organe le Directeur de l'Ecole accepte-t-il les dons et legs ?",
+    "expected_chunk_id": "texte_normatif_2957_chunk_15",
+    "expected_document_id": "texte_normatif_2957",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0128",
+    "question": "Selon la convention minière pour cuivre passée en application de la loi n° 2016-32, sur quoi le financement de la construction et du développement de la mine, ainsi que tout financement additionnel requis pendant la vie sociale de la société d'exploitation, doit-il porter ?",
+    "expected_chunk_id": "texte_normatif_3417_chunk_105",
+    "expected_document_id": "texte_normatif_3417",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0129",
+    "question": "Selon l'article 18 de la Convention de concession approuvée par le décret n° 2017-323 (AFRICA ACCESS), à quelle date au plus tard les contributions du concessionnaire dues au titre des articles 14 et 15 sont-elles libérées chaque année ?",
+    "expected_chunk_id": "texte_normatif_2804_chunk_126",
+    "expected_document_id": "texte_normatif_2804",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0132",
+    "question": "Selon l'article 5 de l'Accord sur la Promotion et la Protection des investissements ratifié par la loi n° 2008-58, à quelles conditions une mesure d'expropriation touchant un investissement réalisé par un investisseur de l'autre Partie contractante est-elle autorisée ?",
+    "expected_chunk_id": "texte_normatif_6615_chunk_6",
+    "expected_document_id": "texte_normatif_6615",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0133",
+    "question": "Selon l'article 9 du décret n° 2016-1973 accordant une garantie au Groupement Solaria-KIMA SA dans le cadre du Contrat d'Achat d'Energie, que déclare l'Etat concernant son pouvoir de conclure la Convention de Garantie ?",
+    "expected_chunk_id": "texte_normatif_3019_chunk_14",
+    "expected_document_id": "texte_normatif_3019",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0135",
+    "question": "Selon l'article 23 de la Convention du Conseil de l'Europe sur la contrefaçon de produits médicaux ratifiée par la loi n° 2020-21, dans quel délai la première réunion du Comité des Parties doit-elle se tenir à compter de l'entrée en vigueur de la Convention pour le dixième signataire l'ayant ratifiée ?",
+    "expected_chunk_id": "texte_normatif_4921_chunk_27",
+    "expected_document_id": "texte_normatif_4921",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0136",
+    "question": "Selon l'article 41 de la loi n° 2024-08 relative à la lutte contre le blanchiment de capitaux, à quelles opérations les mesures de gel et d'interdiction visées aux articles 89 à 92 et 175 à 181 de la loi s'appliquent-elles ?",
+    "expected_chunk_id": "texte_normatif_2213_chunk_52",
+    "expected_document_id": "texte_normatif_2213",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0137",
+    "question": "Selon l'article 17 du décret n° 2011-1880 portant Règlement général sur la Comptabilité publique, qui est l'ordonnateur principal unique des recettes du budget de l'Etat ?",
+    "expected_chunk_id": "texte_normatif_6170_chunk_17",
+    "expected_document_id": "texte_normatif_6170",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0138",
+    "question": "Selon l'article 8 de l'arrêté ministériel n° 15348 portant création du Comité de maturation et d'évaluation des projets/programmes d'investissements publics, à quels mois de l'année le sous-comité chargé de la sélection des projets se réunit-il ?",
+    "expected_chunk_id": "texte_normatif_3957_chunk_8",
+    "expected_document_id": "texte_normatif_3957",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0139",
+    "question": "Selon la convention minière pour or et substances connexes passée avec la société Prestige-Export LLC en application de la loi n° 2016-32, à quelle condition les sous-traitants peuvent-ils bénéficier de l'exonération des droits et taxes de douane pour leurs prestations ?",
+    "expected_chunk_id": "texte_normatif_392_chunk_879",
+    "expected_document_id": "texte_normatif_392",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0141",
+    "question": "Selon l'article 24 de la loi n° 2015-01 portant loi d'orientation de la Formation professionnelle et technique, comment la participation des partenaires sociaux et des associations de la société civile à la communauté éducative peut-elle s'exercer ?",
+    "expected_chunk_id": "texte_normatif_4747_chunk_24",
+    "expected_document_id": "texte_normatif_4747",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0142",
+    "question": "Selon l'article 22 de la loi n° 2009-14 relative à la sécurité en matière nucléaire et à la radioprotection, dans quel cas l'Autorité de Radioprotection et de Sûreté Nucléaire peut-elle prescrire des évaluations, même après le déclassement d'une installation ?",
+    "expected_chunk_id": "texte_normatif_5354_chunk_24",
+    "expected_document_id": "texte_normatif_5354",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0143",
+    "question": "Selon l'article 125 de l'arrêté ministériel n° 13786 portant approbation du Règlement de service de Senelec, pour quelle durée minimale le courant est-il suspendu lorsque le client procède à une rétrocession du courant qui lui est fourni ?",
+    "expected_chunk_id": "texte_normatif_2058_chunk_131",
+    "expected_document_id": "texte_normatif_2058",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0145",
+    "question": "Selon l'article 59 du décret n° 2020-28 relatif à la Gestion budgétaire de l'Etat, dans quelle limite, par rapport aux crédits ouverts par la loi de finances de la nouvelle année, les reports de crédits sont-ils possibles ?",
+    "expected_chunk_id": "texte_normatif_5795_chunk_58",
+    "expected_document_id": "texte_normatif_5795",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0146",
+    "question": "Selon l'article 36 de l'arrêté ministériel n° 00112 fixant les modalités d'exercice de la chasse au titre de la saison cynégétique 2020-2021, qui peut autoriser le tir exceptionnel d'un nombre limité d'individus en cas de prolifération de certaines espèces comme l'hyène ou le chacal ?",
+    "expected_chunk_id": "texte_normatif_4459_chunk_36",
+    "expected_document_id": "texte_normatif_4459",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0147",
+    "question": "Selon l'article 8 de la Convention sur les Privilèges et Immunités du Fonds mondial ratifiée par la loi n° 2018-26, combien de jours après le dépôt du dixième instrument de ratification, acceptation ou approbation la Convention entre-t-elle en vigueur ?",
+    "expected_chunk_id": "texte_normatif_1185_chunk_11",
+    "expected_document_id": "texte_normatif_1185",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0148",
+    "question": "Selon l'article 2 de l'arrêté ministériel n° 11454 portant autorisation de lotir un Terrain Non Immatriculé (TNI) site II, combien de parcelles de terrain le lotissement comprend-il ?",
+    "expected_chunk_id": "texte_normatif_1625_chunk_2",
+    "expected_document_id": "texte_normatif_1625",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0149",
+    "question": "Selon l'article 170 du décret n° 2011-1880 portant Règlement général sur la Comptabilité publique, à quelle fréquence les livres de comptabilité tenus par les agents chargés de l'engagement, de la liquidation et de l'ordonnancement sont-ils arrêtés en recette et en dépense ?",
+    "expected_chunk_id": "texte_normatif_6170_chunk_168",
+    "expected_document_id": "texte_normatif_6170",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0150",
+    "question": "Selon l'article 13 de l'arrêté ministériel n° 002343 portant autorisation de prélèvement de bloc de silex de la Société PAN PROJET SARL, qui assure la Direction technique de la carrière ?",
+    "expected_chunk_id": "texte_normatif_2074_chunk_10",
+    "expected_document_id": "texte_normatif_2074",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0151",
+    "question": "Selon l'arrêté ministériel n° 22012 MEFP/DGD du 30 novembre 2015, à quelle société l'agrément en qualité de Commissionnaire en douane est-il accordé ?",
+    "expected_chunk_id": "texte_normatif_3716_chunk_1",
+    "expected_document_id": "texte_normatif_3716",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0152",
+    "question": "Selon l'article 18 du décret n° 2012-972 relatif aux Commissions administratives paritaires et aux Conseils de discipline, auprès de qui est institué le bureau de vote central pour l'accomplissement des opérations électorales ?",
+    "expected_chunk_id": "texte_normatif_5955_chunk_17",
+    "expected_document_id": "texte_normatif_5955",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0153",
+    "question": "Selon le décret n° 2016-1791 portant élévation dans les dignités de l'Ordre national du Lion au titre de l'année 2016, quel est le nom du premier récipiendaire élevé à la dignité de Grand Officier ?",
+    "expected_chunk_id": "texte_normatif_3104_chunk_2",
+    "expected_document_id": "texte_normatif_3104",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0154",
+    "question": "Selon l'article 6 du décret n° 2010-456 portant création de l'Agence nationale de la Maison de l'Outil, qui assiste avec voix consultative aux réunions du Conseil de Surveillance ?",
+    "expected_chunk_id": "texte_normatif_6298_chunk_6",
+    "expected_document_id": "texte_normatif_6298",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0155",
+    "question": "Selon l'article 21 du décret n° 2015-372 fixant le régime des études et des examens du diplôme d'Etat de docteur en médecine, combien de crédits l'étudiant doit-il avoir totalisé pour que le semestre soit validé ?",
+    "expected_chunk_id": "texte_normatif_4271_chunk_21",
+    "expected_document_id": "texte_normatif_4271",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0156",
+    "question": "Selon l'article premier du décret n° 2021-622 portant transfert de charges et modification de résidences de notaire, vers quelle commune la charge de notaire de Dakar XVI, des Parcelles Assainies, est-elle transférée ?",
+    "expected_chunk_id": "texte_normatif_4505_chunk_1",
+    "expected_document_id": "texte_normatif_4505",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0157",
+    "question": "Selon l'arrêté ministériel n° 001498 du 20 janvier 2023, quelle agence est autorisée à procéder au lotissement du Terrain Non Immatriculé (TNI) sis à Sébikotane au profit des Impactés du TER ?",
+    "expected_chunk_id": "texte_normatif_2908_chunk_1",
+    "expected_document_id": "texte_normatif_2908",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0158",
+    "question": "Selon l'article 28 du décret n° 2014-1653 relatif à la médiation et à la conciliation, à quoi les modalités d'organisation et de déroulement de la médiation ou de la conciliation institutionnelle sont-elles soumises ?",
+    "expected_chunk_id": "texte_normatif_4766_chunk_28",
+    "expected_document_id": "texte_normatif_4766",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0160",
+    "question": "Selon la convention minière pour cuivre passée en application de la loi n° 2016-32, à quoi la société ABANDOUR GEOLINK s'engage-t-elle à ses frais concernant l'environnement ?",
+    "expected_chunk_id": "texte_normatif_3417_chunk_143",
+    "expected_document_id": "texte_normatif_3417",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0161",
+    "question": "Selon l'article premier du décret n° 2021-1356 accordant une garantie souveraine dans le cadre du financement du programme d'entretien routier, à quelle institution financière internationale la garantie est-elle donnée ?",
+    "expected_chunk_id": "texte_normatif_4231_chunk_1",
+    "expected_document_id": "texte_normatif_4231",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0162",
+    "question": "Selon l'article 15 de l'arrêté n° 03149/MEDER/DH portant organisation et fonctionnement du Programme national de Biogaz du Sénégal (PNB-SN), quelles sont les ressources financières du PNB-SN ?",
+    "expected_chunk_id": "texte_normatif_4408_chunk_15",
+    "expected_document_id": "texte_normatif_4408",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0163",
+    "question": "Selon l'article 4 de la loi n° 2017-27 portant Code de la Presse, par quelles voies une personne peut-elle être considérée comme journaliste au sens du Code ?",
+    "expected_chunk_id": "texte_normatif_2556_chunk_11",
+    "expected_document_id": "texte_normatif_2556",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0164",
+    "question": "Selon la convention minière du 30 avril 2020 pour manganèse (document 5475), de quelle exonération la société JAMOMINING bénéficie-t-elle, pendant la durée de validité de son permis de recherche, en matière de taxe sur la valeur ajoutée à l'importation ?",
+    "expected_chunk_id": "texte_normatif_5475_chunk_316",
+    "expected_document_id": "texte_normatif_5475",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0165",
+    "question": "Selon l'article 12 de la loi n° 2014-12 sur le contentieux des infractions à la réglementation des relations financières extérieures, dans quel cas les personnes tenues au secret professionnel ne peuvent-elles pas l'opposer au magistrat instructeur ou à la juridiction de jugement ?",
+    "expected_chunk_id": "texte_normatif_4963_chunk_17",
+    "expected_document_id": "texte_normatif_4963",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0166",
+    "question": "Selon l'article 22 du décret n° 2010-707 portant organisation et fonctionnement du Centre de Formation judiciaire, sur quoi le Conseil des formateurs est-il saisi pour avis concernant un élève du centre ?",
+    "expected_chunk_id": "texte_normatif_6273_chunk_22",
+    "expected_document_id": "texte_normatif_6273",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0167",
+    "question": "Selon l'article 12 du décret n° 2008-1259 portant organisation et fonctionnement du Système National de Recherches Agro-Sylvo-Pastorales, combien de membres avec voix délibérative doivent être présents ou représentés, outre le Président, pour que le CPG délibère valablement ?",
+    "expected_chunk_id": "texte_normatif_6616_chunk_13",
+    "expected_document_id": "texte_normatif_6616",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0168",
+    "question": "Selon la convention minière pour l'or et les substances connexes du 11 mai passée en application de la loi n° 2016-32 (document 387), comment la « Liste minière » est-elle définie à l'article 3.20 de la Convention ?",
+    "expected_chunk_id": "texte_normatif_387_chunk_229",
+    "expected_document_id": "texte_normatif_387",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0169",
+    "question": "Selon l'article 151 de la loi n° 2023-15 portant Code de l'Environnement, par les ministres chargés de quels secteurs les zones de protection spéciale peuvent-elles être constituées, en cas de nécessité, par arrêté ?",
+    "expected_chunk_id": "texte_normatif_2611_chunk_156",
+    "expected_document_id": "texte_normatif_2611",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0170",
+    "question": "Selon la convention minière du 21 février 2020 pour or passée en application de la loi n° 2016-32, pendant combien de temps après son établissement au Sénégal le personnel étranger employé par le titulaire d'un titre minier bénéficie-t-il de la franchise de droits de douane sur ses effets personnels ?",
+    "expected_chunk_id": "texte_normatif_5041_chunk_68",
+    "expected_document_id": "texte_normatif_5041",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0171",
+    "question": "Selon l'article 8 de la Décision n° 05/2014/CM/UEMOA portant adoption du Programme de Développement culturel de l'Union, pendant combien de temps les droits patrimoniaux sur une œuvre audiovisuelle sont-ils protégés après la mort du dernier survivant des co-auteurs ?",
+    "expected_chunk_id": "texte_normatif_1228_chunk_32",
+    "expected_document_id": "texte_normatif_1228",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0173",
+    "question": "Selon l'article 28 du décret n° 2020-2421 portant application de la loi n° 2017-16 portant création de l'Ordre national des experts, de combien de membres le Conseil de l'Ordre est-il composé lorsque le nombre d'experts inscrits au tableau est supérieur à quarante ?",
+    "expected_chunk_id": "texte_normatif_4486_chunk_28",
+    "expected_document_id": "texte_normatif_4486",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0174",
+    "question": "Selon la convention minière pour cuivre passée en application de la loi n° 2016-32, à quelle convention internationale relative aux déchets toxiques la société ABANDOUR GEOLINK doit-elle se conformer, s'agissant des matières dangereuses ?",
+    "expected_chunk_id": "texte_normatif_3417_chunk_56",
+    "expected_document_id": "texte_normatif_3417",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0175",
+    "question": "Selon l'article 2 de l'arrêté ministériel n° 028466 ouvrant le concours direct d'entrée à la sous-section Greffe du Centre de Formation judiciaire, quel âge maximum les candidats doivent-ils avoir au premier janvier de l'année du concours ?",
+    "expected_chunk_id": "texte_normatif_2618_chunk_2",
+    "expected_document_id": "texte_normatif_2618",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0176",
+    "question": "Selon l'article 3 du décret n° 2009-1267 fixant les conditions de dévolution du patrimoine de collectivités locales modifiées, à qui le véhicule affecté au président d'un conseil rural dont le chef-lieu a été érigé en commune est-il dévolu ?",
+    "expected_chunk_id": "texte_normatif_6190_chunk_3",
+    "expected_document_id": "texte_normatif_6190",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0177",
+    "question": "Selon l'article LO.210 du Code Electoral (loi n° 2012-01), qui devient candidat en cas de décès ou d'inéligibilité d'un candidat entre la date limite de dépôt des candidatures et la veille du scrutin ?",
+    "expected_chunk_id": "texte_normatif_6161_chunk_215",
+    "expected_document_id": "texte_normatif_6161",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0178",
+    "question": "Selon l'article 4 de l'arrêté ministériel n° 15155 portant deuxième renouvellement de l'autorisation d'exploitation artisanale, quel montant la Compagnie Khadim Rassoul Sarl doit-elle payer au titre des droits fixes après notification de l'arrêté de renouvellement ?",
+    "expected_chunk_id": "texte_normatif_1717_chunk_4",
+    "expected_document_id": "texte_normatif_1717",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0179",
+    "question": "Selon l'article 4 du décret n° 2016-1988 relatif au partage d'infrastructures de Télécommunications, quels principes l'offre de partage proposée par l'opérateur qui reçoit une demande doit-elle respecter ?",
+    "expected_chunk_id": "texte_normatif_3101_chunk_4",
+    "expected_document_id": "texte_normatif_3101",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0180",
+    "question": "Selon l'article L.43 du Code Electoral (loi n° 2012-01), où les listes électorales des communautés rurales sont-elles déposées ?",
+    "expected_chunk_id": "texte_normatif_6161_chunk_46",
+    "expected_document_id": "texte_normatif_6161",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0181",
+    "question": "Selon l'arrêté ministériel n° 16.591 portant création du Comité technique de Suivi du Secteur de la ferraille, en application de quel décret ce Comité est-il créé ?",
+    "expected_chunk_id": "texte_normatif_2391_chunk_1",
+    "expected_document_id": "texte_normatif_2391",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0182",
+    "question": "Selon l'article 14 de la loi organique n° 2011-15 relative aux lois de finances, quels types de crédits budgétaires font l'objet de dotations plutôt que d'être répartis en programmes ?",
+    "expected_chunk_id": "texte_normatif_5407_chunk_14",
+    "expected_document_id": "texte_normatif_5407",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0185",
+    "question": "Selon l'article 36 du décret n° 2020-28 relatif à la Gestion budgétaire de l'Etat, pour les marchés à prix ferme ou révisable, comment les autorisations d'engagement sont-elles consommées ?",
+    "expected_chunk_id": "texte_normatif_5795_chunk_35",
+    "expected_document_id": "texte_normatif_5795",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0186",
+    "question": "Selon l'article 2 de l'arrêté ministériel n° 5459 portant mise en place des standards minima de formation du personnel de sûreté portuaire, par quel document la vérification des antécédents judiciaires du personnel de sûreté portuaire se matérialise-t-elle au moins ?",
+    "expected_chunk_id": "texte_normatif_2651_chunk_2",
+    "expected_document_id": "texte_normatif_2651",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0187",
+    "question": "Selon la convention minière pour bauxite passée avec la société RASSOUL MINING OIL, GAS & ENERGY (RMOGE) en application de la loi n° 2016-32, à quel pourcentage la participation gratuite de l'Etat au capital social de la société d'exploitation est-elle fixée ?",
+    "expected_chunk_id": "texte_normatif_3384_chunk_92",
+    "expected_document_id": "texte_normatif_3384",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0188",
+    "question": "Selon le décret n° 2019-1908 portant nomination des membres de la Commission de la Concurrence, qui préside la Commission de la Concurrence ?",
+    "expected_chunk_id": "texte_normatif_508_chunk_1",
+    "expected_document_id": "texte_normatif_508",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0189",
+    "question": "Selon l'article 13 du décret n° 2023-859 portant organisation du Ministère des Sports, parmi quelle hiérarchie minimale le Coordonnateur de la Cellule de Passation des Marchés publics (CPM) est-il nommé ?",
+    "expected_chunk_id": "texte_normatif_2813_chunk_13",
+    "expected_document_id": "texte_normatif_2813",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0190",
+    "question": "Selon l'article 96 de la loi n° 2018-03 relative à la lutte contre le blanchiment de capitaux et le financement du terrorisme, le secret professionnel peut-il être invoqué pour refuser de fournir des informations aux autorités de contrôle ou à la CENTIF ?",
+    "expected_chunk_id": "texte_normatif_1878_chunk_110",
+    "expected_document_id": "texte_normatif_1878",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0191",
+    "question": "Selon l'article 14 de l'arrêté ministériel n° 020902 portant attribution d'une autorisation d'exploitation de petite mine d'or, à quoi la société SENECORPORATION SUARL est-elle tenue, conformément à la législation en vigueur, concernant l'environnement ?",
+    "expected_chunk_id": "texte_normatif_4446_chunk_14",
+    "expected_document_id": "texte_normatif_4446",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0192",
+    "question": "Selon l'article 3 de l'arrêté ministériel n° 024752 portant autorisation de lotir un Terrain Non Immatriculé (TNI) sis à Mandina Mancagne, à qui les équipements collectifs et les emprises nécessaires à la voirie sont-ils automatiquement reversés ?",
+    "expected_chunk_id": "texte_normatif_477_chunk_3",
+    "expected_document_id": "texte_normatif_477",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0194",
+    "question": "Selon l'article premier du décret n° 2021-675 instituant les Pôles Emploi et Entreprenariat pour les Jeunes et les Femmes (PEEJF), à quel niveau administratif ce service public d'orientation et d'accompagnement en matière d'emploi est-il créé ?",
+    "expected_chunk_id": "texte_normatif_4493_chunk_1",
+    "expected_document_id": "texte_normatif_4493",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0195",
+    "question": "Selon l'article 19 du décret n° 2011-1704 portant création de l'Ecole nationale d'Administration (ENA), qui nomme les directeurs qui assistent le Directeur général de l'ENA ?",
+    "expected_chunk_id": "texte_normatif_6683_chunk_19",
+    "expected_document_id": "texte_normatif_6683",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0196",
+    "question": "Selon l'article 7 de l'arrêté conjoint n° 12084 portant création du Comité technique restreint, qui assure le secrétariat du Comité technique restreint ?",
+    "expected_chunk_id": "texte_normatif_5750_chunk_7",
+    "expected_document_id": "texte_normatif_5750",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0197",
+    "question": "Selon l'article premier de l'arrêté ministériel n° 0001697 portant application des dispositions de l'article 31 ter du Code général des Impôts, quel est l'objet de cet arrêté ?",
+    "expected_chunk_id": "texte_normatif_2404_chunk_1",
+    "expected_document_id": "texte_normatif_2404",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0198",
+    "question": "Selon l'article 9 de la Convention de Dakar révisée ratifiée par la loi n° 2011-10, sur décision de quel organe le Conseil d'administration de l'Agence peut-il procéder à la création de sociétés spécialisées dans le domaine aéronautique ?",
+    "expected_chunk_id": "texte_normatif_5951_chunk_10",
+    "expected_document_id": "texte_normatif_5951",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0199",
+    "question": "Selon l'article 23 du décret n° 2012-320 portant Accès/Service Universel, sur quoi la méthode de calcul des coûts du service universel est-elle fondée ?",
+    "expected_chunk_id": "texte_normatif_6065_chunk_23",
+    "expected_document_id": "texte_normatif_6065",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0200",
+    "question": "Selon la convention minière pour le minerai de fer passée en application de la loi n° 2016-32, par qui le programme de travaux détaillés et le budget annuel de dépenses de MIFERSO doivent-ils être approuvés ?",
+    "expected_chunk_id": "texte_normatif_3823_chunk_53",
+    "expected_document_id": "texte_normatif_3823",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0201",
+    "question": "Selon l'article 6 de l'arrêté interministériel n° 18457 portant réglementation du transport par des véhicules à traction animale, de quoi les charrettes et les calèches sont-elles équipées ?",
+    "expected_chunk_id": "texte_normatif_3013_chunk_6",
+    "expected_document_id": "texte_normatif_3013",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0202",
+    "question": "Selon l'article 24 du décret n° 2011-1880 portant Règlement général sur la Comptabilité publique, qui nomme les comptables principaux de l'Etat ?",
+    "expected_chunk_id": "texte_normatif_6170_chunk_24",
+    "expected_document_id": "texte_normatif_6170",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0203",
+    "question": "Selon l'article 11 du décret n° 2014-213 portant organisation et fonctionnement du Ministère de la Communication et de l'Economie numérique, de quoi le Service de la Formation est-il chargé ?",
+    "expected_chunk_id": "texte_normatif_5163_chunk_11",
+    "expected_document_id": "texte_normatif_5163",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0204",
+    "question": "Selon l'article 5 du décret n° 2009-1408 portant missions, organisation et fonctionnement du Comité National de Biosécurité (CNB), à quelle fréquence minimale le CNB se réunit-il ?",
+    "expected_chunk_id": "texte_normatif_6386_chunk_9",
+    "expected_document_id": "texte_normatif_6386",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0205",
+    "question": "Selon l'article 8 du décret n° 2020-978 portant Règlement général sur la Comptabilité publique, à quel moment les droits sont-ils constatés pour les opérations fondées sur le système d'émission préalable de titres ?",
+    "expected_chunk_id": "texte_normatif_5178_chunk_8",
+    "expected_document_id": "texte_normatif_5178",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0206",
+    "question": "Selon l'article 30 du décret n° 2020-2421 portant application de la loi n° 2017-16 portant création de l'Ordre national des experts, quelle sanction le Président de l'Ordre peut-il infliger aux membres ayant commis des faits répréhensibles ne justifiant pas d'autres sanctions ?",
+    "expected_chunk_id": "texte_normatif_4486_chunk_30",
+    "expected_document_id": "texte_normatif_4486",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0207",
+    "question": "Selon l'article premier du décret n° 2020-2212 relatif aux attributions du Ministre des Pêches et de l'Economie maritime, avec quels autres ministres le Ministre des Pêches est-il en rapport pour la protection des ressources halieutiques et la surveillance des pêches ?",
+    "expected_chunk_id": "texte_normatif_5503_chunk_1",
+    "expected_document_id": "texte_normatif_5503",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0208",
+    "question": "Selon l'article 23 de l'Accord de Bangui révisé ratifié par la loi n° 2017-05, à quelle condition un dépôt de dessin ou modèle industriel est-il recevable concernant le paiement des taxes prévues à l'article 8 alinéa 2)b) ?",
+    "expected_chunk_id": "texte_normatif_1876_chunk_299",
+    "expected_document_id": "texte_normatif_1876",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0209",
+    "question": "Selon l'arrêté ministériel n° 03735 du 29 février 2024 autorisant Monsieur Cheikh Ahmed Tidiane SY à occuper un terrain à titre précaire et révocable, à quelle condition le cautionnement peut-il être remboursé au concessionnaire en fin d'occupation ?",
+    "expected_chunk_id": "texte_normatif_2001_chunk_9",
+    "expected_document_id": "texte_normatif_2001",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0210",
+    "question": "Selon l'article 5 de l'arrêté ministériel n° 11787 portant autorisation de construire une cité sportive à usage multiple, dans quel délai à compter de la signature de l'autorisation le certificat de conformité doit-il être demandé, à défaut de quoi une demande de renouvellement de l'instruction est nécessaire ?",
+    "expected_chunk_id": "texte_normatif_5756_chunk_11",
+    "expected_document_id": "texte_normatif_5756",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0211",
+    "question": "Selon la convention minière du 23 mars 2005 pour exploitation d'or, d'argent et de substances connexes, comment le terme « Fournisseur » est-il défini à l'article 3.17 de la Convention ?",
+    "expected_chunk_id": "texte_normatif_393_chunk_256",
+    "expected_document_id": "texte_normatif_393",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0212",
+    "question": "Selon l'article 30 du décret n° 2025-651 portant création d'un Fonds de Développement, pour quelle durée le mandat du Commissaire aux comptes du Fonds est-il fixé ?",
+    "expected_chunk_id": "texte_normatif_1081_chunk_30",
+    "expected_document_id": "texte_normatif_1081",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0213",
+    "question": "Selon l'article 139 du décret n° 2022-2295 portant Code des marchés publics, dans quel délai à compter de la saisine le Comité de Règlement des Différends établit-il un procès-verbal de conciliation motivé ?",
+    "expected_chunk_id": "texte_normatif_2655_chunk_156",
+    "expected_document_id": "texte_normatif_2655",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0214",
+    "question": "Selon l'arrêté ministériel n° 015112 du 14 juin 2019 portant certificat de conformité environnementale, quelle est la puissance du projet de Centrale Solaire déclaré conforme à Rufisque ?",
+    "expected_chunk_id": "texte_normatif_695_chunk_1",
+    "expected_document_id": "texte_normatif_695",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0215",
+    "question": "Selon l'article 2 de l'arrêté ministériel n° 015113 du 14 juin 2019 portant certificat de conformité environnementale des projets de Centrales Photovoltaïques, à quelle fréquence les rapports de surveillance environnementale doivent-ils être fournis à la Direction de l'Environnement et des Etablissements Classés ?",
+    "expected_chunk_id": "texte_normatif_696_chunk_2",
+    "expected_document_id": "texte_normatif_696",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0217",
+    "question": "Selon l'article 10 du décret n° 2025-1278 fixant les règles d'organisation et de fonctionnement de la Bibliothèque centrale de l'Université, les membres du Conseil d'Administration exercent-ils leurs fonctions à titre gratuit ou rémunéré ?",
+    "expected_chunk_id": "texte_normatif_827_chunk_10",
+    "expected_document_id": "texte_normatif_827",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0219",
+    "question": "Selon l'article 40 du décret n° 2009-879 portant organisation et fonctionnement de l'Ecole supérieure Polytechnique, à quels élèves les dispositions du décret ne s'appliquent-elles pas ?",
+    "expected_chunk_id": "texte_normatif_6446_chunk_40",
+    "expected_document_id": "texte_normatif_6446",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0220",
+    "question": "Selon l'article 22 du décret n° 2009-1136 portant approbation du règlement intérieur du Conseil économique et social, qui peut ordonner le huis clos des séances plénières du Conseil, normalement publiques ?",
+    "expected_chunk_id": "texte_normatif_6430_chunk_25",
+    "expected_document_id": "texte_normatif_6430",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0221",
+    "question": "Selon l'article 3 du décret n° 2009-586 portant création, organisation et fonctionnement de l'Ecole Polytechnique de Thiès (EPT), quel âge maximum les candidats à l'admission en première année doivent-ils avoir au 1er octobre de l'année d'admission ?",
+    "expected_chunk_id": "texte_normatif_6479_chunk_3",
+    "expected_document_id": "texte_normatif_6479",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0222",
+    "question": "Selon l'article 32 du décret n° 2014-1653 relatif à la médiation et à la conciliation, quel délai maximal peut être accordé aux parties pour poursuivre la médiation ou la conciliation judiciaire lorsqu'un nouveau délai leur est accordé ?",
+    "expected_chunk_id": "texte_normatif_4766_chunk_32",
+    "expected_document_id": "texte_normatif_4766",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0223",
+    "question": "Selon l'article 33 du décret n° 2023-2161 portant régime financier des collectivités territoriales, quels contrôles le receveur de la collectivité territoriale est-il tenu d'exercer en matière de recettes ?",
+    "expected_chunk_id": "texte_normatif_2970_chunk_33",
+    "expected_document_id": "texte_normatif_2970",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0224",
+    "question": "Selon l'article 95 du décret n° 2013-736 portant organisation du Ministère de l'Economie et des Finances, sous l'autorité de qui la Direction de l'Administration et du Personnel de la Direction générale des Impôts et des Domaines est-elle placée ?",
+    "expected_chunk_id": "texte_normatif_5759_chunk_94",
+    "expected_document_id": "texte_normatif_5759",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0225",
+    "question": "Selon l'article 5 du décret n° 2021-1507 portant création de l'Agence nationale de la Sécurité routière (ANASER), dans quel délai le Conseil de Surveillance délibère-t-il sur les états financiers arrêtés par l'Agent comptable après la clôture de l'exercice ?",
+    "expected_chunk_id": "texte_normatif_4060_chunk_5",
+    "expected_document_id": "texte_normatif_4060",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0226",
+    "question": "Selon l'article L.146 du Code Electoral (loi n° 2012-01), combien de députés à l'Assemblée Nationale sont élus au scrutin majoritaire à un tour dans le ressort du département ?",
+    "expected_chunk_id": "texte_normatif_6161_chunk_151",
+    "expected_document_id": "texte_normatif_6161",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0229",
+    "question": "Selon l'article 3 du décret n° 2008-1045 portant création de la Direction nationale de l'Equité et de l'Egalité de Genre, sur proposition de quel ministre le Directeur de cette Direction est-il nommé ?",
+    "expected_chunk_id": "texte_normatif_6627_chunk_3",
+    "expected_document_id": "texte_normatif_6627",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0230",
+    "question": "Selon l'article 30 du décret n° 2022-1942 portant organisation du Ministère des Infrastructures, des Transports terrestres et du Désenclavement, quelles cellules composent le Bureau administratif et financier (BAF) ?",
+    "expected_chunk_id": "texte_normatif_2846_chunk_30",
+    "expected_document_id": "texte_normatif_2846",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0231",
+    "question": "Selon l'article 18 de la loi n° 2012-02 sur le crédit-bail au Sénégal, quel droit le crédit-preneur a-t-il en cas de défaut de livraison du bien loué ou de livraison non conforme au contrat de fourniture ?",
+    "expected_chunk_id": "texte_normatif_6115_chunk_18",
+    "expected_document_id": "texte_normatif_6115",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0232",
+    "question": "Selon l'article 24 du décret n° 2020-468 portant déclassement d'une superficie de la forêt classée de Ballabougou, à qui l'utilisation de « substituants » pour la coupe et la carbonisation est-elle permise parmi les organismes d'exploitants forestiers ?",
+    "expected_chunk_id": "texte_normatif_5356_chunk_27",
+    "expected_document_id": "texte_normatif_5356",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0233",
+    "question": "Selon l'article 48 de la loi n° 2014-02 portant réglementation des bureaux d'Information sur le Crédit (BIC) dans les Etats membres de l'UEMOA, dans quel délai le BIC transmet-il au fournisseur de données la requête d'un client contestant les informations d'un rapport de crédit ?",
+    "expected_chunk_id": "texte_normatif_5391_chunk_50",
+    "expected_document_id": "texte_normatif_5391",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0234",
+    "question": "Selon l'article 23 de la Convention relative à l'entraide judiciaire ratifiée par la loi n° 2023-09, quels documents établis par les autorités des parties sont admis sans légalisation sur leurs territoires respectifs ?",
+    "expected_chunk_id": "texte_normatif_2612_chunk_22",
+    "expected_document_id": "texte_normatif_2612",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0235",
+    "question": "Selon l'article 232 de la loi n° 2025-03 portant réglementation bancaire, dans quelles conditions les établissements peuvent-ils être tenus pénalement responsables en matière de lutte contre le blanchiment de capitaux ?",
+    "expected_chunk_id": "texte_normatif_1328_chunk_244",
+    "expected_document_id": "texte_normatif_1328",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0236",
+    "question": "Selon l'article 6 de la loi n° 2008-60 autorisant la ratification de l'Accord de coopération en matière de formation entre le Sénégal et la Tunisie, à quelle fréquence le Comité mixte se réunit-il ?",
+    "expected_chunk_id": "texte_normatif_6604_chunk_7",
+    "expected_document_id": "texte_normatif_6604",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0237",
+    "question": "Selon l'article 6 du décret n° 2009-1379 complétant le décret n° 91-490 du 8 mai 1991, parmi qui les membres du jury du concours sont-ils choisis ?",
+    "expected_chunk_id": "texte_normatif_6391_chunk_8",
+    "expected_document_id": "texte_normatif_6391",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0238",
+    "question": "Selon l'article 43 de la loi n° 2021-23 relative aux contrats de partenariat public-privé, de quel pouvoir permanent l'autorité contractante dispose-t-elle pour s'assurer de la bonne exécution du contrat ?",
+    "expected_chunk_id": "texte_normatif_4631_chunk_46",
+    "expected_document_id": "texte_normatif_4631",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0239",
+    "question": "Selon l'article 11 de la loi n° 2009-11 relative aux Laboratoires d'Analyses de Biologie médicale, à quelle majorité l'adhésion d'un nouvel associé à un laboratoire exploité par une personne morale est-elle subordonnée en assemblée générale ?",
+    "expected_chunk_id": "texte_normatif_6562_chunk_11",
+    "expected_document_id": "texte_normatif_6562",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0240",
+    "question": "Selon l'article 12 de l'arrêté ministériel n° 006480 portant autorisation d'ouverture et d'exploitation de carrière privée permanente, à quoi la Société KEUR BASSINE SARL est-elle tenue après exploitation ?",
+    "expected_chunk_id": "texte_normatif_2885_chunk_12",
+    "expected_document_id": "texte_normatif_2885",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0241",
+    "question": "Selon l'article 20 du décret n° 2017-1106 portant création et fixant les règles d'organisation de la Maison de la Presse, quelles attributions le Comité de Direction peut-il recevoir par délégation du Conseil d'administration ?",
+    "expected_chunk_id": "texte_normatif_2736_chunk_20",
+    "expected_document_id": "texte_normatif_2736",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0242",
+    "question": "Selon l'article 8 de l'arrêté ministériel n° 04720 portant autorisation d'une installation industrielle, de quels dispositifs les aires de concassage, de broyage et de mise en dépôt de minerai doivent-elles être munies pour réduire la propagation de poussières ?",
+    "expected_chunk_id": "texte_normatif_2166_chunk_8",
+    "expected_document_id": "texte_normatif_2166",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0243",
+    "question": "Selon l'article 8 du décret n° 2019-413 portant création du Centre de Formation judiciaire (CFJ), qui détermine la politique générale du CFJ et contrôle l'exécution de ses décisions et recommandations ?",
+    "expected_chunk_id": "texte_normatif_1189_chunk_8",
+    "expected_document_id": "texte_normatif_1189",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0244",
+    "question": "Selon l'article 2 du décret n° 2012-1314 fixant la rémunération des Directeurs Généraux, Directeurs, Présidents et Membres des Conseils, quel coefficient de pondération est attribué au critère du budget pour déterminer la catégorie d'une agence ?",
+    "expected_chunk_id": "texte_normatif_5925_chunk_2",
+    "expected_document_id": "texte_normatif_5925",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0245",
+    "question": "Selon la Convention de Dakar révisée ratifiée par la loi n° 2011-10, quelle obligation l'ASECNA a-t-elle en cas d'émeutes, de mutineries, de grève ou d'autres circonstances pouvant amener des perturbations affectant ses services ?",
+    "expected_chunk_id": "texte_normatif_5951_chunk_290",
+    "expected_document_id": "texte_normatif_5951",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0246",
+    "question": "Selon l'article 18 du décret n° 2015-1145 fixant la composition et la compétence des cours d'appel et des tribunaux, de quels délits les tribunaux de grande instance connaissent-ils en premier ressort ?",
+    "expected_chunk_id": "texte_normatif_4265_chunk_23",
+    "expected_document_id": "texte_normatif_4265",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0247",
+    "question": "Selon le décret n° 2009-1470 modifiant l'article 2 du décret n° 2006-361 accordant une concession minière pour l'exploitation de calcaire à Pout à la société SOCOCIM Industries, quelle est la superficie de la concession minière modifiée ?",
+    "expected_chunk_id": "texte_normatif_6356_chunk_1",
+    "expected_document_id": "texte_normatif_6356",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0248",
+    "question": "Selon l'article 2 de la loi n° 2018-12 portant création d'un régime complémentaire de pension de retraite des fonctionnaires civils et militaires, quel est le maximum d'années de cotisation liquidables dans la pension de retraite complémentaire ?",
+    "expected_chunk_id": "texte_normatif_1681_chunk_2",
+    "expected_document_id": "texte_normatif_1681",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0249",
+    "question": "Selon l'article 5 de la loi organique n° 2008-47 portant réglementation des systèmes financiers décentralisés, sur quel territoire les opérations effectuées par les systèmes financiers décentralisés en qualité d'intermédiaire financier sont-elles en principe réalisées ?",
+    "expected_chunk_id": "texte_normatif_6651_chunk_6",
+    "expected_document_id": "texte_normatif_6651",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0250",
+    "question": "Selon le décret n° 2010-797 modifiant le décret n° 2002-276 et mettant en place un comité de gestion, à qui la gestion du Marché Central au Poisson est-elle confiée ?",
+    "expected_chunk_id": "texte_normatif_6230_chunk_1",
+    "expected_document_id": "texte_normatif_6230",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0251",
+    "question": "Selon l'article 50 du décret n° 2019-1877 relatif aux fréquences radioélectriques, quelles sanctions sont encourues par celui qui contrevient, volontairement ou par négligence, aux obligations imposées par le décret ?",
+    "expected_chunk_id": "texte_normatif_542_chunk_51",
+    "expected_document_id": "texte_normatif_542",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0253",
+    "question": "Selon l'article 2 de l'arrêté ministériel n° 029348 portant approbation du modèle de contrat de concession de transport de gaz par gazoducs, quel est l'objet du Contrat de Concession ?",
+    "expected_chunk_id": "texte_normatif_816_chunk_6",
+    "expected_document_id": "texte_normatif_816",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0254",
+    "question": "Selon l'article 214 de la loi n° 2017-27 portant Code de la Presse, quelle peine est encourue par quiconque aura prêté son nom ou emprunté le nom d'autrui en violation des dispositions du Code ?",
+    "expected_chunk_id": "texte_normatif_2556_chunk_221",
+    "expected_document_id": "texte_normatif_2556",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0256",
+    "question": "Selon l'article L.78 du Code Electoral (loi n° 2012-01), quelles pièces les membres des corps militaires et paramilitaires doivent-ils présenter pour voter ?",
+    "expected_chunk_id": "texte_normatif_6161_chunk_82",
+    "expected_document_id": "texte_normatif_6161",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0257",
+    "question": "Selon le décret n° 2018-1700 prononçant le déclassement d'un terrain dépendant du Domaine public maritime situé sur la Corniche ouest à Dakar, quelle est la superficie du terrain déclassé ?",
+    "expected_chunk_id": "texte_normatif_1308_chunk_1",
+    "expected_document_id": "texte_normatif_1308",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0260",
+    "question": "Selon l'article 17 de l'arrêté ministériel n° 000914 portant approbation du Règlement intérieur et du Code des Devoirs professionnels, que doit vérifier un membre de l'Ordre appelé par un client à remplacer un confrère, avant d'accepter la mission ?",
+    "expected_chunk_id": "texte_normatif_2101_chunk_19",
+    "expected_document_id": "texte_normatif_2101",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0261",
+    "question": "Selon l'article 9 du décret n° 2024-3524 portant création et fixant les règles d'organisation et de fonctionnement du Fonds de Développement géologique et minier (FDGM), quelles sont les dépenses éligibles au titre du Fonds ?",
+    "expected_chunk_id": "texte_normatif_878_chunk_8",
+    "expected_document_id": "texte_normatif_878",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0262",
+    "question": "Selon l'article 3 de l'arrêté ministériel n° 02359 portant création et attributions du Comité de Pilotage des travaux d'élaboration de la Lettre de Politique Sectorielle de développement de l'Industrie et des Mines, qui préside ce Comité de pilotage ?",
+    "expected_chunk_id": "texte_normatif_3510_chunk_3",
+    "expected_document_id": "texte_normatif_3510",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0263",
+    "question": "Selon l'article 4 de l'arrêté ministériel n° 029261 portant création d'un cadre institutionnel de pilotage et de gestion du Projet d'Appui, qui assure le secrétariat du Comité de pilotage ?",
+    "expected_chunk_id": "texte_normatif_794_chunk_4",
+    "expected_document_id": "texte_normatif_794",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0264",
+    "question": "Selon l'article 5 du décret n° 2017-1606 portant réglementation de l'activité d'assistance en escale dans les aéroports du Sénégal, auprès de qui le titulaire d'agrément et de licence de prestataire s'acquitte-t-il du paiement des redevances dues ?",
+    "expected_chunk_id": "texte_normatif_2307_chunk_5",
+    "expected_document_id": "texte_normatif_2307",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0265",
+    "question": "Selon la convention minière pour l'or passée avec GRACE GOLD COMPANY SENEGAL en application de la loi n° 2016-32, à qui appartiennent de plein droit les infrastructures construites ou mises en place par la société d'exploitation ?",
+    "expected_chunk_id": "texte_normatif_1402_chunk_581",
+    "expected_document_id": "texte_normatif_1402",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0266",
+    "question": "Selon l'article 17 du modèle de contrat de concession de transport de gaz par gazoducs approuvé par l'arrêté ministériel n° 029348, sur quelle durée porte la période tarifaire initiale du programme quinquennal d'investissements du Concessionnaire ?",
+    "expected_chunk_id": "texte_normatif_816_chunk_22",
+    "expected_document_id": "texte_normatif_816",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0267",
+    "question": "Selon l'article 41 de l'Accord de Bangui révisé ratifié par la loi n° 2017-05, la marque collective est-elle en principe cessible et transmissible ?",
+    "expected_chunk_id": "texte_normatif_1876_chunk_247",
+    "expected_document_id": "texte_normatif_1876",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0268",
+    "question": "Selon l'article 2 de l'arrêté ministériel n° 046683 fixant les conditions et modalités de délivrance du certificat d'origine et de salubrité des produits aquacoles, à quelle condition les produits aquacoles peuvent-ils être commercialisés ?",
+    "expected_chunk_id": "texte_normatif_163_chunk_2",
+    "expected_document_id": "texte_normatif_163",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0269",
+    "question": "Selon l'article 8 du décret n° 2023-2419 fixant les conditions de fabrication, d'importation et d'enregistrement des dispositifs médicaux, à quelle classe appartient un dispositif médical invasif à travers un orifice corporel destiné à un usage transitoire ?",
+    "expected_chunk_id": "texte_normatif_2268_chunk_12",
+    "expected_document_id": "texte_normatif_2268",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0271",
+    "question": "Selon l'article 8 du décret n° 2019-1200 fixant les modalités de répartition du produit de la contribution sur la valeur ajoutée, comment procède-t-on si les recettes ne permettent pas de pourvoir le guichet « allocation minimale » au montant prévu, pour chaque commune ?",
+    "expected_chunk_id": "texte_normatif_603_chunk_8",
+    "expected_document_id": "texte_normatif_603",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0273",
+    "question": "Selon l'article 6 de l'arrêté ministériel n° 019810 fixant, pour l'année 2023, la période de repos biologique pour chalutiers poissonniers, qu'est-il interdit pendant la période de repos concernant les espèces ciblées ?",
+    "expected_chunk_id": "texte_normatif_2702_chunk_6",
+    "expected_document_id": "texte_normatif_2702",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0274",
+    "question": "Selon l'article 279-18 du Code pénal modifié par la loi n° 2016-29, quelle peine est encourue par celui qui cause un dommage à une installation nucléaire dans l'intention de causer la mort ou des dommages substantiels aux biens ou à l'environnement ?",
+    "expected_chunk_id": "texte_normatif_3179_chunk_26",
+    "expected_document_id": "texte_normatif_3179",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0275",
+    "question": "Selon l'article 19 de la Convention portant création de l'Agence ratifiée par la loi n° 2018-27, à quelle condition la dénonciation de la Convention par un Etat membre devient-elle effective ?",
+    "expected_chunk_id": "texte_normatif_1186_chunk_22",
+    "expected_document_id": "texte_normatif_1186",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0277",
+    "question": "Selon l'article premier de l'arrêté conjoint n° 002870 fixant le barème des provisions sur les droits d'enregistrement et de timbre, quel est le montant de la provision pour une instance devant la Cour suprême devant aboutir à un arrêt ?",
+    "expected_chunk_id": "texte_normatif_2496_chunk_1",
+    "expected_document_id": "texte_normatif_2496",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0278",
+    "question": "Selon l'article 2 des statuts de l'Agence internationale pour les Energies Renouvelables (IRENA) ratifiés par la loi n° 2010-12, à quoi l'Agence contribue-t-elle grâce à une pression moins forte sur les ressources naturelles ?",
+    "expected_chunk_id": "texte_normatif_6284_chunk_3",
+    "expected_document_id": "texte_normatif_6284",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0279",
+    "question": "Selon l'article 12 de l'arrêté ministériel n° 16014 portant organisation et fixant les règles de fonctionnement d'un Programme national, par quelles ressources le fonctionnement et la gestion des activités du Programme sont-ils constitués ?",
+    "expected_chunk_id": "texte_normatif_1170_chunk_12",
+    "expected_document_id": "texte_normatif_1170",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0280",
+    "question": "Selon l'article 212 de la loi n° 2017-27 portant Code de la Presse, devant quelle juridiction les décisions de sanction de l'organe de régulation peuvent-elles faire l'objet d'un recours en annulation ?",
+    "expected_chunk_id": "texte_normatif_2556_chunk_219",
+    "expected_document_id": "texte_normatif_2556",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0281",
+    "question": "Selon l'article 18 du traité instituant un partenariat ratifié par la loi n° 2014-07, comment tout différend lié à l'interprétation ou à l'application du Traité est-il réglé ?",
+    "expected_chunk_id": "texte_normatif_4898_chunk_20",
+    "expected_document_id": "texte_normatif_4898",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0283",
+    "question": "Selon l'article 138 de la loi organique n° 2008-47 portant réglementation des systèmes financiers décentralisés, à quel contrôle un système financier décentralisé en liquidation reste-t-il soumis pendant la durée de la liquidation ?",
+    "expected_chunk_id": "texte_normatif_6651_chunk_137",
+    "expected_document_id": "texte_normatif_6651",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0284",
+    "question": "Selon l'article 10 du décret n° 2019-593 relatif à l'Accès/Service universel, à quel pourcentage maximum du chiffre d'affaires hors taxes du dernier exercice les opérateurs des communications électroniques versent-ils une contribution au FDSUT ?",
+    "expected_chunk_id": "texte_normatif_922_chunk_10",
+    "expected_document_id": "texte_normatif_922",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0285",
+    "question": "Selon l'article 58 du décret n° 2016-1082 relatif à la production, à la conservation, au traitement et à la commercialisation des peaux et cuirs, par quel type d'arrêté une taxe sur les exportations de cuirs et peaux bruts peut-elle être instituée ?",
+    "expected_chunk_id": "texte_normatif_3253_chunk_61",
+    "expected_document_id": "texte_normatif_3253",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0286",
+    "question": "Selon l'article 59 du décret n° 2015-1147 portant Règlement d'établissement de l'Institut de Technologie Alimentaire (ITA), quel code est applicable aux agents de l'ITA en matière de sécurité sociale ?",
+    "expected_chunk_id": "texte_normatif_4266_chunk_64",
+    "expected_document_id": "texte_normatif_4266",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0287",
+    "question": "Selon la convention minière pour le minerai de fer passée en application de la loi n° 2016-32, pour quelle durée maximale le permis de recherche est-il attribué par arrêté du Ministre chargé des Mines, et combien de fois est-il renouvelable ?",
+    "expected_chunk_id": "texte_normatif_3823_chunk_46",
+    "expected_document_id": "texte_normatif_3823",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0288",
+    "question": "Selon l'article 27 du décret n° 2019-109 fixant les règles d'organisation et de fonctionnement de l'Institut Polytechnique, qui préside le Conseil pédagogique de l'Institut ?",
+    "expected_chunk_id": "texte_normatif_957_chunk_27",
+    "expected_document_id": "texte_normatif_957",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0289",
+    "question": "Selon l'article 41 de la loi n° 2009-27 portant sur la Biosécurité, quelle responsabilité tout utilisateur d'un organisme génétiquement modifié ou de produits dérivés a-t-il avant toute utilisation ?",
+    "expected_chunk_id": "texte_normatif_6467_chunk_42",
+    "expected_document_id": "texte_normatif_6467",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0290",
+    "question": "Selon l'article 31 du décret n° 2020-1020 relatif à la gestion budgétaire de l'Etat, à quel moment les autorisations d'engagement associées aux dépenses de personnel sont-elles consommées ?",
+    "expected_chunk_id": "texte_normatif_5106_chunk_31",
+    "expected_document_id": "texte_normatif_5106",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0291",
+    "question": "Selon la convention minière du 23 mars 2005 pour exploitation d'or, d'argent et de substances connexes, à quelle condition les dividendes en contrepartie de la participation de l'Etat au capital social de la société d'exploitation sont-ils payables ?",
+    "expected_chunk_id": "texte_normatif_393_chunk_358",
+    "expected_document_id": "texte_normatif_393",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0292",
+    "question": "Selon l'article 15 de l'arrêté ministériel n° 13783 portant attribution d'une autorisation d'exploitation de petite mine d'or, dans quel délai après une mise en demeure non suivie d'effet l'autorisation peut-elle être retirée ?",
+    "expected_chunk_id": "texte_normatif_1711_chunk_15",
+    "expected_document_id": "texte_normatif_1711",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0293",
+    "question": "Selon l'article 309-5 du décret n° 2021-1068 modifiant le décret n° 2001-362 relatif aux procédures d'exécution en matière de surveillance électronique, qui peut désigner un médecin pour vérifier que le procédé de surveillance électronique ne présente pas d'inconvénient pour la santé de la personne ?",
+    "expected_chunk_id": "texte_normatif_4257_chunk_23",
+    "expected_document_id": "texte_normatif_4257",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0294",
+    "question": "Selon l'article premier de l'arrêté ministériel n° 11669 fixant la liste des incidents d'aviation civile devant être portés à la connaissance du Bureau d'Enquête et d'Analyse (BEA), dans quelle annexe figurent les incidents concernant un aéronef équipé de turbomoteurs ?",
+    "expected_chunk_id": "texte_normatif_3190_chunk_1",
+    "expected_document_id": "texte_normatif_3190",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0295",
+    "question": "Selon l'article 57 du décret n° 2014-1472 portant régime financier et comptable des établissements publics, des agences et autres structures similaires, quel décret est abrogé, sous réserve du maintien en vigueur de certains de ses articles pour les budgets de l'année 2015 ?",
+    "expected_chunk_id": "texte_normatif_4802_chunk_56",
+    "expected_document_id": "texte_normatif_4802",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0296",
+    "question": "Selon l'article 11 du décret n° 2012-252 portant organisation, planification, exécution et exploitation des bassins de rétention, qui supervise la mise en place du Comité Inter Villageois de Gestion du Bassin Versant (CIVGBV) ?",
+    "expected_chunk_id": "texte_normatif_6074_chunk_11",
+    "expected_document_id": "texte_normatif_6074",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0297",
+    "question": "Selon la convention minière du 20 juin 2013 pour manganèse et substances connexes passée avec la Société DG Mining Sarl, comment le capital social de la société d'exploitation est-il constitué ?",
+    "expected_chunk_id": "texte_normatif_427_chunk_117",
+    "expected_document_id": "texte_normatif_427",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0298",
+    "question": "Selon l'article 4 de l'arrêté ministériel n° 017585 fixant la redevance minière due par la Société XINJIN ZIRCONIUM INDUSTRY SARL, à quel taux la pénalité de retard de paiement de la redevance minière est-elle fixée par mois de retard ?",
+    "expected_chunk_id": "texte_normatif_1417_chunk_3",
+    "expected_document_id": "texte_normatif_1417",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0299",
+    "question": "Selon le décret n° 2021-1112 portant approbation du Manuel de procédures spécifiques de passation des marchés publics de la SAFRU, combien de composantes structurent le plan d'action de la première planification quinquennale 2020-2025 ?",
+    "expected_chunk_id": "texte_normatif_4213_chunk_8",
+    "expected_document_id": "texte_normatif_4213",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0301",
+    "question": "Selon l'article 7 de l'arrêté ministériel n° 21483 portant autorisation de lotir le Terrain Non Immatriculé (TNI) dénommé « YERI », sur la base de quels procès-verbaux de réception le certificat de conformité est-il établi ?",
+    "expected_chunk_id": "texte_normatif_5601_chunk_7",
+    "expected_document_id": "texte_normatif_5601",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0302",
+    "question": "Selon l'article 40 de la loi n° 2018-25 portant Code forestier, dans quels cas les agents du Service des Eaux et Forêts, Chasses et de la Conservation des Sols peuvent-ils faire usage de leur droit au port d'armes ?",
+    "expected_chunk_id": "texte_normatif_1536_chunk_44",
+    "expected_document_id": "texte_normatif_1536",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0303",
+    "question": "Selon l'article 63 du décret n° 2017-480 modifiant le décret n° 2014-1171 portant organisation du Ministère de l'Economie, quelles divisions composent les services centraux de la Direction du Contrôle budgétaire ?",
+    "expected_chunk_id": "texte_normatif_2992_chunk_23",
+    "expected_document_id": "texte_normatif_2992",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0304",
+    "question": "Selon l'article LO.224 du Code Electoral (loi n° 2012-01), dans quel délai une contestation relative à la régularité des opérations électorales sénatoriales doit-elle être déposée au greffe du Conseil constitutionnel après la proclamation provisoire ?",
+    "expected_chunk_id": "texte_normatif_6161_chunk_229",
+    "expected_document_id": "texte_normatif_6161",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0305",
+    "question": "Selon l'article 11 de l'arrêté interministériel n° 3197 relatif aux bourses d'études, à quoi un étudiant boursier a-t-il droit à l'étranger à la fin de sa formation ?",
+    "expected_chunk_id": "texte_normatif_4156_chunk_12",
+    "expected_document_id": "texte_normatif_4156",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0306",
+    "question": "Selon l'article 21 du décret n° 2009-586 portant création, organisation et fonctionnement de l'Ecole Polytechnique de Thiès (EPT), à quelle fréquence minimale le Conseil d'Administration se réunit-il sur convocation de son Président ?",
+    "expected_chunk_id": "texte_normatif_6479_chunk_21",
+    "expected_document_id": "texte_normatif_6479",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0307",
+    "question": "Selon l'article 28 du décret n° 2015-1147 portant Règlement d'établissement de l'Institut de Technologie Alimentaire (ITA), quelle condition les agents doivent-ils remplir pour avoir droit à la rémunération particulière des journées fériées, chômées et payées ?",
+    "expected_chunk_id": "texte_normatif_4266_chunk_29",
+    "expected_document_id": "texte_normatif_4266",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0308",
+    "question": "Selon l'article 14 du décret n° 2018-1905 fixant les règles d'organisation et de fonctionnement de l'Institut islamique de Dakar (IID), à quelle fréquence minimale le Comité scientifique se réunit-il ?",
+    "expected_chunk_id": "texte_normatif_641_chunk_11",
+    "expected_document_id": "texte_normatif_641",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0309",
+    "question": "Selon l'article 5 du décret n° 2014-91 abrogeant et remplaçant le décret n° 2006-1308 portant création du Secrétariat de coordination, quel ministère met à la disposition du Bureau de coordination un personnel administratif et technique ?",
+    "expected_chunk_id": "texte_normatif_5162_chunk_1",
+    "expected_document_id": "texte_normatif_5162",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0311",
+    "question": "Selon l'article 11 du décret n° 2015-91 réglementant la sûreté des navires et des installations portuaires, l'Autorité nationale de sûreté portuaire (ANSP) demeure-t-elle responsable des actes de ses délégataires en cas de délégation de ses pouvoirs et fonctions ?",
+    "expected_chunk_id": "texte_normatif_4005_chunk_9",
+    "expected_document_id": "texte_normatif_4005",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0312",
+    "question": "Selon l'article 2 du décret n° 2013-108 approuvant et rendant exécutoire le plan directeur d'urbanisme de Touba Horizon 2020, quels éléments le Plan Directeur d'Urbanisme (PDU) comprend-il ?",
+    "expected_chunk_id": "texte_normatif_5808_chunk_2",
+    "expected_document_id": "texte_normatif_5808",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0316",
+    "question": "Selon l'article 23 du décret n° 2009-583 portant création, organisation et fonctionnement de l'Agence nationale des Affaires maritimes, à la date d'entrée en vigueur du décret, quels biens de la Direction de la Marine marchande et de la Direction des Ports sont transférés dans le patrimoine de l'Agence ?",
+    "expected_chunk_id": "texte_normatif_6480_chunk_25",
+    "expected_document_id": "texte_normatif_6480",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0317",
+    "question": "Selon la convention minière du 08 août 2017 pour or et substances connexes passée avec la Société Sénégalaise de Négoce Internationale (SNEPAC), que font les parties si SNEPAC désire obtenir un permis de recherche pour d'autres substances minérales ?",
+    "expected_chunk_id": "texte_normatif_428_chunk_59",
+    "expected_document_id": "texte_normatif_428",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0318",
+    "question": "Selon l'article 12 du décret n° 2025-1275 portant création de l'Unité de Formation et de Recherche des Sciences juridiques et politiques, sous le contrôle de quel organe le Directeur exerce-t-il ses fonctions ?",
+    "expected_chunk_id": "texte_normatif_825_chunk_16",
+    "expected_document_id": "texte_normatif_825",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0319",
+    "question": "Selon l'article 5 du décret n° 2017-459 fixant les modalités d'application de la loi n° 2016-32 portant Code minier, à qui tout titulaire d'un titre minier doit-il porter à la connaissance toute modification apportée aux renseignements sur la personne morale ?",
+    "expected_chunk_id": "texte_normatif_3029_chunk_5",
+    "expected_document_id": "texte_normatif_3029",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0321",
+    "question": "Selon l'article 71 de la loi organique n° 2011-15 relative aux lois de finances, dans quel délai les comptes de gestion déposés en état d'examen à la Cour des Comptes doivent-ils être jugés ?",
+    "expected_chunk_id": "texte_normatif_5407_chunk_71",
+    "expected_document_id": "texte_normatif_5407",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0322",
+    "question": "Selon l'article 16 de la Convention de Sécurité sociale ratifiée par la loi n° 2021-48, à quel régime les règles prévues aux paragraphes de cet article ne sont-elles pas applicables ?",
+    "expected_chunk_id": "texte_normatif_4095_chunk_18",
+    "expected_document_id": "texte_normatif_4095",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0323",
+    "question": "Selon l'article 9 du décret n° 2008-1251 abrogeant et remplaçant le décret n° 93-1238 du 8 novembre 1993, que peuvent faire, sur demande, les candidats ayant échoué à l'examen ?",
+    "expected_chunk_id": "texte_normatif_6620_chunk_9",
+    "expected_document_id": "texte_normatif_6620",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0324",
+    "question": "Selon l'article 6 du décret n° 2014-957 relatif à la création, à l'organisation et au fonctionnement du Comité de Gestion d'Ecole (CGE), de quels membres l'Assemblée Générale (AG) est-elle composée ?",
+    "expected_chunk_id": "texte_normatif_4398_chunk_6",
+    "expected_document_id": "texte_normatif_4398",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0325",
+    "question": "Selon l'article 12 du décret n° 2012-252 portant organisation, planification, exécution et exploitation des bassins de rétention, comment le Comité Inter Villageois de Gestion du Bassin Versant (CIVGBV) peut-il être créé ?",
+    "expected_chunk_id": "texte_normatif_6074_chunk_12",
+    "expected_document_id": "texte_normatif_6074",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0326",
+    "question": "Selon l'article 40 du décret n° 2020-1784 portant Charte de la déconcentration, à qui le ou les ministres compétents confient-ils une mission interrégionale de coordination lorsqu'une politique de l'Etat intéresse le même secteur et couvre plusieurs régions ?",
+    "expected_chunk_id": "texte_normatif_5664_chunk_40",
+    "expected_document_id": "texte_normatif_5664",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0327",
+    "question": "Selon l'article 45 du décret n° 2015-1147 portant Règlement d'établissement de l'Institut de Technologie Alimentaire (ITA), en cas d'invention, à qui le Directeur général transmet-il, au nom de l'inventeur, le dossier relatif à l'invention ou à la demande de brevet ?",
+    "expected_chunk_id": "texte_normatif_4266_chunk_47",
+    "expected_document_id": "texte_normatif_4266",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0328",
+    "question": "Selon l'article 17 des Statuts de la Banque annexés à la loi n° 2025-09, à qui la totalité des frais de gestion d'un fonds spécial accepté par la Banque est-elle imputée ?",
+    "expected_chunk_id": "texte_normatif_1175_chunk_20",
+    "expected_document_id": "texte_normatif_1175",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0329",
+    "question": "Selon la convention minière du 08 août 2017 pour or et substances connexes passée avec la Société Sénégalaise de Négoce Internationale (SNEPAC), quels événements sont notamment considérés comme des cas de force majeure au titre de la Convention ?",
+    "expected_chunk_id": "texte_normatif_428_chunk_168",
+    "expected_document_id": "texte_normatif_428",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0334",
+    "question": "Selon l'article 5 du décret n° 2023-1712 portant organisation du Ministère du Pétrole et des Energies, par qui le Secrétaire permanent à l'Energie est-il nommé ?",
+    "expected_chunk_id": "texte_normatif_2585_chunk_5",
+    "expected_document_id": "texte_normatif_2585",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0335",
+    "question": "Selon l'article 2 du décret n° 2014-989 déclarant d'utilité publique le réaménagement de l'assiette foncière, quelle est la superficie de la portion faisant l'objet du retrait partiel du droit au bail sur le terrain objet du TF 3674/DK ?",
+    "expected_chunk_id": "texte_normatif_4729_chunk_2",
+    "expected_document_id": "texte_normatif_4729",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0336",
+    "question": "Selon l'article 7 du Règlement de service de Senelec approuvé par l'arrêté ministériel n° 13786, le client peut-il opposer à Senelec le motif de non-réception de facture pour justifier un retard de paiement ?",
+    "expected_chunk_id": "texte_normatif_2058_chunk_159",
+    "expected_document_id": "texte_normatif_2058",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0337",
+    "question": "Selon l'article premier du décret n° 2014-871 relatif aux attributions du Ministre des Affaires étrangères et des Sénégalais de l'Extérieur, sous l'autorité de qui le Ministre est-il chargé de préparer et de mettre en œuvre la politique extérieure du Sénégal ?",
+    "expected_chunk_id": "texte_normatif_5071_chunk_1",
+    "expected_document_id": "texte_normatif_5071",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0338",
+    "question": "Selon l'article 10 du décret n° 2023-286 relatif à l'activité d'autoproduction d'énergie électrique, quel contrat l'auto-producteur souhaitant vendre son surplus d'énergie électrique doit-il conclure avec le concessionnaire ?",
+    "expected_chunk_id": "texte_normatif_2495_chunk_10",
+    "expected_document_id": "texte_normatif_2495",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0339",
+    "question": "Selon l'article 74 de l'arrêté ministériel n° 13.642 portant organisation de la Direction générale de la Comptabilité publique et du Trésor, parmi qui le fondé de pouvoirs assistant les Trésoriers Payeurs régionaux est-il choisi ?",
+    "expected_chunk_id": "texte_normatif_4096_chunk_77",
+    "expected_document_id": "texte_normatif_4096",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0341",
+    "question": "Selon l'article 13 du décret n° 2021-826 portant statut du Prytanée militaire Charles NTCHORERE de Saint-Louis, quelles conditions les candidats doivent-ils remplir pour être autorisés à concourir ?",
+    "expected_chunk_id": "texte_normatif_4463_chunk_13",
+    "expected_document_id": "texte_normatif_4463",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0342",
+    "question": "Selon l'article 3 de l'arrêté ministériel n° 003710 portant création et fonctionnement du Comité interne de gestion des plafonds, qui préside ce comité ?",
+    "expected_chunk_id": "texte_normatif_1305_chunk_3",
+    "expected_document_id": "texte_normatif_1305",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0343",
+    "question": "Selon l'article 43 des Statuts de la Banque annexés à la loi n° 2025-09, à quelles conditions les actifs de la Banque peuvent-ils être distribués entre les membres à raison de leur souscription au capital social ?",
+    "expected_chunk_id": "texte_normatif_1175_chunk_47",
+    "expected_document_id": "texte_normatif_1175",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0344",
+    "question": "Selon l'article 65 de la loi n° 2018-03 relative à la lutte contre le blanchiment de capitaux, que doivent faire les membres de la CENTIF avant d'entrer en fonction ?",
+    "expected_chunk_id": "texte_normatif_1878_chunk_78",
+    "expected_document_id": "texte_normatif_1878",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0345",
+    "question": "Selon l'article premier de l'arrêté ministériel n° 015125 relatif aux aéronefs ultra-légers motorisés (ULM) circulant au Sénégal, de quelle obligation les ULM peuvent-ils être exemptés s'ils satisfont aux dispositions particulières de l'arrêté ?",
+    "expected_chunk_id": "texte_normatif_694_chunk_1",
+    "expected_document_id": "texte_normatif_694",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0346",
+    "question": "Selon l'article 26 du décret n° 2015-1968 fixant le cadre de Supervision de la sécurité de l'Aviation civile au Sénégal, par quel texte les unités de mesure utilisées dans l'exploitation en vol et au sol sont-elles déterminées ?",
+    "expected_chunk_id": "texte_normatif_3874_chunk_24",
+    "expected_document_id": "texte_normatif_3874",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0347",
+    "question": "Selon l'article 36 bis du décret n° 2012-335 modifiant le décret n° 89-692/PR/MFA du 15 juin 1989, pour quels motifs les personnels de carrière (officiers et sous-officiers) peuvent-ils être écartés provisoirement du bénéfice de l'avancement à l'ancienneté ?",
+    "expected_chunk_id": "texte_normatif_6073_chunk_2",
+    "expected_document_id": "texte_normatif_6073",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0349",
+    "question": "Selon l'article 3 de l'arrêté ministériel n° 002346 portant institution d'un prix de référence applicable à la vente du phosphate, quel facteur d'ajustement A est appliqué dans la formule du prix de référence pour tenir compte des différences de valeur entre le phosphate marocain et le phosphate sénégalais ?",
+    "expected_chunk_id": "texte_normatif_2077_chunk_3",
+    "expected_document_id": "texte_normatif_2077",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0350",
+    "question": "Selon l'article 64 de la loi n° 2016-32 portant Code minier, à partir de quelle durée d'exploitation une carrière est-elle qualifiée de permanente plutôt que de temporaire ?",
+    "expected_chunk_id": "texte_normatif_3180_chunk_68",
+    "expected_document_id": "texte_normatif_3180",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0351",
+    "question": "Selon l'article 45 du décret n° 2019-1877 relatif aux fréquences radioélectriques, dans quel délai un appareil radioélectrique remis pour contrôle à l'Autorité de régulation doit-il être retourné au demandeur ?",
+    "expected_chunk_id": "texte_normatif_542_chunk_46",
+    "expected_document_id": "texte_normatif_542",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0353",
+    "question": "Selon l'article 3 de l'arrêté ministériel n° 046689 fixant le système d'alerte et de réponse rapide contre les maladies émergentes des établissements aquacoles, que doit faire l'exploitant pour éviter la propagation de la maladie à d'autres établissements ou dans le milieu naturel ?",
+    "expected_chunk_id": "texte_normatif_169_chunk_3",
+    "expected_document_id": "texte_normatif_169",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0354",
+    "question": "Selon l'article 10 de l'arrêté interministériel n° 017388 fixant les modalités de recouvrement et de répartition de la redevance de concession aéroportuaire, dans quel délai après chaque semestre le Directeur général de la société AIBD.SA soumet-il un rapport détaillé au Ministre chargé des Infrastructures aéroportuaires ?",
+    "expected_chunk_id": "texte_normatif_594_chunk_10",
+    "expected_document_id": "texte_normatif_594",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0355",
+    "question": "Selon l'article 25 de l'arrêté ministériel n° 9719 portant création de l'Unité de Gestion et des organes de Supervision, par qui les évaluations à mi-parcours et finale du projet sont-elles exécutées ?",
+    "expected_chunk_id": "texte_normatif_4222_chunk_25",
+    "expected_document_id": "texte_normatif_4222",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0356",
+    "question": "Selon l'article 9 de l'arrêté ministériel n° 13.642 portant organisation de la Direction générale de la Comptabilité publique et du Trésor, de quoi la Cellule de Suivi est-elle chargée concernant les dossiers qui lui sont confiés par le Directeur général ?",
+    "expected_chunk_id": "texte_normatif_4096_chunk_11",
+    "expected_document_id": "texte_normatif_4096",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0357",
+    "question": "Selon l'arrêté ministériel n° 043953 du 12 décembre 2025 portant création de l'entente intercommunale « Djiguily Diognick », pour quelle durée cette entente est-elle créée ?",
+    "expected_chunk_id": "texte_normatif_152_chunk_1",
+    "expected_document_id": "texte_normatif_152",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0358",
+    "question": "Selon la convention minière pour l'or passée avec GRACE GOLD COMPANY SENEGAL en application de la loi n° 2016-32, que doit faire la société si, au cours des travaux, elle découvre des indices de substances minérales autres que celles visées par son permis de recherche ?",
+    "expected_chunk_id": "texte_normatif_1402_chunk_465",
+    "expected_document_id": "texte_normatif_1402",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0359",
+    "question": "Selon l'article 2 du décret n° 2010-707 portant organisation et fixant les règles de fonctionnement du Centre de Formation Judiciaire (CFJ), quelle est la mission principale du CFJ ?",
+    "expected_chunk_id": "texte_normatif_6273_chunk_2",
+    "expected_document_id": "texte_normatif_6273",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0360",
+    "question": "Selon l'article 3 de la loi n° 2017-34 abrogeant la loi n° 66-62 portant création de la Compagnie du Théâtre national, à qui le patrimoine de la Compagnie est-il dévolu ?",
+    "expected_chunk_id": "texte_normatif_2545_chunk_3",
+    "expected_document_id": "texte_normatif_2545",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0361",
+    "question": "Selon l'article premier du décret n° 2014-902 relatif aux attributions du Secrétaire d'Etat à la Communication, au nom de quel ministre le Secrétaire d'Etat exerce-t-il les compétences dévolues en matière de communication ?",
+    "expected_chunk_id": "texte_normatif_5100_chunk_1",
+    "expected_document_id": "texte_normatif_5100",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0362",
+    "question": "Selon l'article 46 du modèle de contrat de concession de transport de gaz par gazoducs approuvé par l'arrêté ministériel n° 029348, à quelle compétence de la Commission de Régulation du Secteur de l'Energie (CRSE) la modification du Contrat de Concession est-elle soumise ?",
+    "expected_chunk_id": "texte_normatif_816_chunk_55",
+    "expected_document_id": "texte_normatif_816",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0364",
+    "question": "Selon l'article 22 du décret n° 2008-1060 accordant la reconnaissance d'utilité publique à la Fondation Kéba, qui nomme le ou les liquidateurs lorsque la dissolution de la fondation est prononcée par le Conseil de Fondation ?",
+    "expected_chunk_id": "texte_normatif_6653_chunk_47",
+    "expected_document_id": "texte_normatif_6653",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0365",
+    "question": "Selon l'article 21 de l'Accord de Bangui révisé ratifié par la loi n° 2017-05, à la charge de qui sont les frais de l'examen technique d'une obtention végétale ?",
+    "expected_chunk_id": "texte_normatif_1876_chunk_533",
+    "expected_document_id": "texte_normatif_1876",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0366",
+    "question": "Selon l'article 7 de l'arrêté ministériel n° 015766 portant attribution du permis de recherche pour or à la Société Prospectiuni Sarl, après combien de temps de suspension de l'activité de recherche, sans motif légitime, le permis peut-il être retiré ?",
+    "expected_chunk_id": "texte_normatif_4135_chunk_7",
+    "expected_document_id": "texte_normatif_4135",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0367",
+    "question": "Selon l'article 61 du décret n° 2017-480 modifiant le décret n° 2014-1171 portant organisation du Ministère de l'Economie, quelles divisions composent la Direction des Pensions ?",
+    "expected_chunk_id": "texte_normatif_2992_chunk_21",
+    "expected_document_id": "texte_normatif_2992",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0369",
+    "question": "Selon l'article premier du décret n° 2009-1267 fixant les conditions de dévolution du patrimoine de collectivités locales modifiées, par quelles réformes territoriales la dévolution du patrimoine concernée par ce décret a-t-elle été occasionnée ?",
+    "expected_chunk_id": "texte_normatif_6190_chunk_1",
+    "expected_document_id": "texte_normatif_6190",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0371",
+    "question": "Selon l'article 24 du décret n° 2019-1299 relatif aux modalités de désignation des membres élus et de fonctionnement du Conseil supérieur de la magistrature, sur convocation de qui le Conseil de discipline se réunit-il ?",
+    "expected_chunk_id": "texte_normatif_5802_chunk_24",
+    "expected_document_id": "texte_normatif_5802",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0372",
+    "question": "Selon l'article 5 de l'arrêté ministériel n° 016181 portant création du Comité national de Suivi et d'Evaluation des Ressources du Fonds, à quelle fréquence le Comité national se réunit-il en session ordinaire ?",
+    "expected_chunk_id": "texte_normatif_1053_chunk_5",
+    "expected_document_id": "texte_normatif_1053",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0374",
+    "question": "Selon l'article 3 de l'arrêté ministériel n° 028464 ouvrant le concours direct d'entrée à la section Magistrature du Centre de Formation judiciaire, quelle pièce datant de moins de trois mois relative au casier judiciaire doit figurer dans le dossier de candidature ?",
+    "expected_chunk_id": "texte_normatif_2616_chunk_3",
+    "expected_document_id": "texte_normatif_2616",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0375",
+    "question": "Selon l'article 55 de la loi n° 2022-20 portant sur la Biosécurité, dans quel délai maximal l'autorité compétente conduit-elle le processus d'instruction d'une demande, à compter de la date de délivrance de l'attestation de dépôt ?",
+    "expected_chunk_id": "texte_normatif_3698_chunk_62",
+    "expected_document_id": "texte_normatif_3698",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0376",
+    "question": "Selon l'article 15 de l'arrêté ministériel n° 030372 portant organisation et fonctionnement de la Direction générale du Travail et de la Sécurité sociale, quelles directions composent la Direction générale du Travail et de la Sécurité sociale ?",
+    "expected_chunk_id": "texte_normatif_2426_chunk_15",
+    "expected_document_id": "texte_normatif_2426",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0377",
+    "question": "Selon l'article 164 de la loi n° 2018-03 relative à la lutte contre le blanchiment de capitaux, quelles lois antérieures sont abrogées par cette loi ?",
+    "expected_chunk_id": "texte_normatif_1878_chunk_179",
+    "expected_document_id": "texte_normatif_1878",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0379",
+    "question": "Selon l'article 39 du décret n° 2013-736 portant organisation du Ministère de l'Economie et des Finances, quels bureaux composent la Direction du Matériel et du Transit administratif ?",
+    "expected_chunk_id": "texte_normatif_5759_chunk_38",
+    "expected_document_id": "texte_normatif_5759",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0380",
+    "question": "Selon l'article 4 de l'arrêté ministériel n° 003534 portant création, attributions, composition et fonctionnement du Jury d'un Prix, que se passe-t-il lorsqu'un membre est absent et sans avis à trois réunions consécutives du Jury ?",
+    "expected_chunk_id": "texte_normatif_1303_chunk_4",
+    "expected_document_id": "texte_normatif_1303",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0381",
+    "question": "Selon la convention minière pour or et substances connexes passée en application de la loi n° 2016-32 (document 392), quelles annexes constituent une partie intégrante de la Convention ?",
+    "expected_chunk_id": "texte_normatif_392_chunk_208",
+    "expected_document_id": "texte_normatif_392",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0382",
+    "question": "Selon le décret n° 2013-246 portant approbation du Plan d'Aménagement de la Pêcherie de Crevettes Profondes, quel est le budget initial annuel prévu pour le démarrage du plan de gestion de la pêcherie ?",
+    "expected_chunk_id": "texte_normatif_5882_chunk_21",
+    "expected_document_id": "texte_normatif_5882",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0384",
+    "question": "Selon l'article 30 de la loi n° 2010-03 relative au VIH SIDA, la discrimination à l'encontre d'une personne vivant avec le VIH en milieu carcéral est-elle punissable lorsqu'elle est le fait du personnel pénitentiaire ?",
+    "expected_chunk_id": "texte_normatif_6328_chunk_30",
+    "expected_document_id": "texte_normatif_6328",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0385",
+    "question": "Selon la convention minière du 20 juin 2013 pour manganèse et substances connexes passée avec la société DG Mining SARL, qui reste seul responsable de la définition, de l'exécution et du financement du programme de travaux et dépenses pendant la période de validité du permis de recherche ?",
+    "expected_chunk_id": "texte_normatif_427_chunk_53",
+    "expected_document_id": "texte_normatif_427",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0386",
+    "question": "Selon l'article 16 du décret n° 2011-1880 portant Règlement général sur la Comptabilité publique, les fonctions de Directeur chargé de la Comptabilité publique sont-elles compatibles avec les fonctions de comptable public ?",
+    "expected_chunk_id": "texte_normatif_6170_chunk_16",
+    "expected_document_id": "texte_normatif_6170",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0387",
+    "question": "Selon l'article 11 du décret n° 2020-2421 portant application de la loi n° 2017-16 portant création de l'Ordre national des experts, avant quelle date de l'année civile les experts doivent-ils fournir au Conseil de l'Ordre la quittance de leur police d'assurance responsabilité civile ?",
+    "expected_chunk_id": "texte_normatif_4486_chunk_11",
+    "expected_document_id": "texte_normatif_4486",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0388",
+    "question": "Selon l'article 12 du décret n° 2011-556 accordant la reconnaissance d'utilité publique à la Fondation de la Fédération des Caisses, pour quelle durée les contrôleurs internes de la Cellule de contrôle interne sont-ils nommés ?",
+    "expected_chunk_id": "texte_normatif_6706_chunk_19",
+    "expected_document_id": "texte_normatif_6706",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0390",
+    "question": "Selon l'article 11 du décret n° 2009-95 portant création et organisation de l'Observatoire de la Qualité des Services Financiers, qui le Secrétaire Exécutif représente-t-il dans les actes de la vie civile et en justice ?",
+    "expected_chunk_id": "texte_normatif_6579_chunk_11",
+    "expected_document_id": "texte_normatif_6579",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  },
+  {
+    "id": "jz0391",
+    "question": "Selon l'article 3 du décret n° 2020-1524 fixant le statut des notaires, à quel âge le notaire cesse-t-il ses fonctions, sous réserve d'une prolongation d'activité possible n'excédant pas trois ans ?",
+    "expected_chunk_id": "texte_normatif_4930_chunk_3",
+    "expected_document_id": "texte_normatif_4930",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus."
+  }
+]

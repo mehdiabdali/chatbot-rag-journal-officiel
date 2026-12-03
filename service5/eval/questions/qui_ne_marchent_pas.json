@@ -1,0 +1,30 @@
+[
+  {
+    "id": "jz0193",
+    "question": "Selon l'article 3 du décret n° 2015-79 fixant les règles de gestion des terrains dans les pôles urbains de Diamniadio et du Lac Rose, à partir de quelle superficie globale un secteur d'aménagement confié à un développeur immobilier est-il défini ?",
+    "expected_chunk_id": "texte_normatif_4748_chunk_3",
+    "expected_document_id": "texte_normatif_4748",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. ECHEC TOTAL detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : ni le document ni le chunk exact ne sont trouves dans le top 10 (rang_chunk=None, rang_document=None)."
+  },
+  {
+    "id": "jz0259",
+    "question": "Selon la loi n° 2019-13 portant loi de finances rectificative pour l'année 2019 relative au Compact MCC, au-delà de quel pourcentage du financement de MCC la contribution du Gouvernement nécessite-t-elle un accord écrit préalable pour être utilisée avant l'entrée en vigueur du Compact ?",
+    "expected_chunk_id": "texte_normatif_332_chunk_251",
+    "expected_document_id": "texte_normatif_332",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. ECHEC TOTAL detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : ni le document ni le chunk exact ne sont trouves dans le top 10 (rang_chunk=None, rang_document=None)."
+  },
+  {
+    "id": "jz0315",
+    "question": "Selon l'article 4 du décret n° 2012-837 portant création de l'Autorité nationale d'Assurance Qualité de l'enseignement supérieur (ANAQ-SUP), qui est compétent pour examiner un recours en cas de contestation par un établissement d'une recommandation du Conseil scientifique ?",
+    "expected_chunk_id": "texte_normatif_5974_chunk_4",
+    "expected_document_id": "texte_normatif_5974",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. ECHEC TOTAL detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : ni le document ni le chunk exact ne sont trouves dans le top 10 (rang_chunk=None, rang_document=None)."
+  },
+  {
+    "id": "jz0320",
+    "question": "Selon l'article 33 de l'arrêté ministériel n° 13.642 portant organisation de la Direction générale de la Comptabilité publique et du Trésor, quels bureaux composent la Division de l'Informatique financière ?",
+    "expected_chunk_id": "texte_normatif_4096_chunk_35",
+    "expected_document_id": "texte_normatif_4096",
+    "note": "Genere manuellement (Claude), echantillon aleatoire du corpus. ECHEC TOTAL detecte lors de l eval du 2026-08-03 (rapport_qui_marchent_20260803_155550.json) : ni le document ni le chunk exact ne sont trouves dans le top 10 (rang_chunk=None, rang_document=None)."
+  }
+]

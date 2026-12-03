@@ -1,0 +1,26 @@
+﻿services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: jo_qdrant_service_4
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  service-4-indexation:
+    build: .
+    container_name: jo_service_4_indexation
+    ports:
+      - "8004:8004"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - QDRANT_HOST=qdrant
+      - QDRANT_PORT=6333
+      - COLLECTION_QDRANT=jo_segments_hybride
+      - ACTIVER_RECHERCHE_HYBRIDE=true
+      - TAILLE_LOT_UPSERT=256
+    depends_on:
+      - qdrant
+
+volumes:
+  qdrant_data:

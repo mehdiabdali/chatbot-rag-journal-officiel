@@ -1,0 +1,232 @@
+<main class="chat-section" [class.menu-ouvert]="barreLateraleOuverte">
+
+  <aside class="sidebar" [class.open]="barreLateraleOuverte">
+
+    <button class="bouton-bascule-menu element-avec-bulle" (click)="basculerMenu()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" [style.transform]="barreLateraleOuverte ? 'rotate(180deg)' : 'rotate(0)'" style="transition: transform 0.3s;">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+      <span class="bulle-info">{{ barreLateraleOuverte ? 'Fermer le menu' : 'Ouvrir le menu' }}</span>
+    </button>
+
+    <div class="sidebar-header"></div>
+
+    <ul class="sidebar-menu">
+      <li class="element-avec-bulle" (click)="nouvelleDiscussion()" (keyup.enter)="nouvelleDiscussion()" role="button" tabindex="0">
+        <div class="icone-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+          </svg>
+        </div>
+        <span class="texte-menu">Nouvelle discussion</span>
+        @if (!barreLateraleOuverte) {
+          <span class="bulle-info">Nouvelle discussion</span>
+        }
+      </li>
+
+      <!-- Bascule clair/sombre : même icône lune/soleil que les OS,
+           inversée selon le thème actif. Le clic appelle basculerModeSombre()
+           dans app.ts, qui ajoute/enlève la classe .mode-sombre sur l'hôte. -->
+      <li class="element-avec-bulle" (click)="basculerModeSombre()" (keyup.enter)="basculerModeSombre()" role="button" tabindex="0">
+        <div class="icone-menu">
+          @if (modeSombre) {
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          } @else {
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          }
+        </div>
+        <span class="texte-menu">{{ modeSombre ? 'Mode clair' : 'Mode sombre' }}</span>
+        @if (!barreLateraleOuverte) {
+          <span class="bulle-info">{{ modeSombre ? 'Mode clair' : 'Mode sombre' }}</span>
+        }
+      </li>
+    </ul>
+
+  </aside>
+
+  <div class="zone-principale" [class.pdf-ouvert]="pdfEstVisible">
+
+    <div class="spacer-gauche"></div>
+
+    <div class="chat-container">
+
+      <!-- Trois écouteurs pour l'auto-scroll intelligent :
+           - (scroll) : mesure la position pour RÉACTIVER l'auto-scroll
+             quand l'utilisateur revient près du bas ;
+           - (wheel) / (touchmove) : un vrai geste utilisateur (molette,
+             doigt) DÉSACTIVE l'auto-scroll immédiatement. On utilise ces
+             deux événements plutôt que (scroll) pour désactiver, car eux
+             ne se déclenchent jamais quand c'est le code qui fait défiler
+             la page tout seul (scrollTop = ...). -->
+      <div class="messages" #conteneurMessages
+           (scroll)="verifierPositionScroll()"
+           (wheel)="signalerScrollManuel()"
+           (touchmove)="signalerScrollManuel()">
+        @for (msg of messages(); track msg) {
+          <div class="message" [ngClass]="msg.expediteur">
+
+            @if (msg.expediteur === 'bot') {
+              <markdown [data]="msg.texte"></markdown>
+            } @else {
+              <p>{{ msg.texte }}</p>
+            }
+
+            @if (msg.expediteur === 'bot' && msg.texte) {
+              <button class="bouton-copier" (click)="copierReponse(msg)" title="Copier la réponse">
+                @if (msg.copie) {
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Copié</span>
+                } @else {
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span>Copier</span>
+                }
+              </button>
+            }
+
+            @if (msg.sources && msg.sources.length > 0) {
+              <div class="sources">
+                <p class="sources-titre">Sources :</p>
+                @for (source of msg.sources; track source) {
+                  <button class="source-link"
+                          [title]="source.titre_document + ' — p.' + source.page"
+                          (click)="ouvrirDocument(source.id_document, source.page, source.titre_document, source.extrait)">
+                    {{ tronquerTitre(source.titre_document) }} <span class="source-page">p.{{ source.page }}</span>
+                  </button>
+                }
+              </div>
+            }
+          </div>
+        }
+
+        @if (enChargement) {
+          <div class="message bot">
+            <div class="chargement">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        }
+      </div>
+
+      <footer>
+        <!-- Filtres optionnels envoyés avec la question (voir RequeteChat
+             côté gateway) : repliés par défaut pour ne pas encombrer. -->
+        <div class="conteneur-filtres">
+          <button class="bouton-filtres" (click)="basculerFiltres()">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+            </svg>
+            Filtres
+            <!-- Visible même quand le panneau est replié : sans ça, un
+                 filtre laissé actif après avoir fermé le panneau passe
+                 complètement inaperçu. -->
+            @if (nombreFiltresActifs > 0) {
+              <span class="badge-filtres">{{ nombreFiltresActifs }}</span>
+            }
+          </button>
+
+          @if (filtresOuverts) {
+            <div class="panneau-filtres">
+              <input class="champ-filtre" placeholder="Type d'acte" [(ngModel)]="filtreTypeActe">
+              <input class="champ-filtre" placeholder="Numéro de JO" [(ngModel)]="filtreNumeroJo">
+              <input class="champ-filtre" placeholder="Service émetteur" [(ngModel)]="filtreServiceEmetteur">
+              <input class="champ-filtre" placeholder="Type de document" [(ngModel)]="filtreTypeDocument">
+            </div>
+          }
+        </div>
+
+        <div class="conteneur-barre-recherche">
+          <textarea
+            #zoneTexte
+            class="zone-saisie"
+            placeholder="Demander au Chatbot"
+            rows="1"
+            [(ngModel)]="messageSaisi"
+            (keydown.enter)="gererEntree($event)"
+            (input)="ajusterHauteur($event)"></textarea>
+          <!-- Un seul bouton qui change de rôle selon enChargement :
+               - au repos -> flèche "Envoyer", appelle envoyerMessage() ;
+               - pendant une réponse (attente API ou effet machine à
+                 écrire) -> carré "Arrêter", appelle arreterReponse().
+               Les deux SVG utilisent stroke/fill="currentColor" pour
+               reprendre automatiquement la couleur définie en SCSS
+               (.bouton-envoi { color: ... }), rien n'est codé en dur ici. -->
+          <div class="element-avec-bulle">
+            <button
+              class="bouton-envoi"
+              [class.bouton-arret]="enChargement"
+              (click)="enChargement ? arreterReponse() : envoyerMessage()"
+              [disabled]="!enChargement && messageSaisi.trim() === ''">
+              @if (enChargement) {
+                <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                  <rect x="6" y="6" width="12" height="12" rx="2"></rect>
+                </svg>
+              } @else {
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              }
+            </button>
+            <span class="bulle-info">{{ enChargement ? 'Arrêter' : 'Envoyer' }}</span>
+          </div>
+        </div>
+      </footer>
+
+    </div>
+
+    <div class="spacer-droit"></div>
+
+    <aside class="visionneuse-pdf" [class.actif]="pdfEstVisible">
+      <div class="visionneuse-pdf-header">
+        <button class="bouton-retour-chat" (click)="fermerDocument()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </button>
+        <span class="titre-document-actif">{{ titreDocumentActif }}</span>
+      </div>
+
+      <!-- Lecteur PDF.js intégré (ngx-extended-pdf-viewer) à la place d'une
+           simple <iframe> : contrairement au lecteur natif du navigateur, il
+           a sa propre barre de recherche indépendante de la page (Ctrl+F ne
+           cherche plus aussi dans l'app), et on peut piloter la recherche en
+           JS. (pdfLoaded) déclenche surPdfCharge(), qui lance automatiquement
+           la recherche sur l'extrait du texte trouvé (voir extraitRecherche
+           dans app.ts) pour sauter directement au bon passage. -->
+      <div class="visionneuse-pdf-corps">
+        @if (urlDocumentActif) {
+          <ngx-extended-pdf-viewer
+            [src]="urlDocumentActif"
+            [textLayer]="true"
+            height="100%"
+            (pdfLoaded)="surPdfCharge()"
+            (pdfLoadingFailed)="surEchecChargementPdf($event)">
+          </ngx-extended-pdf-viewer>
+        }
+      </div>
+    </aside>
+
+  </div>
+
+</main>
