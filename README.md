@@ -13,15 +13,27 @@ Le système comporte deux chaînes qui tournent en permanence.
 **Les réponses** passent par la gateway, seul point d'entrée des interfaces. Le service 6 analyse la question et lance la recherche du service 5, qui combine recherche sémantique et recherche par mots-clés (BM25), fusionnées par RRF. Le service 6 vérifie ensuite que les extraits trouvés répondent vraiment à la question, relance une recherche si ce n'est pas le cas, puis rédige la réponse avec un modèle de langage. La gateway sert aussi les PDF stockés dans MinIO pour afficher le document source.
 
 ```text
-INGESTION
-PostgreSQL --> Service 1 --> Service 2 --> Service 3 --> Service 4 --> Qdrant
-               consolidation segmentation  vectorisation indexation      ^
-               (pilotés par l'orchestrateur d'ingestion)                  |
-                                                                         |
-QUESTIONS                                                                |
-Widget / Front --> Gateway --> Service 6 --> Service 5 -------------------+
-                      |        réponse       recherche
-                      +--> MinIO (PDF sources)
+INGESTION (pilotée par orchestrateur-ingestion)
+
+  PostgreSQL
+      |
+  Service 1   consolidation
+      |
+  Service 2   segmentation
+      |
+  Service 3   vectorisation
+      |
+  Service 4   indexation  ------>  Qdrant
+                                     ^
+QUESTIONS                            |
+                                     |
+  Widget / Front                     |
+      |                              |
+  Gateway  ---> MinIO (PDF)          |
+      |                              |
+  Service 6   réponse                |
+      |                              |
+  Service 5   recherche  ------------+
 ```
 
 ## Contenu du dépôt
