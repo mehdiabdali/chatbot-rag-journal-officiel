@@ -38,15 +38,14 @@ mesurer la qualité de la recherche (hit@k, MRR, comportements
 d'abstention), à rejouer après tout changement touchant le chunking,
 l'embedding, le scoring ou un futur reranker.
 
-Les questions sont réparties en deux fichiers, tenus à jour manuellement
-(règle exacte dans `CLAUDE.md` à la racine du repo) :
+Les questions sont réparties en deux fichiers, tenus à jour manuellement :
 - `questions_qui_marchent.json` — suite de non-régression, à faire passer
   à chaque changement ;
 - `questions_qui_ne_marchent_pas.json` — cas connus pour échouer
   aujourd'hui, gardés pour suivre leur statut. Dès qu'une question y passe
   au vert, elle est déplacée dans `questions_qui_marchent.json` (le rejeu
   de toute la suite pour vérifier l'absence de régression n'est plus
-  systématique depuis le 2026-07-29, voir `CLAUDE.md`).
+  systématique depuis le 2026-07-29).
 
 Les deux fichiers regroupent depuis le 2026-07-29 l'ancien lot manuel ET
 l'ancien grand échantillon (`grand_echantillon_qui_marchent.json` /
@@ -68,14 +67,14 @@ Python local échouera avec des `ModuleNotFoundError` (`app`,
 `qdrant_client`...).
 
 **1) Copier le dossier eval dans le conteneur** — commande à exécuter
-**depuis la racine du repo** (`c:\Projet\chatbot_jo`), pas depuis
-`Backend/service-5-recherche` (sinon le chemin source ne correspond à
+**depuis la racine du repo**, pas depuis
+`service5` (sinon le chemin source ne correspond à
 rien). Le `/.` final est important : sans lui, si `/app/eval` existe déjà
 dans le conteneur, la copie s'imbrique dans un sous-dossier au lieu
 d'écraser les fichiers :
 
 ```bash
-docker cp Backend/service-5-recherche/eval/. jo_service_5_recherche:/app/eval
+docker cp service5/eval/. jo_service_5_recherche:/app/eval
 ```
 
 **2) Lancer l'évaluation hit@k / MRR** (mesure le rang du bon chunk/document
