@@ -24,7 +24,7 @@ cité en appui de la réponse.
 
 Le front a besoin que la gateway tourne déjà pour que les questions
 obtiennent une réponse (voir
-[`rag-jo-orchestration`](../Backend/rag-jo-orchestration) pour démarrer
+[`rag-jo-orchestration`](../rag-jo-orchestration) pour démarrer
 tout le pipeline). Une fois la gateway démarrée :
 
 ```bash
@@ -54,7 +54,7 @@ nécessaire pour que sa recherche interne (Ctrl+F) fonctionne correctement
 dans le navigateur.
 
 Dans le déploiement complet, ce service est démarré avec les autres
-depuis [`rag-jo-orchestration`](../Backend/rag-jo-orchestration) :
+depuis [`rag-jo-orchestration`](../rag-jo-orchestration) :
 
 ```bash
 docker compose up -d --build frontend
