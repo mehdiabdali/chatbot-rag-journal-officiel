@@ -64,12 +64,14 @@ Chaque dossier a son propre README, qui détaille le fonctionnement du service, 
 
 ## Évaluation
 
-La qualité de la recherche est mesurée sur un jeu de questions rédigées à la main à partir de textes réels du Journal Officiel. Pour chaque question, on connaît le document et le passage qui contiennent la réponse, et on regarde à quel rang le système les retrouve. Résultats du dernier rapport (août 2026, 392 questions) :
+La qualité de la recherche est mesurée sur un jeu de questions construites à partir de textes réels du Journal Officiel, tirés au hasard dans le corpus. Pour chaque question, on connaît le document et le passage qui contiennent la réponse, et on regarde à quel rang le système les retrouve. Résultats du dernier rapport (août 2026, 392 questions) :
 
 | | Top 1 | Top 3 | Top 5 | Top 10 |
 |---|---|---|---|---|
 | Bon document | 96,2 % | 97,4 % | 97,4 % | 97,4 % |
 | Bon passage | 59,9 % | 74,7 % | 79,8 % | 86,5 % |
+
+Les questions dont l'échec vient d'un problème d'extraction du PDF source, et non de la recherche elle-même, sont suivies à part et ne sont pas comptées dans ces chiffres.
 
 Un second jeu de cas limites vérifie que le système préfère s'abstenir plutôt qu'inventer une réponse quand le corpus ne contient pas l'information. Les scripts, les questions et les rapports se trouvent dans `service5/eval/`.
 
