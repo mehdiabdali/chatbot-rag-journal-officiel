@@ -36,7 +36,7 @@ ajoute à la page.
 
 ### `data-api-base`
 
-URL de la gateway RAG (voir `Backend/gateway/main.py`), **sans laquelle le
+URL de la gateway RAG (voir `gateway/main.py`), **sans laquelle le
 widget ne fonctionnera pas** une fois hébergé ailleurs qu'en local : sans
 cet attribut, les appels partent vers `http://localhost:8000`, c'est-à-dire
 le `localhost` du visiteur, pas ton serveur. À renseigner avec l'URL
@@ -49,7 +49,7 @@ emplacement (le chemin vers `pdfjs/` est résolu par `widget.js` en absolu,
 relatif à sa propre URL — donc pas besoin qu'ils soient au même endroit
 que la page hôte, juste entre eux). Le dossier `widget/` de ce repo est
 prévu pour être dockerisé et servi tel quel par nginx (voir `Dockerfile`) ;
-dans le docker-compose global (`Backend/rag-jo-orchestration`), ce
+dans le docker-compose global (`rag-jo-orchestration`), ce
 conteneur est exposé sur le port `4200`.
 
 ### Placement du `<script>`
@@ -61,7 +61,7 @@ injecter son HTML.
 ### CORS côté gateway
 
 La gateway autorise déjà les appels cross-origin depuis n'importe quelle
-origine (`allow_origins=["*"]` dans `Backend/gateway/main.py`), justement
+origine (`allow_origins=["*"]` dans `gateway/main.py`), justement
 pour permettre ce type d'intégration sur des domaines qu'on ne connaît pas
 à l'avance. Rien à configurer de ce côté-là pour un nouveau site qui
 embarque le widget.
