@@ -66,7 +66,7 @@ services:
   # qui n'est pas définie dans ce docker-compose (elle tourne en dehors du
   # déploiement, d'où le extra_hosts pour joindre l'hôte depuis le conteneur).
   service-1-consolidation:
-    build: ../service-1
+    build: ../service1
     container_name: jo_service_1_consolidation
     restart: unless-stopped
     environment:
@@ -87,7 +87,7 @@ services:
   # produise des embeddings de bonne qualité et que le Service 5 puisse
   # retrouver des passages précis plutôt que des documents entiers.
   service-2-segmentation:
-    build: ../service-2
+    build: ../service2
     container_name: jo_service_2_segmentation
     restart: unless-stopped
     environment:
@@ -105,12 +105,12 @@ services:
   # Service 5 au moment de la recherche, sinon les vecteurs ne seraient pas
   # comparables entre eux.
   service-3-vectorisation:
-    build: ../service-3-vectorisation
+    build: ../service3
     container_name: jo_service_3_vectorisation
     restart: unless-stopped
     # Limite mémoire : ce service charge un modèle d'embedding (+ sparse BM25
     # quand ACTIVER_RECHERCHE_HYBRIDE=true) en RAM. Valeur de départ prudente
-    # à ajuster une fois sur le vrai serveur (voir CLAUDE.md : le tuning
+    # à ajuster une fois sur le vrai serveur (le tuning
     # OMP/MKL_NUM_THREADS est déjà noté comme à recalculer là-bas, pareil ici).
     mem_limit: 3g
     environment:
@@ -149,7 +149,7 @@ services:
   # service_healthy, pour ne jamais tenter d'écrire avant que la base
   # vectorielle soit vraiment prête à recevoir des requêtes.
   service-4-indexation:
-    build: ../service-4-indexation
+    build: ../service4
     container_name: jo_service_4_indexation
     restart: unless-stopped
     environment:
@@ -223,7 +223,7 @@ services:
   # démarrage du conteneur, avant que le healthcheck ne commence à compter
   # des échecs.
   service-5-recherche:
-    build: ../service-5-recherche
+    build: ../service5
     container_name: jo_service_5_recherche
     restart: unless-stopped
     # Limite mémoire : deux modèles en RAM (embedding + reranker
@@ -272,7 +272,7 @@ services:
   # bascule sur une réponse locale de secours plutôt que de renvoyer une
   # erreur à l'utilisateur.
   service-6-reponse:
-    build: ../service-6-reponse
+    build: ../service6
     container_name: jo_service_6_reponse
     restart: unless-stopped
     environment:
@@ -328,7 +328,7 @@ services:
   # frontend Angular, le widget appelle la gateway directement en absolu
   # (URL_GATEWAY_BASE dans widget.js) plutôt que via un proxy nginx same-origin.
   widget:
-    build: ../../widget
+    build: ../widget
     container_name: jo_widget
     restart: unless-stopped
     ports:
